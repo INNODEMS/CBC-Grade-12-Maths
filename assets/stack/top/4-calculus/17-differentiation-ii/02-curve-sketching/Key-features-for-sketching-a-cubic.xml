@@ -41,7 +41,7 @@ xs2: m0+2*(n0-m0)/3;
 dfac: 3*a0*(x-m0)*(x-xs2);
 y2: ev(fexp,x=xs2);
 yint: ev(fexp,x=0);
-mfirst: is(ev(diff(fexp,x,2),x=m0)<0);
+mfirst: is(subst(x=m0, diff(fexp,x,2))<0);
 xmax: if mfirst then m0 else xs2; ymax: ev(fexp,x=xmax);
 xmin: if mfirst then xs2 else m0; ymin: ev(fexp,x=xmin);
 wsq: expand(a0*(x^2+m0^2)*(x-n0));

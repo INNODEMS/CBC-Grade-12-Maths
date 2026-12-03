@@ -3,7 +3,7 @@
 <question type="stack">
   <name><text>Solving a compound inequality</text></name>
   <questiontext format="html">
-    <text><![CDATA[<p>(a) Solve {@pd@}. Write your answer with the smaller number first.</p><div>[[input:ans1]] [[input:ans2]] \(x\) [[input:ans3]] [[input:ans4]] [[validation:ans1]] [[validation:ans4]] [[feedback:prt1]]</div><p>(b) How many integers satisfy the inequality?</p><div>[[input:ans5]] [[validation:ans5]] [[feedback:prt2]]</div>]]></text>
+    <text><![CDATA[<p>(a) Solve {@pd@}. Write your answer with the smaller number first.</p><div>[[input:ans1]] [[input:ans2]] [[validation:ans2]] \(x\) [[input:ans3]] [[validation:ans3]] [[input:ans4]] [[validation:ans1]] [[validation:ans4]] [[feedback:prt1]]</div><p>(b) How many integers satisfy the inequality?</p><div>[[input:ans5]] [[validation:ans5]] [[feedback:prt2]]</div>]]></text>
   </questiontext>
   <generalfeedback format="html">
     <text><![CDATA[<p>(a) Do the same thing to all three parts. [[if test="is(b>0)"]]Subtract \({@b@}\) from[[else]]Add \({@-b@}\) to[[/if]] every part: \({@p-b@} {@relt(rel1)@} {@lfs([[a,"x"]])@} {@relt(rel2)@} {@q-b@}\). Divide every part by \({@a@}\)[[if test="is(a<0)"]], a negative number, so both signs turn round: \({@nd((p-b)/a)@} {@relt(relflip(rel1))@} x {@relt(relflip(rel2))@} {@nd((q-b)/a)@}\). Written with the smaller number first, {@ansd@}. The strict end and the inclusive end have changed places.[[else]]: {@ansd@}.[[/if]]</p><p>(b) The integers are \({@ints@}\): there are \({@cnt@}\) of them. [[if test="lc"]]\({@lo@}\) is included (\(\le\)); [[else]]\({@lo@}\) is not included (\(\lt\)); [[/if]][[if test="rc"]]\({@hi@}\) is included.[[else]]\({@hi@}\) is not included.[[/if]]</p>]]></text>
