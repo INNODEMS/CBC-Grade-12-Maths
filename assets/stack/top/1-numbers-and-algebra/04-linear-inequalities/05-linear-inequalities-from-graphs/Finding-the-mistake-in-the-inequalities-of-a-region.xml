@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <quiz>
-<question type="stack">
-  <name><text>Finding the mistake in the inequalities of a region</text></name>
-  <questiontext format="html">
-    <text><![CDATA[<p>The graph shows three boundary lines, numbered 1, 2 and 3, with the unwanted side of each shaded.</p><div style="text-align:center;" role="img" aria-label="{@arl@}">
+  <question type="stack">
+    <name>
+      <text>Finding the mistake in the inequalities of a region</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The graph shows three boundary lines, numbered 1, 2 and 3, with the unwanted side of each shaded.</p><div style="text-align:center;" role="img" aria-label="{@arl@}">
 [[jsxgraph width="400px" height="400px"]]
 (function () {
 
@@ -88,17 +90,19 @@
 })();
 [[/jsxgraph]]
 </div><p>Key: shaded, not wanted; unshaded (\(R\)), the required region.</p><p>Wafula wrote these inequalities for \(R\), one for each line: (1) {@wd[1]@}, (2) {@wd[2]@}, (3) {@wd[3]@}. One of them is wrong.</p><p>(a) Which one?</p><div>[[input:ans1]] [[validation:ans1]] [[feedback:prt1]]</div><p>(b) Write it correctly.</p><div>[[input:ans2]] [[validation:ans2]] [[feedback:prt2]]</div>]]></text>
-  </questiontext>
-  <generalfeedback format="html">
-    <text><![CDATA[<p>(a) Inequality ({@wi@}) is wrong. [[if test="is(ek=\"rev\")"]]It describes the shaded side, which is the unwanted one.[[elif test="is(ek=\"strict\")"]]Its sign does not match the line: line {@wi@} is [[if test="strictp(Lw[4])"]]dashed[[else]]solid[[/if]].[[else]]Its boundary crosses the axes in the wrong places: line {@wi@} is {@lind(Lw[1], Lw[2], Lw[3])@}.[[/if]] Test with a point in \(R\), such as \(({@nd(G[1])@}, {@nd(G[2])@})\), the centre of the triangle.</p><p>(b) The correct inequality is {@rd@}.</p>]]></text>
-  </generalfeedback>
-  <defaultgrade>2</defaultgrade>
-  <penalty>0.1</penalty>
-  <hidden>0</hidden>
-  <idnumber></idnumber>
-  <stackversion><text>2026063000</text></stackversion>
-  <questionvariables>
-    <text><![CDATA[/* helpers: relation tokens, display strings, inequality builders */
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>(a) Inequality ({@wi@}) is wrong. [[if test="is(ek=\"rev\")"]]It describes the shaded side, which is the unwanted one.[[elif test="is(ek=\"strict\")"]]Its sign does not match the line: line {@wi@} is [[if test="strictp(Lw[4])"]]dashed[[else]]solid[[/if]].[[else]]Its boundary crosses the axes in the wrong places: line {@wi@} is {@lind(Lw[1], Lw[2], Lw[3])@}.[[/if]] Test with a point in \(R\), such as \(({@nd(G[1])@}, {@nd(G[2])@})\), the centre of the triangle.</p><p>(b) The correct inequality is {@rd@}.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2</defaultgrade>
+    <penalty>0.1</penalty>
+    <hidden>0</hidden>
+    <idnumber/>
+    <stackversion>
+      <text>2026063000</text>
+    </stackversion>
+    <questionvariables>
+      <text><![CDATA[/* helpers: relation tokens, display strings, inequality builders */
 relt(r) := if r="lt" then "\\lt" else if r="le" then "\\le" else if r="gt" then "\\gt" else "\\ge";
 reluc(r) := if r="lt" then "<" else if r="le" then "≤" else if r="gt" then ">" else "≥";
 relflip(r) := if r="lt" then "gt" else if r="le" then "ge" else if r="gt" then "lt" else "le";
@@ -153,42 +157,147 @@ G: [(V[1][1]+V[2][1]+V[3][1])/3, (V[1][2]+V[2][2]+V[3][2])/3];
 rd: ineqd(Lw[1], Lw[2], Lw[3], Lw[4]);
 arl: sconcat("A grid from -3 to 10. Line 1: ", spl(S[1]), ". Line 2: ", spl(S[2]), ". Line 3: ", spl(S[3]),
   ". The unwanted side of each line is shaded. R is the clear triangle with corners ", ptd(V[1]), ", ", ptd(V[2]), " and ", ptd(V[3]), ".");]]></text>
-  </questionvariables>
-  <specificfeedback format="html"><text><![CDATA[]]></text></specificfeedback>
-  <questionnote format="moodle_auto_format">
-    <text>ix={@ix@}, wrong {@wi@}, {@ek@}</text>
-  </questionnote>
-  <questiondescription format="html"><text><![CDATA[<p id="concept">Linear Inequalities: finding the mistake in the inequalities of a region</p><p id="description">Grade 12 CBE Essential 1.3: Find the wrong inequality in a description of a clear region and write it correctly.</p><p id="edition">Essential</p><p id="provenance">This question is original to this project.</p><p id="citation">INNODEMS CBC Grade 12 Mathematics, first draft by Ben Davies, 2026. Aligned to the KICD Senior School Curriculum Design, Essential Mathematics Grade 12 (draft).</p>]]></text></questiondescription>
-  <questionsimplify>1</questionsimplify>
-  <assumepositive>0</assumepositive>
-  <assumereal>0</assumereal>
-  <prtcorrect format="html"><text><![CDATA[[[commonstring key="symbolicprtcorrectfeedback"/]] [[commonstring key="defaultprtcorrectfeedback"/]]]]></text></prtcorrect>
-  <prtpartiallycorrect format="html"><text><![CDATA[[[commonstring key="symbolicprtpartiallycorrectfeedback"/]] [[commonstring key="defaultprtpartiallycorrectfeedback"/]]]]></text></prtpartiallycorrect>
-  <prtincorrect format="html"><text><![CDATA[[[commonstring key="symbolicprtincorrectfeedback"/]] [[commonstring key="defaultprtincorrectfeedback"/]]]]></text></prtincorrect>
-  <decimals>.</decimals>
-  <scientificnotation>*10</scientificnotation>
-  <multiplicationsign>none</multiplicationsign>
-  <sqrtsign>1</sqrtsign>
-  <complexno>i</complexno>
-  <inversetrig>cos-1</inversetrig>
-  <logicsymbol>lang</logicsymbol>
-  <matrixparens>[</matrixparens>
-  <isbroken>0</isbroken>
-  <variantsselectionseed></variantsselectionseed>
-
-  <input><name>ans1</name><type>radio</type><tans>o1</tans><boxsize>15</boxsize><strictsyntax>1</strictsyntax><insertstars>0</insertstars><syntaxhint></syntaxhint><syntaxattribute>0</syntaxattribute><forbidwords></forbidwords><allowwords></allowwords><forbidfloat>1</forbidfloat><requirelowestterms>0</requirelowestterms><checkanswertype>0</checkanswertype><mustverify>0</mustverify><showvalidation>0</showvalidation><options></options></input>
-  <input><name>ans2</name><type>algebraic</type><tans>tright</tans><boxsize>18</boxsize><strictsyntax>1</strictsyntax><insertstars>4</insertstars><syntaxhint></syntaxhint><syntaxattribute>0</syntaxattribute><forbidwords></forbidwords><allowwords></allowwords><forbidfloat>1</forbidfloat><requirelowestterms>0</requirelowestterms><checkanswertype>1</checkanswertype><mustverify>0</mustverify><showvalidation>3</showvalidation><options>validator:vsingle</options></input>
-
-  <prt><name>prt1</name><value>1.0000000</value><autosimplify>1</autosimplify><feedbackstyle>1</feedbackstyle><feedbackvariables><text><![CDATA[ipt: sublist(create_list([u, w], u, -3, 10, w, -3, 10), lambda([z], every(lambda([L], holds(L[1]*z[1]+L[2]*z[2], L[4], L[3]) and not is(L[1]*z[1]+L[2]*z[2]=L[3])), S)));
+    </questionvariables>
+    <specificfeedback format="html">
+      <text/>
+    </specificfeedback>
+    <questionnote format="moodle_auto_format">
+      <text>ix={@ix@}, wrong {@wi@}, {@ek@}</text>
+    </questionnote>
+    <questiondescription format="html">
+      <text><![CDATA[<p id="concept">Linear Inequalities: finding the mistake in the inequalities of a region</p><p id="description">Grade 12 CBE Essential 1.3: Find the wrong inequality in a description of a clear region and write it correctly.</p><p id="edition">Essential</p><p id="provenance">This question is original to this project.</p><p id="citation">INNODEMS CBC Grade 12 Mathematics, first draft by Ben Davies, 2026. Aligned to the KICD Senior School Curriculum Design, Essential Mathematics Grade 12 (draft).</p>]]></text>
+    </questiondescription>
+    <questionsimplify>1</questionsimplify>
+    <assumepositive>0</assumepositive>
+    <assumereal>0</assumereal>
+    <prtcorrect format="html">
+      <text><![CDATA[[[commonstring key="symbolicprtcorrectfeedback"/]] [[commonstring key="defaultprtcorrectfeedback"/]]]]></text>
+    </prtcorrect>
+    <prtpartiallycorrect format="html">
+      <text><![CDATA[[[commonstring key="symbolicprtpartiallycorrectfeedback"/]] [[commonstring key="defaultprtpartiallycorrectfeedback"/]]]]></text>
+    </prtpartiallycorrect>
+    <prtincorrect format="html">
+      <text><![CDATA[[[commonstring key="symbolicprtincorrectfeedback"/]] [[commonstring key="defaultprtincorrectfeedback"/]]]]></text>
+    </prtincorrect>
+    <decimals>.</decimals>
+    <scientificnotation>*10</scientificnotation>
+    <multiplicationsign>none</multiplicationsign>
+    <sqrtsign>1</sqrtsign>
+    <complexno>i</complexno>
+    <inversetrig>cos-1</inversetrig>
+    <logicsymbol>lang</logicsymbol>
+    <matrixparens>[</matrixparens>
+    <isbroken>0</isbroken>
+    <prescribedmetadata/>
+    <metadata/>
+    <variantsselectionseed/>
+    <input>
+      <name>ans1</name>
+      <type>radio</type>
+      <tans>o1</tans>
+      <boxsize>15</boxsize>
+      <strictsyntax>1</strictsyntax>
+      <insertstars>0</insertstars>
+      <syntaxhint/>
+      <syntaxattribute>0</syntaxattribute>
+      <forbidwords/>
+      <allowwords/>
+      <forbidfloat>1</forbidfloat>
+      <requirelowestterms>0</requirelowestterms>
+      <checkanswertype>0</checkanswertype>
+      <mustverify>0</mustverify>
+      <showvalidation>0</showvalidation>
+      <options/>
+    </input>
+    <input>
+      <name>ans2</name>
+      <type>algebraic</type>
+      <tans>tright</tans>
+      <boxsize>18</boxsize>
+      <strictsyntax>1</strictsyntax>
+      <insertstars>4</insertstars>
+      <syntaxhint/>
+      <syntaxattribute>0</syntaxattribute>
+      <forbidwords/>
+      <allowwords/>
+      <forbidfloat>1</forbidfloat>
+      <requirelowestterms>0</requirelowestterms>
+      <checkanswertype>1</checkanswertype>
+      <mustverify>0</mustverify>
+      <showvalidation>3</showvalidation>
+      <options>validator:vsingle</options>
+    </input>
+    <prt>
+      <name>prt1</name>
+      <value>1.0000000</value>
+      <autosimplify>1</autosimplify>
+      <feedbackstyle>1</feedbackstyle>
+      <feedbackvariables>
+        <text><![CDATA[ipt: sublist(create_list([u, w], u, -3, 10, w, -3, 10), lambda([z], every(lambda([L], holds(L[1]*z[1]+L[2]*z[2], L[4], L[3]) and not is(L[1]*z[1]+L[2]*z[2]=L[3])), S)));
 tp: if is(ipt=[]) then G else first(ipt);
 tpd: sconcat("\\((", nd(tp[1]), ", ", nd(tp[2]), ")\\)");
 chs: if ans1="i1" then 1 else if ans1="i2" then 2 else 3;
 gv: W[chs][1]*tp[1]+W[chs][2]*tp[2];
-gst: sconcat("\\(", nd(gv), " ", relt(W[chs][4]), " ", nd(W[chs][3]), "\\)");]]></text></feedbackvariables>
-    <node><name>0</name><description>Wrong inequality found</description><answertest>AlgEquiv</answertest><sans>ans1</sans><tans>cs</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>1.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt1-1-T</trueanswernote><truefeedback format="html"><text><![CDATA[]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>1</falsenextnode><falseanswernote>prt1-1-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>1</name><description>Said all are correct</description><answertest>AlgEquiv</answertest><sans>ans1</sans><tans>"none"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt1-2-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>One is wrong. Test a point in \(R\) in each inequality, and check each line's style and crossings.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>-1</falsenextnode><falseanswernote>prt1-2-F</falseanswernote><falsefeedback format="html"><text><![CDATA[<p>Inequality ({@chs@}), {@wd[chs]@}, is right. Test it with a point in \(R\), such as {@tpd@}: {@gst@} is true. Its sign also matches line {@chs@}, which is [[if test="strictp(W[chs][4])"]]dashed[[else]]solid[[/if]]. Check the others.</p>]]></text></falsefeedback></node>
-  </prt>
-  <prt><name>prt2</name><value>1.0000000</value><autosimplify>1</autosimplify><feedbackstyle>1</feedbackstyle><feedbackvariables><text><![CDATA[/* guard: same letters as the teacher's answer (AlgEquiv ignores the name of a lone variable) */
+gst: sconcat("\\(", nd(gv), " ", relt(W[chs][4]), " ", nd(W[chs][3]), "\\)");]]></text>
+      </feedbackvariables>
+      <node>
+        <name>0</name>
+        <description>Wrong inequality found</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>ans1</sans>
+        <tans>cs</tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>1.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt1-1-T</trueanswernote>
+        <truefeedback format="html">
+          <text/>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>1</falsenextnode>
+        <falseanswernote>prt1-1-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>1</name>
+        <description>Said all are correct</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>ans1</sans>
+        <tans><![CDATA["none"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt1-2-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>One is wrong. Test a point in \(R\) in each inequality, and check each line's style and crossings.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>-1</falsenextnode>
+        <falseanswernote>prt1-2-F</falseanswernote>
+        <falsefeedback format="html">
+          <text><![CDATA[<p>Inequality ({@chs@}), {@wd[chs]@}, is right. Test it with a point in \(R\), such as {@tpd@}: {@gst@} is true. Its sign also matches line {@chs@}, which is [[if test="strictp(W[chs][4])"]]dashed[[else]]solid[[/if]]. Check the others.</p>]]></text>
+        </falsefeedback>
+      </node>
+    </prt>
+    <prt>
+      <name>prt2</name>
+      <value>1.0000000</value>
+      <autosimplify>1</autosimplify>
+      <feedbackstyle>1</feedbackstyle>
+      <feedbackvariables>
+        <text><![CDATA[/* guard: same letters as the teacher's answer (AlgEquiv ignores the name of a lone variable) */
 gsd: ev(lhs(ans2)-rhs(ans2),simp);
 gsv: sort(listofvars(gsd));
 gtv: sort(listofvars(ev(lhs(tright)-rhs(tright),simp)));
@@ -211,52 +320,213 @@ rdl: is(Lw[4]="lt" or Lw[4]="le");
 lside: if not lsame then false else if is(lrat>0) then is(ldl=rdl) else is(ldl#rdl);
 ipt: sublist(create_list([u, w], u, -3, 10, w, -3, 10), lambda([z], every(lambda([L], holds(L[1]*z[1]+L[2]*z[2], L[4], L[3]) and not is(L[1]*z[1]+L[2]*z[2]=L[3])), S)));
 tp: if is(ipt=[]) then G else first(ipt);
-tpd: sconcat("\\((", nd(tp[1]), ", ", nd(tp[2]), ")\\)");
-]]></text></feedbackvariables>
-    <node><name>0</name><description>Guard: right letters</description><answertest>AlgEquiv</answertest><sans>samevars</sans><tans>true</tans><testoptions></testoptions><quiet>1</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>1</truenextnode><trueanswernote>prt2-1-T</trueanswernote><truefeedback format="html"><text><![CDATA[]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>-1</falsenextnode><falseanswernote>prt2-1-F</falseanswernote><falsefeedback format="html"><text><![CDATA[<p>[[if test="is(lkind(Lw)=\"vertical\")"]]Line {@wi@} is vertical: every point on it has \(x = {@Lw[3]@}\), so its inequality uses only \(x\).[[elif test="is(lkind(Lw)=\"horizontal\")"]]Line {@wi@} is horizontal: every point on it has \(y = {@Lw[3]@}\), so its inequality uses only \(y\).[[else]]Line {@wi@} is sloping, so its inequality needs both \(x\) and \(y\).[[/if]]</p>]]></text></falsefeedback></node>
-    <node><name>1</name><description>Corrected inequality</description><answertest>AlgEquiv</answertest><sans>ans2</sans><tans>tright</tans><testoptions></testoptions><quiet>1</quiet><truescoremode>=</truescoremode><truescore>1.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt2-2-T</trueanswernote><truefeedback format="html"><text><![CDATA[]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>2</falsenextnode><falseanswernote>prt2-2-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>2</name><description>Wafula's inequality again</description><answertest>AlgEquiv</answertest><sans>ans2</sans><tans>twaf</tans><testoptions></testoptions><quiet>1</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt2-3-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>That is Wafula's inequality, the one with the mistake.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>-1</falsenextnode><falseanswernote>prt2-3-F</falseanswernote><falsefeedback format="html"><text><![CDATA[<p>[[if test="lsame and lside"]]Your inequality is now on the right side of line {@wi@}. Check whether that line is solid or dashed: are the points on it part of \(R\)?[[elif test="lsame"]]Your inequality describes the shaded side of line {@wi@}. Test it with a point in \(R\), such as {@tpd@}.[[elif test="llin"]]Your inequality has {@lbd@} as its boundary, which is not line {@wi@}. [[if test="is(ek=\"swap\")"]]Check where line {@wi@} crosses the axes.[[else]]Wafula's boundary was right: look again at his sign.[[/if]][[elif test="is(ek=\"rev\")"]]The shaded side is the unwanted one: \(R\) is on the other side.[[elif test="is(ek=\"strict\")"]]Check whether line {@wi@} is solid or dashed.[[else]]Check where line {@wi@} crosses the axes.[[/if]]</p>]]></text></falsefeedback></node>
-  </prt>
-
-  <deployedseed>4</deployedseed>
-  <deployedseed>5</deployedseed>
-  <deployedseed>15</deployedseed>
-  <deployedseed>8</deployedseed>
-  <deployedseed>24</deployedseed>
-  <deployedseed>1</deployedseed>
-  <deployedseed>3</deployedseed>
-  <deployedseed>10</deployedseed>
-  <deployedseed>2</deployedseed>
-  <deployedseed>17</deployedseed>
-  <qtest><testcase>1</testcase><description>Correct</description>
-    <testinput><name>ans1</name><value>cs</value></testinput>
-    <testinput><name>ans2</name><value>tright</value></testinput>
-    <expected><name>prt1</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt1-1-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt2-1-T | prt2-2-T</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>2</testcase><description>None; Wafula's version</description>
-    <testinput><name>ans1</name><value>"none"</value></testinput>
-    <testinput><name>ans2</name><value>twaf</value></testinput>
-    <expected><name>prt1</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt1-1-F | prt1-2-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt2-1-T | prt2-2-F | prt2-3-T</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>3</testcase><description>Wrong index; generic</description>
-    <testinput><name>ans1</name><value>wst</value></testinput>
-    <testinput><name>ans2</name><value>tgen</value></testinput>
-    <expected><name>prt1</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt1-1-F | prt1-2-F</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt2-1-T | prt2-2-F | prt2-3-F</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>4</testcase><description>Guard</description>
-    <testinput><name>ans1</name><value>cs</value></testinput>
-    <testinput><name>ans2</name><value>tgd</value></testinput>
-    <expected><name>prt1</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt1-1-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt2-1-F</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>5</testcase><description>Invalid: an equation</description>
-    <testinput><name>ans1</name><value>cs</value></testinput>
-    <testinput><name>ans2</name><value>teq</value></testinput>
-    <expected><name>prt1</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt1-1-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore></expectedscore><expectedpenalty></expectedpenalty><expectedanswernote>NULL</expectedanswernote></expected>
-  </qtest>
-</question>
+tpd: sconcat("\\((", nd(tp[1]), ", ", nd(tp[2]), ")\\)");]]></text>
+      </feedbackvariables>
+      <node>
+        <name>0</name>
+        <description>Guard: right letters</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>samevars</sans>
+        <tans>true</tans>
+        <testoptions/>
+        <quiet>1</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>1</truenextnode>
+        <trueanswernote>prt2-1-T</trueanswernote>
+        <truefeedback format="html">
+          <text/>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>-1</falsenextnode>
+        <falseanswernote>prt2-1-F</falseanswernote>
+        <falsefeedback format="html">
+          <text><![CDATA[<p>[[if test="is(lkind(Lw)=\"vertical\")"]]Line {@wi@} is vertical: every point on it has \(x = {@Lw[3]@}\), so its inequality uses only \(x\).[[elif test="is(lkind(Lw)=\"horizontal\")"]]Line {@wi@} is horizontal: every point on it has \(y = {@Lw[3]@}\), so its inequality uses only \(y\).[[else]]Line {@wi@} is sloping, so its inequality needs both \(x\) and \(y\).[[/if]]</p>]]></text>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>1</name>
+        <description>Corrected inequality</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>ans2</sans>
+        <tans>tright</tans>
+        <testoptions/>
+        <quiet>1</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>1.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt2-2-T</trueanswernote>
+        <truefeedback format="html">
+          <text/>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>2</falsenextnode>
+        <falseanswernote>prt2-2-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>2</name>
+        <description>Wafula's inequality again</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>ans2</sans>
+        <tans>twaf</tans>
+        <testoptions/>
+        <quiet>1</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt2-3-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>That is Wafula's inequality, the one with the mistake.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>-1</falsenextnode>
+        <falseanswernote>prt2-3-F</falseanswernote>
+        <falsefeedback format="html">
+          <text><![CDATA[<p>[[if test="lsame and lside"]]Your inequality is now on the right side of line {@wi@}. Check whether that line is solid or dashed: are the points on it part of \(R\)?[[elif test="lsame"]]Your inequality describes the shaded side of line {@wi@}. Test it with a point in \(R\), such as {@tpd@}.[[elif test="llin"]]Your inequality has {@lbd@} as its boundary, which is not line {@wi@}. [[if test="is(ek=\"swap\")"]]Check where line {@wi@} crosses the axes.[[else]]Wafula's boundary was right: look again at his sign.[[/if]][[elif test="is(ek=\"rev\")"]]The shaded side is the unwanted one: \(R\) is on the other side.[[elif test="is(ek=\"strict\")"]]Check whether line {@wi@} is solid or dashed.[[else]]Check where line {@wi@} crosses the axes.[[/if]]</p>]]></text>
+        </falsefeedback>
+      </node>
+    </prt>
+    <deployedseed>4</deployedseed>
+    <deployedseed>5</deployedseed>
+    <deployedseed>15</deployedseed>
+    <deployedseed>8</deployedseed>
+    <deployedseed>24</deployedseed>
+    <deployedseed>1</deployedseed>
+    <deployedseed>3</deployedseed>
+    <deployedseed>10</deployedseed>
+    <deployedseed>2</deployedseed>
+    <deployedseed>17</deployedseed>
+    <qtest>
+      <testcase>1</testcase>
+      <description>Correct</description>
+      <testinput>
+        <name>ans1</name>
+        <value>cs</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>tright</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt1-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T | prt2-2-T</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>2</testcase>
+      <description>None; Wafula's version</description>
+      <testinput>
+        <name>ans1</name>
+        <value><![CDATA["none"]]></value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>twaf</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-1-F | prt1-2-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T | prt2-2-F | prt2-3-T</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>3</testcase>
+      <description>Wrong index; generic</description>
+      <testinput>
+        <name>ans1</name>
+        <value>wst</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>tgen</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-1-F | prt1-2-F</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T | prt2-2-F | prt2-3-F</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>4</testcase>
+      <description>Guard</description>
+      <testinput>
+        <name>ans1</name>
+        <value>cs</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>tgd</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt1-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt2-1-F</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>5</testcase>
+      <description>Invalid: an equation</description>
+      <testinput>
+        <name>ans1</name>
+        <value>cs</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>teq</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt1-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore/>
+        <expectedpenalty/>
+        <expectedanswernote>NULL</expectedanswernote>
+      </expected>
+    </qtest>
+  </question>
 </quiz>

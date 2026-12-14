@@ -1,20 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <quiz>
-<question type="stack">
-  <name><text>Maximum profit from a situation</text></name>
-  <questiontext format="html">
-    <text><![CDATA[<p>{@E[1]@}</p><p>Type \(\le\) as <code>&lt;=</code> and \(\ge\) as <code>&gt;=</code>, for example <code>4x+9y&lt;=72</code>. Use the letters x and y as defined in the question.</p><p>(a) Write the inequality for {@rw1@}.</p><div>[[input:ans1]] [[validation:ans1]] [[feedback:prt1]]</div><p>(b) Write the inequality for {@rw2@}.</p><div>[[input:ans2]] [[validation:ans2]] [[feedback:prt2]]</div><p>(c) Find the whole-number plan that gives the greatest profit. \(x =\) [[input:ans3]] [[validation:ans3]] \(y =\) [[input:ans4]] [[validation:ans4]]</p><div>[[feedback:prt3]]</div><p>(d) The greatest profit is Ksh [[input:ans5]] [[validation:ans5]] [[feedback:prt4]]</p>]]></text>
-  </questiontext>
-  <generalfeedback format="html">
-    <text><![CDATA[<p>(a) \({@ta1@}\) (b) \({@ta2@}\), with \(x \ge 0\), \(y \ge 0\) and whole numbers.</p><p>(c) The boundary lines meet at the vertex \({@vd@}\), the best corner of R for \(P = {@pp@}x + {@pq@}y\). [[if test='isint']]It is a whole-number point, so it is the answer.[[else]]It is not a whole-number point, so test the whole-number points of R around it and check every constraint.[[/if]] The best plan is \(x = {@bst[1]@}\), \(y = {@bst[2]@}\).</p><p>(d) \(P = {@pp@} \times {@bst[1]@} + {@pq@} \times {@bst[2]@} = {@t@}\), so the greatest profit is Ksh \({@thou(t)@}\).</p>]]></text>
-  </generalfeedback>
-  <defaultgrade>4</defaultgrade>
-  <penalty>0.1</penalty>
-  <hidden>0</hidden>
-  <idnumber></idnumber>
-  <stackversion><text>2026063000</text></stackversion>
-  <questionvariables>
-    <text><![CDATA[/* Design: two inequalities and the most profitable whole-number plan. Source: adapted from SMP Book 5 (Metric), Chapter 8, Exercise B, question 5. Vertex whole on 4 entries, a fraction on 6; the best plan lies within 2 of the vertex.
+  <question type="stack">
+    <name>
+      <text>Maximum profit from a situation</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>{@E[1]@}</p><p>Type \(\le\) as <code>&lt;=</code> and \(\ge\) as <code>&gt;=</code>, for example <code>4x+9y&lt;=72</code>. Use the letters x and y as defined in the question.</p><p>(a) Write the inequality for {@rw1@}.</p><div>[[input:ans1]] [[validation:ans1]] [[feedback:prt1]]</div><p>(b) Write the inequality for {@rw2@}.</p><div>[[input:ans2]] [[validation:ans2]] [[feedback:prt2]]</div><p>(c) Find the whole-number plan that gives the greatest profit. \(x =\) [[input:ans3]] [[validation:ans3]] \(y =\) [[input:ans4]] [[validation:ans4]]</p><div>[[feedback:prt3]]</div><p>(d) The greatest profit is Ksh [[input:ans5]] [[validation:ans5]] [[feedback:prt4]]</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>(a) \({@ta1@}\) (b) \({@ta2@}\), with \(x \ge 0\), \(y \ge 0\) and whole numbers.</p><p>(c) The boundary lines meet at the vertex \({@vd@}\), the best corner of R for \(P = {@pp@}x + {@pq@}y\). [[if test='isint']]It is a whole-number point, so it is the answer.[[else]]It is not a whole-number point, so test the whole-number points of R around it and check every constraint.[[/if]] The best plan is \(x = {@bst[1]@}\), \(y = {@bst[2]@}\).</p><p>(d) \(P = {@pp@} \times {@bst[1]@} + {@pq@} \times {@bst[2]@} = {@t@}\), so the greatest profit is Ksh \({@thou(t)@}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4</defaultgrade>
+    <penalty>0.1</penalty>
+    <hidden>0</hidden>
+    <idnumber/>
+    <stackversion>
+      <text>2026063000</text>
+    </stackversion>
+    <questionvariables>
+      <text><![CDATA[/* Design: two inequalities and the most profitable whole-number plan. Source: adapted from SMP Book 5 (Metric), Chapter 8, Exercise B, question 5. Vertex whole on 4 entries, a fraction on 6; the best plan lies within 2 of the vertex.
    trp: the vertex rounded to the nearest whole numbers (non-whole vertex), or one more of the first item (whole vertex): always outside R.
    tv2: profit at the vertex (non-whole) or at the far vertex on the x-axis (whole). */
 /* lincan(q): canonical form of a linear inequality in x and y: [strict?, [a, b, c]] meaning a*x + b*y + c (< or <=) 0 */
@@ -65,147 +69,887 @@ Pof(u, w) := pp*u + pq*w;
 ptrp: Pof(trp[1], trp[2]);
 validate_int(ex) := if integerp(ev(ex, simp)) then "" else "Type whole numbers.";
 g3(v) := block([q,r], if v < 1000 then string(v) else (q: floor(v/1000), r: v - 1000*q, sconcat(g3(q), "\\,", if r < 10 then "00" elseif r < 100 then "0" else "", string(r))));
-thou(v) := if abs(v) < 10000 then string(v) else g3(v);
-]]></text>
-  </questionvariables>
-  <specificfeedback format="html"><text><![CDATA[]]></text></specificfeedback>
-  <questionnote format="moodle_auto_format">
-    <text>ix={@ix@}, best ({@bst[1]@}, {@bst[2]@}), P={@t@}</text>
-  </questionnote>
-  <questiondescription format="html"><text><![CDATA[<p id="concept">Linear Programming: maximum profit from a situation</p><p id="description">Grade 12 CBE Core 1.4 (d) / Essential 1.4 (d): Write two resource constraints from a situation, then find the whole-number plan with the greatest profit and that profit.</p><p id="edition">Core and Essential</p><p id="provenance">This question is adapted from Chapter 8, Exercise B, question 5 of School Mathematics Project, SMP Book 5 (Metric), ed. P. G. Bowie, Cambridge University Press, 1969: two inequalities from a situation and the most profitable whole-number plan, with Kenyan contexts and new numbers.</p><p id="citation">INNODEMS CBC Grade 12 Mathematics, first draft by Ben Davies, 2026. Aligned to the KICD Senior School Curriculum Design, Core and Essential Mathematics Grade 12 (draft).</p>]]></text></questiondescription>
-  <questionsimplify>1</questionsimplify>
-  <assumepositive>0</assumepositive>
-  <assumereal>0</assumereal>
-  <prtcorrect format="html"><text><![CDATA[[[commonstring key="symbolicprtcorrectfeedback"/]] [[commonstring key="defaultprtcorrectfeedback"/]]]]></text></prtcorrect>
-  <prtpartiallycorrect format="html"><text><![CDATA[[[commonstring key="symbolicprtpartiallycorrectfeedback"/]] [[commonstring key="defaultprtpartiallycorrectfeedback"/]]]]></text></prtpartiallycorrect>
-  <prtincorrect format="html"><text><![CDATA[[[commonstring key="symbolicprtincorrectfeedback"/]] [[commonstring key="defaultprtincorrectfeedback"/]]]]></text></prtincorrect>
-  <decimals>.</decimals>
-  <scientificnotation>*10</scientificnotation>
-  <multiplicationsign>none</multiplicationsign>
-  <sqrtsign>1</sqrtsign>
-  <complexno>i</complexno>
-  <inversetrig>cos-1</inversetrig>
-  <logicsymbol>lang</logicsymbol>
-  <matrixparens>[</matrixparens>
-  <isbroken>0</isbroken>
-  <variantsselectionseed></variantsselectionseed>
-
-  <input><name>ans1</name><type>algebraic</type><tans>ta1</tans><boxsize>18</boxsize><strictsyntax>1</strictsyntax><insertstars>4</insertstars><syntaxhint></syntaxhint><syntaxattribute>0</syntaxattribute><forbidwords></forbidwords><allowwords></allowwords><forbidfloat>0</forbidfloat><requirelowestterms>0</requirelowestterms><checkanswertype>0</checkanswertype><mustverify>0</mustverify><showvalidation>1</showvalidation><options>validator:validate_ineq</options></input>
-  <input><name>ans2</name><type>algebraic</type><tans>ta2</tans><boxsize>18</boxsize><strictsyntax>1</strictsyntax><insertstars>4</insertstars><syntaxhint></syntaxhint><syntaxattribute>0</syntaxattribute><forbidwords></forbidwords><allowwords></allowwords><forbidfloat>0</forbidfloat><requirelowestterms>0</requirelowestterms><checkanswertype>0</checkanswertype><mustverify>0</mustverify><showvalidation>1</showvalidation><options>validator:validate_ineq</options></input>
-  <input><name>ans3</name><type>numerical</type><tans>bst[1]</tans><boxsize>4</boxsize><strictsyntax>1</strictsyntax><insertstars>0</insertstars><syntaxhint></syntaxhint><syntaxattribute>0</syntaxattribute><forbidwords></forbidwords><allowwords></allowwords><forbidfloat>1</forbidfloat><requirelowestterms>0</requirelowestterms><checkanswertype>0</checkanswertype><mustverify>0</mustverify><showvalidation>0</showvalidation><options>validator:validate_int</options></input>
-  <input><name>ans4</name><type>numerical</type><tans>bst[2]</tans><boxsize>4</boxsize><strictsyntax>1</strictsyntax><insertstars>0</insertstars><syntaxhint></syntaxhint><syntaxattribute>0</syntaxattribute><forbidwords></forbidwords><allowwords></allowwords><forbidfloat>1</forbidfloat><requirelowestterms>0</requirelowestterms><checkanswertype>0</checkanswertype><mustverify>0</mustverify><showvalidation>0</showvalidation><options>validator:validate_int</options></input>
-  <input><name>ans5</name><type>numerical</type><tans>t</tans><boxsize>8</boxsize><strictsyntax>1</strictsyntax><insertstars>0</insertstars><syntaxhint></syntaxhint><syntaxattribute>0</syntaxattribute><forbidwords></forbidwords><allowwords></allowwords><forbidfloat>0</forbidfloat><requirelowestterms>0</requirelowestterms><checkanswertype>0</checkanswertype><mustverify>0</mustverify><showvalidation>0</showvalidation><options></options></input>
-
-  <prt><name>prt1</name><value>1.0000000</value><autosimplify>1</autosimplify><feedbackstyle>1</feedbackstyle><feedbackvariables><text><![CDATA[k1: lcls(ans1, ta1); q1: lcls(ans1, col1); w1: lcls(ans1, sw1);]]></text></feedbackvariables>
-    <node><name>0</name><description>Inequality 1</description><answertest>AlgEquiv</answertest><sans>k1</sans><tans>"same"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>1.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt1-1-T</trueanswernote><truefeedback format="html"><text><![CDATA[]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>1</falsenextnode><falseanswernote>prt1-1-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>1</name><description>Numbers from the other condition</description><answertest>AlgEquiv</answertest><sans>q1</sans><tans>"same"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt1-2-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>You mixed the two conditions. Each condition gives one inequality: for {@rw1@} it uses the two numbers in that sentence only.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>2</falsenextnode><falseanswernote>prt1-2-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>2</name><description>Letters swapped</description><answertest>AlgEquiv</answertest><sans>w1</sans><tans>"same"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt1-3-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>You matched the numbers to the wrong letters: \(x\) counts the {@i1@}.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>3</falsenextnode><falseanswernote>prt1-3-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>3</name><description>Wrong direction</description><answertest>AlgEquiv</answertest><sans>k1</sans><tans>"dir"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt1-4-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>Your inequality says the amount used is \({@c1@}\) or more. The amount available is the most that can be used.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>-1</falsenextnode><falseanswernote>prt1-4-F</falseanswernote><falsefeedback format="html"><text><![CDATA[<p>For {@rw1@}: multiply the amount for one item by its letter, add, and compare with the amount available.</p>]]></text></falsefeedback></node>
-  </prt>
-  <prt><name>prt2</name><value>1.0000000</value><autosimplify>1</autosimplify><feedbackstyle>1</feedbackstyle><feedbackvariables><text><![CDATA[k2: lcls(ans2, ta2); q2: lcls(ans2, col2); w2: lcls(ans2, sw2);]]></text></feedbackvariables>
-    <node><name>0</name><description>Inequality 2</description><answertest>AlgEquiv</answertest><sans>k2</sans><tans>"same"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>1.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt2-1-T</trueanswernote><truefeedback format="html"><text><![CDATA[]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>1</falsenextnode><falseanswernote>prt2-1-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>1</name><description>Numbers from the other condition</description><answertest>AlgEquiv</answertest><sans>q2</sans><tans>"same"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt2-2-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>You mixed the two conditions. Each condition gives one inequality: for {@rw2@} it uses the two numbers in that sentence only.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>2</falsenextnode><falseanswernote>prt2-2-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>2</name><description>Letters swapped</description><answertest>AlgEquiv</answertest><sans>w2</sans><tans>"same"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt2-3-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>You matched the numbers to the wrong letters: \(x\) counts the {@i1@}.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>3</falsenextnode><falseanswernote>prt2-3-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>3</name><description>Wrong direction</description><answertest>AlgEquiv</answertest><sans>k2</sans><tans>"dir"</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt2-4-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>Your inequality says the amount used is \({@c2@}\) or more. The amount available is the most that can be used.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>-1</falsenextnode><falseanswernote>prt2-4-F</falseanswernote><falsefeedback format="html"><text><![CDATA[<p>For {@rw2@}: multiply the amount for one item by its letter, add, and compare with the amount available.</p>]]></text></falsefeedback></node>
-  </prt>
-  <prt><name>prt3</name><value>1.0000000</value><autosimplify>1</autosimplify><feedbackstyle>1</feedbackstyle><feedbackvariables><text><![CDATA[inR: is(a1*ans3 + b1*ans4 <= c1 and a2*ans3 + b2*ans4 <= c2 and ans3 >= 0 and ans4 >= 0);]]></text></feedbackvariables>
-    <node><name>0</name><description>Plan satisfies both conditions</description><answertest>AlgEquiv</answertest><sans>inR</sans><tans>true</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>2</truenextnode><trueanswernote>prt3-1-T</trueanswernote><truefeedback format="html"><text><![CDATA[]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>1</falsenextnode><falseanswernote>prt3-1-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>1</name><description>Next to the vertex, outside R</description><answertest>AlgEquiv</answertest><sans>[ans3, ans4]</sans><tans>trp</tans><testoptions></testoptions><quiet>1</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt3-2-T</trueanswernote><truefeedback format="html"><text><![CDATA[[[if test='isint']]<p>\(({@trp[1]@}, {@trp[2]@})\) is next to the vertex, but outside R: \({@brkd@}\).</p>[[else]]<p>\(({@trp[1]@}, {@trp[2]@})\) is the vertex rounded to the nearest whole numbers, but it is outside R: \({@brkd@}\). Try the whole-number points round the vertex.</p>[[/if]]]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>-1</falsenextnode><falseanswernote>prt3-2-F</falseanswernote><falsefeedback format="html"><text><![CDATA[<p>Your plan breaks a condition: it needs \({@a1*ans3+b1*ans4@}\) {@un[1]@} (there are \({@c1@}\)) and \({@a2*ans3+b2*ans4@}\) {@un[2]@} (there are \({@c2@}\)).</p>]]></text></falsefeedback></node>
-    <node><name>2</name><description>Best plan</description><answertest>AlgEquiv</answertest><sans>Pof(ans3, ans4)</sans><tans>t</tans><testoptions></testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>1.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt3-3-T</trueanswernote><truefeedback format="html"><text><![CDATA[]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>3</falsenextnode><falseanswernote>prt3-3-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>3</name><description>Rounded down</description><answertest>AlgEquiv</answertest><sans>[ans3, ans4]</sans><tans>fl</tans><testoptions></testoptions><quiet>1</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt3-4-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>\(({@fl[1]@}, {@fl[2]@})\) is in R, but rounding both numbers down loses profit: another nearby plan gives more.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>-1</falsenextnode><falseanswernote>prt3-4-F</falseanswernote><falsefeedback format="html"><text><![CDATA[<p>Your plan is in R and gives Ksh \({@Pof(ans3, ans4)@}\); a plan near the vertex gives more.</p>]]></text></falsefeedback></node>
-  </prt>
-  <prt><name>prt4</name><value>1.0000000</value><autosimplify>1</autosimplify><feedbackstyle>1</feedbackstyle><feedbackvariables><text><![CDATA[]]></text></feedbackvariables>
-    <node><name>0</name><description>Greatest profit</description><answertest>NumAbsolute</answertest><sans>ans5</sans><tans>t</tans><testoptions>0.501</testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>1.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt4-1-T</trueanswernote><truefeedback format="html"><text><![CDATA[]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>1</falsenextnode><falseanswernote>prt4-1-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>1</name><description>Profit at a vertex</description><answertest>NumAbsolute</answertest><sans>ans5</sans><tans>tv2</tans><testoptions>0.501</testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt4-2-T</trueanswernote><truefeedback format="html"><text><![CDATA[[[if test='isint']]<p>That is the profit at the far vertex on the \(x\)-axis, which is not the best corner.</p>[[else]]<p>That is the profit at the vertex, which is not a whole-number plan.</p>[[/if]]]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>2</falsenextnode><falseanswernote>prt4-2-F</falseanswernote><falsefeedback format="html"><text><![CDATA[]]></text></falsefeedback></node>
-    <node><name>2</name><description>Follow-through</description><answertest>NumAbsolute</answertest><sans>ans5</sans><tans>Pof(ans3, ans4)</tans><testoptions>0.501</testoptions><quiet>0</quiet><truescoremode>=</truescoremode><truescore>0.0000000</truescore><truepenalty></truepenalty><truenextnode>-1</truenextnode><trueanswernote>prt4-3-T</trueanswernote><truefeedback format="html"><text><![CDATA[<p>That is the profit for your plan in (c), but your plan is not the best.</p>]]></text></truefeedback><falsescoremode>=</falsescoremode><falsescore>0.0000000</falsescore><falsepenalty></falsepenalty><falsenextnode>-1</falsenextnode><falseanswernote>prt4-3-F</falseanswernote><falsefeedback format="html"><text><![CDATA[<p>That is not the profit for your plan in (c), which is \({@pp@} \times {@ans3@} + {@pq@} \times {@ans4@}\). Work it out again, and check that your plan is the best one.</p>]]></text></falsefeedback></node>
-  </prt>
-
-  <deployedseed>4</deployedseed>
-  <deployedseed>5</deployedseed>
-  <deployedseed>15</deployedseed>
-  <deployedseed>8</deployedseed>
-  <deployedseed>24</deployedseed>
-  <deployedseed>1</deployedseed>
-  <deployedseed>3</deployedseed>
-  <deployedseed>10</deployedseed>
-  <deployedseed>2</deployedseed>
-  <deployedseed>17</deployedseed>
-  <qtest><testcase>1</testcase><description>Correct</description>
-    <testinput><name>ans1</name><value>ta1</value></testinput>
-    <testinput><name>ans2</name><value>ta2</value></testinput>
-    <testinput><name>ans3</name><value>bst[1]</value></testinput>
-    <testinput><name>ans4</name><value>bst[2]</value></testinput>
-    <testinput><name>ans5</name><value>t</value></testinput>
-    <expected><name>prt1</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt1-1-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt2-1-T</expectedanswernote></expected>
-    <expected><name>prt3</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt3-1-T | prt3-3-T</expectedanswernote></expected>
-    <expected><name>prt4</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt4-1-T</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>2</testcase><description>Equivalent forms</description>
-    <testinput><name>ans1</name><value>2*a1*x+2*b1*y&lt;=2*c1</value></testinput>
-    <testinput><name>ans2</name><value>c2&gt;=a2*x+b2*y</value></testinput>
-    <testinput><name>ans3</name><value>bst[1]</value></testinput>
-    <testinput><name>ans4</name><value>bst[2]</value></testinput>
-    <testinput><name>ans5</name><value>t</value></testinput>
-    <expected><name>prt1</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt1-1-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt2-1-T</expectedanswernote></expected>
-    <expected><name>prt3</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt3-1-T | prt3-3-T</expectedanswernote></expected>
-    <expected><name>prt4</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt4-1-T</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>3</testcase><description>Conditions mixed; next to the vertex outside R; its profit</description>
-    <testinput><name>ans1</name><value>col1</value></testinput>
-    <testinput><name>ans2</name><value>col2</value></testinput>
-    <testinput><name>ans3</name><value>trp[1]</value></testinput>
-    <testinput><name>ans4</name><value>trp[2]</value></testinput>
-    <testinput><name>ans5</name><value>ptrp</value></testinput>
-    <expected><name>prt1</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt1-1-F | prt1-2-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt2-1-F | prt2-2-T</expectedanswernote></expected>
-    <expected><name>prt3</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt3-1-F | prt3-2-T</expectedanswernote></expected>
-    <expected><name>prt4</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt4-1-F | prt4-2-F | prt4-3-T</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>4</testcase><description>Letters swapped; origin; profit at a vertex</description>
-    <testinput><name>ans1</name><value>sw1</value></testinput>
-    <testinput><name>ans2</name><value>sw2</value></testinput>
-    <testinput><name>ans3</name><value>0</value></testinput>
-    <testinput><name>ans4</name><value>0</value></testinput>
-    <testinput><name>ans5</name><value>tv2</value></testinput>
-    <expected><name>prt1</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt1-1-F | prt1-2-F | prt1-3-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt2-1-F | prt2-2-F | prt2-3-T</expectedanswernote></expected>
-    <expected><name>prt3</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt3-1-T | prt3-3-F | prt3-4-F</expectedanswernote></expected>
-    <expected><name>prt4</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt4-1-F | prt4-2-T</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>5</testcase><description>Wrong direction; breaks a condition; generic profit</description>
-    <testinput><name>ans1</name><value>dr1</value></testinput>
-    <testinput><name>ans2</name><value>dr2</value></testinput>
-    <testinput><name>ans3</name><value>0</value></testinput>
-    <testinput><name>ans4</name><value>c1</value></testinput>
-    <testinput><name>ans5</name><value>t+100</value></testinput>
-    <expected><name>prt1</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt1-1-F | prt1-2-F | prt1-3-F | prt1-4-T</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt2-1-F | prt2-2-F | prt2-3-F | prt2-4-T</expectedanswernote></expected>
-    <expected><name>prt3</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt3-1-F | prt3-2-F</expectedanswernote></expected>
-    <expected><name>prt4</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt4-1-F | prt4-2-F | prt4-3-F</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>6</testcase><description>Letters swapped with another number: generic</description>
-    <testinput><name>ans1</name><value>a1*y+b1*x&lt;=c1+1</value></testinput>
-    <testinput><name>ans2</name><value>ta2</value></testinput>
-    <testinput><name>ans3</name><value>bst[1]</value></testinput>
-    <testinput><name>ans4</name><value>bst[2]</value></testinput>
-    <testinput><name>ans5</name><value>t</value></testinput>
-    <expected><name>prt1</name><expectedscore>0.0000000</expectedscore><expectedpenalty>0.1000000</expectedpenalty><expectedanswernote>prt1-1-F | prt1-2-F | prt1-3-F | prt1-4-F</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt2-1-T</expectedanswernote></expected>
-    <expected><name>prt3</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt3-1-T | prt3-3-T</expectedanswernote></expected>
-    <expected><name>prt4</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt4-1-T</expectedanswernote></expected>
-  </qtest>
-  <qtest><testcase>7</testcase><description>Invalid: an expression in (a)</description>
-    <testinput><name>ans1</name><value>a1*x+b1*y</value></testinput>
-    <testinput><name>ans2</name><value>ta2</value></testinput>
-    <testinput><name>ans3</name><value>bst[1]</value></testinput>
-    <testinput><name>ans4</name><value>bst[2]</value></testinput>
-    <testinput><name>ans5</name><value>t</value></testinput>
-    <expected><name>prt1</name><expectedscore></expectedscore><expectedpenalty></expectedpenalty><expectedanswernote>NULL</expectedanswernote></expected>
-    <expected><name>prt2</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt2-1-T</expectedanswernote></expected>
-    <expected><name>prt3</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt3-1-T | prt3-3-T</expectedanswernote></expected>
-    <expected><name>prt4</name><expectedscore>1.0000000</expectedscore><expectedpenalty>0.0000000</expectedpenalty><expectedanswernote>prt4-1-T</expectedanswernote></expected>
-  </qtest>
-</question>
+thou(v) := if abs(v) < 10000 then string(v) else g3(v);]]></text>
+    </questionvariables>
+    <specificfeedback format="html">
+      <text/>
+    </specificfeedback>
+    <questionnote format="moodle_auto_format">
+      <text>ix={@ix@}, best ({@bst[1]@}, {@bst[2]@}), P={@t@}</text>
+    </questionnote>
+    <questiondescription format="html">
+      <text><![CDATA[<p id="concept">Linear Programming: maximum profit from a situation</p><p id="description">Grade 12 CBE Core 1.4 (d) / Essential 1.4 (d): Write two resource constraints from a situation, then find the whole-number plan with the greatest profit and that profit.</p><p id="edition">Core and Essential</p><p id="provenance">This question is adapted from Chapter 8, Exercise B, question 5 of School Mathematics Project, SMP Book 5 (Metric), ed. P. G. Bowie, Cambridge University Press, 1969: two inequalities from a situation and the most profitable whole-number plan, with Kenyan contexts and new numbers.</p><p id="citation">INNODEMS CBC Grade 12 Mathematics, first draft by Ben Davies, 2026. Aligned to the KICD Senior School Curriculum Design, Core and Essential Mathematics Grade 12 (draft).</p>]]></text>
+    </questiondescription>
+    <questionsimplify>1</questionsimplify>
+    <assumepositive>0</assumepositive>
+    <assumereal>0</assumereal>
+    <prtcorrect format="html">
+      <text><![CDATA[[[commonstring key="symbolicprtcorrectfeedback"/]] [[commonstring key="defaultprtcorrectfeedback"/]]]]></text>
+    </prtcorrect>
+    <prtpartiallycorrect format="html">
+      <text><![CDATA[[[commonstring key="symbolicprtpartiallycorrectfeedback"/]] [[commonstring key="defaultprtpartiallycorrectfeedback"/]]]]></text>
+    </prtpartiallycorrect>
+    <prtincorrect format="html">
+      <text><![CDATA[[[commonstring key="symbolicprtincorrectfeedback"/]] [[commonstring key="defaultprtincorrectfeedback"/]]]]></text>
+    </prtincorrect>
+    <decimals>.</decimals>
+    <scientificnotation>*10</scientificnotation>
+    <multiplicationsign>none</multiplicationsign>
+    <sqrtsign>1</sqrtsign>
+    <complexno>i</complexno>
+    <inversetrig>cos-1</inversetrig>
+    <logicsymbol>lang</logicsymbol>
+    <matrixparens>[</matrixparens>
+    <isbroken>0</isbroken>
+    <prescribedmetadata/>
+    <metadata/>
+    <variantsselectionseed/>
+    <input>
+      <name>ans1</name>
+      <type>algebraic</type>
+      <tans>ta1</tans>
+      <boxsize>18</boxsize>
+      <strictsyntax>1</strictsyntax>
+      <insertstars>4</insertstars>
+      <syntaxhint/>
+      <syntaxattribute>0</syntaxattribute>
+      <forbidwords/>
+      <allowwords/>
+      <forbidfloat>0</forbidfloat>
+      <requirelowestterms>0</requirelowestterms>
+      <checkanswertype>0</checkanswertype>
+      <mustverify>0</mustverify>
+      <showvalidation>1</showvalidation>
+      <options>validator:validate_ineq</options>
+    </input>
+    <input>
+      <name>ans2</name>
+      <type>algebraic</type>
+      <tans>ta2</tans>
+      <boxsize>18</boxsize>
+      <strictsyntax>1</strictsyntax>
+      <insertstars>4</insertstars>
+      <syntaxhint/>
+      <syntaxattribute>0</syntaxattribute>
+      <forbidwords/>
+      <allowwords/>
+      <forbidfloat>0</forbidfloat>
+      <requirelowestterms>0</requirelowestterms>
+      <checkanswertype>0</checkanswertype>
+      <mustverify>0</mustverify>
+      <showvalidation>1</showvalidation>
+      <options>validator:validate_ineq</options>
+    </input>
+    <input>
+      <name>ans3</name>
+      <type>numerical</type>
+      <tans>bst[1]</tans>
+      <boxsize>4</boxsize>
+      <strictsyntax>1</strictsyntax>
+      <insertstars>0</insertstars>
+      <syntaxhint/>
+      <syntaxattribute>0</syntaxattribute>
+      <forbidwords/>
+      <allowwords/>
+      <forbidfloat>1</forbidfloat>
+      <requirelowestterms>0</requirelowestterms>
+      <checkanswertype>0</checkanswertype>
+      <mustverify>0</mustverify>
+      <showvalidation>0</showvalidation>
+      <options>validator:validate_int</options>
+    </input>
+    <input>
+      <name>ans4</name>
+      <type>numerical</type>
+      <tans>bst[2]</tans>
+      <boxsize>4</boxsize>
+      <strictsyntax>1</strictsyntax>
+      <insertstars>0</insertstars>
+      <syntaxhint/>
+      <syntaxattribute>0</syntaxattribute>
+      <forbidwords/>
+      <allowwords/>
+      <forbidfloat>1</forbidfloat>
+      <requirelowestterms>0</requirelowestterms>
+      <checkanswertype>0</checkanswertype>
+      <mustverify>0</mustverify>
+      <showvalidation>0</showvalidation>
+      <options>validator:validate_int</options>
+    </input>
+    <input>
+      <name>ans5</name>
+      <type>numerical</type>
+      <tans>t</tans>
+      <boxsize>8</boxsize>
+      <strictsyntax>1</strictsyntax>
+      <insertstars>0</insertstars>
+      <syntaxhint/>
+      <syntaxattribute>0</syntaxattribute>
+      <forbidwords/>
+      <allowwords/>
+      <forbidfloat>0</forbidfloat>
+      <requirelowestterms>0</requirelowestterms>
+      <checkanswertype>0</checkanswertype>
+      <mustverify>0</mustverify>
+      <showvalidation>0</showvalidation>
+      <options/>
+    </input>
+    <prt>
+      <name>prt1</name>
+      <value>1.0000000</value>
+      <autosimplify>1</autosimplify>
+      <feedbackstyle>1</feedbackstyle>
+      <feedbackvariables>
+        <text>k1: lcls(ans1, ta1); q1: lcls(ans1, col1); w1: lcls(ans1, sw1);</text>
+      </feedbackvariables>
+      <node>
+        <name>0</name>
+        <description>Inequality 1</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>k1</sans>
+        <tans><![CDATA["same"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>1.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt1-1-T</trueanswernote>
+        <truefeedback format="html">
+          <text/>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>1</falsenextnode>
+        <falseanswernote>prt1-1-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>1</name>
+        <description>Numbers from the other condition</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>q1</sans>
+        <tans><![CDATA["same"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt1-2-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>You mixed the two conditions. Each condition gives one inequality: for {@rw1@} it uses the two numbers in that sentence only.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>2</falsenextnode>
+        <falseanswernote>prt1-2-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>2</name>
+        <description>Letters swapped</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>w1</sans>
+        <tans><![CDATA["same"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt1-3-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>You matched the numbers to the wrong letters: \(x\) counts the {@i1@}.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>3</falsenextnode>
+        <falseanswernote>prt1-3-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>3</name>
+        <description>Wrong direction</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>k1</sans>
+        <tans><![CDATA["dir"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt1-4-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>Your inequality says the amount used is \({@c1@}\) or more. The amount available is the most that can be used.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>-1</falsenextnode>
+        <falseanswernote>prt1-4-F</falseanswernote>
+        <falsefeedback format="html">
+          <text><![CDATA[<p>For {@rw1@}: multiply the amount for one item by its letter, add, and compare with the amount available.</p>]]></text>
+        </falsefeedback>
+      </node>
+    </prt>
+    <prt>
+      <name>prt2</name>
+      <value>1.0000000</value>
+      <autosimplify>1</autosimplify>
+      <feedbackstyle>1</feedbackstyle>
+      <feedbackvariables>
+        <text>k2: lcls(ans2, ta2); q2: lcls(ans2, col2); w2: lcls(ans2, sw2);</text>
+      </feedbackvariables>
+      <node>
+        <name>0</name>
+        <description>Inequality 2</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>k2</sans>
+        <tans><![CDATA["same"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>1.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt2-1-T</trueanswernote>
+        <truefeedback format="html">
+          <text/>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>1</falsenextnode>
+        <falseanswernote>prt2-1-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>1</name>
+        <description>Numbers from the other condition</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>q2</sans>
+        <tans><![CDATA["same"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt2-2-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>You mixed the two conditions. Each condition gives one inequality: for {@rw2@} it uses the two numbers in that sentence only.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>2</falsenextnode>
+        <falseanswernote>prt2-2-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>2</name>
+        <description>Letters swapped</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>w2</sans>
+        <tans><![CDATA["same"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt2-3-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>You matched the numbers to the wrong letters: \(x\) counts the {@i1@}.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>3</falsenextnode>
+        <falseanswernote>prt2-3-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>3</name>
+        <description>Wrong direction</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>k2</sans>
+        <tans><![CDATA["dir"]]></tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt2-4-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>Your inequality says the amount used is \({@c2@}\) or more. The amount available is the most that can be used.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>-1</falsenextnode>
+        <falseanswernote>prt2-4-F</falseanswernote>
+        <falsefeedback format="html">
+          <text><![CDATA[<p>For {@rw2@}: multiply the amount for one item by its letter, add, and compare with the amount available.</p>]]></text>
+        </falsefeedback>
+      </node>
+    </prt>
+    <prt>
+      <name>prt3</name>
+      <value>1.0000000</value>
+      <autosimplify>1</autosimplify>
+      <feedbackstyle>1</feedbackstyle>
+      <feedbackvariables>
+        <text><![CDATA[inR: is(a1*ans3 + b1*ans4 <= c1 and a2*ans3 + b2*ans4 <= c2 and ans3 >= 0 and ans4 >= 0);]]></text>
+      </feedbackvariables>
+      <node>
+        <name>0</name>
+        <description>Plan satisfies both conditions</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>inR</sans>
+        <tans>true</tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>2</truenextnode>
+        <trueanswernote>prt3-1-T</trueanswernote>
+        <truefeedback format="html">
+          <text/>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>1</falsenextnode>
+        <falseanswernote>prt3-1-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>1</name>
+        <description>Next to the vertex, outside R</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>[ans3, ans4]</sans>
+        <tans>trp</tans>
+        <testoptions/>
+        <quiet>1</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt3-2-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[[[if test='isint']]<p>\(({@trp[1]@}, {@trp[2]@})\) is next to the vertex, but outside R: \({@brkd@}\).</p>[[else]]<p>\(({@trp[1]@}, {@trp[2]@})\) is the vertex rounded to the nearest whole numbers, but it is outside R: \({@brkd@}\). Try the whole-number points round the vertex.</p>[[/if]]]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>-1</falsenextnode>
+        <falseanswernote>prt3-2-F</falseanswernote>
+        <falsefeedback format="html">
+          <text><![CDATA[<p>Your plan breaks a condition: it needs \({@a1*ans3+b1*ans4@}\) {@un[1]@} (there are \({@c1@}\)) and \({@a2*ans3+b2*ans4@}\) {@un[2]@} (there are \({@c2@}\)).</p>]]></text>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>2</name>
+        <description>Best plan</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>Pof(ans3, ans4)</sans>
+        <tans>t</tans>
+        <testoptions/>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>1.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt3-3-T</trueanswernote>
+        <truefeedback format="html">
+          <text/>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>3</falsenextnode>
+        <falseanswernote>prt3-3-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>3</name>
+        <description>Rounded down</description>
+        <answertest>AlgEquiv</answertest>
+        <sans>[ans3, ans4]</sans>
+        <tans>fl</tans>
+        <testoptions/>
+        <quiet>1</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt3-4-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>\(({@fl[1]@}, {@fl[2]@})\) is in R, but rounding both numbers down loses profit: another nearby plan gives more.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>-1</falsenextnode>
+        <falseanswernote>prt3-4-F</falseanswernote>
+        <falsefeedback format="html">
+          <text><![CDATA[<p>Your plan is in R and gives Ksh \({@Pof(ans3, ans4)@}\); a plan near the vertex gives more.</p>]]></text>
+        </falsefeedback>
+      </node>
+    </prt>
+    <prt>
+      <name>prt4</name>
+      <value>1.0000000</value>
+      <autosimplify>1</autosimplify>
+      <feedbackstyle>1</feedbackstyle>
+      <feedbackvariables>
+        <text/>
+      </feedbackvariables>
+      <node>
+        <name>0</name>
+        <description>Greatest profit</description>
+        <answertest>NumAbsolute</answertest>
+        <sans>ans5</sans>
+        <tans>t</tans>
+        <testoptions>0.501</testoptions>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>1.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt4-1-T</trueanswernote>
+        <truefeedback format="html">
+          <text/>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>1</falsenextnode>
+        <falseanswernote>prt4-1-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>1</name>
+        <description>Profit at a vertex</description>
+        <answertest>NumAbsolute</answertest>
+        <sans>ans5</sans>
+        <tans>tv2</tans>
+        <testoptions>0.501</testoptions>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt4-2-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[[[if test='isint']]<p>That is the profit at the far vertex on the \(x\)-axis, which is not the best corner.</p>[[else]]<p>That is the profit at the vertex, which is not a whole-number plan.</p>[[/if]]]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>2</falsenextnode>
+        <falseanswernote>prt4-2-F</falseanswernote>
+        <falsefeedback format="html">
+          <text/>
+        </falsefeedback>
+      </node>
+      <node>
+        <name>2</name>
+        <description>Follow-through</description>
+        <answertest>NumAbsolute</answertest>
+        <sans>ans5</sans>
+        <tans>Pof(ans3, ans4)</tans>
+        <testoptions>0.501</testoptions>
+        <quiet>0</quiet>
+        <truescoremode>=</truescoremode>
+        <truescore>0.0000000</truescore>
+        <truepenalty/>
+        <truenextnode>-1</truenextnode>
+        <trueanswernote>prt4-3-T</trueanswernote>
+        <truefeedback format="html">
+          <text><![CDATA[<p>That is the profit for your plan in (c), but your plan is not the best.</p>]]></text>
+        </truefeedback>
+        <falsescoremode>=</falsescoremode>
+        <falsescore>0.0000000</falsescore>
+        <falsepenalty/>
+        <falsenextnode>-1</falsenextnode>
+        <falseanswernote>prt4-3-F</falseanswernote>
+        <falsefeedback format="html">
+          <text><![CDATA[<p>That is not the profit for your plan in (c), which is \({@pp@} \times {@ans3@} + {@pq@} \times {@ans4@}\). Work it out again, and check that your plan is the best one.</p>]]></text>
+        </falsefeedback>
+      </node>
+    </prt>
+    <deployedseed>4</deployedseed>
+    <deployedseed>5</deployedseed>
+    <deployedseed>15</deployedseed>
+    <deployedseed>8</deployedseed>
+    <deployedseed>24</deployedseed>
+    <deployedseed>1</deployedseed>
+    <deployedseed>3</deployedseed>
+    <deployedseed>10</deployedseed>
+    <deployedseed>2</deployedseed>
+    <deployedseed>17</deployedseed>
+    <qtest>
+      <testcase>1</testcase>
+      <description>Correct</description>
+      <testinput>
+        <name>ans1</name>
+        <value>ta1</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>ta2</value>
+      </testinput>
+      <testinput>
+        <name>ans3</name>
+        <value>bst[1]</value>
+      </testinput>
+      <testinput>
+        <name>ans4</name>
+        <value>bst[2]</value>
+      </testinput>
+      <testinput>
+        <name>ans5</name>
+        <value>t</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt1-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt3</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt3-1-T | prt3-3-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt4</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt4-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>2</testcase>
+      <description>Equivalent forms</description>
+      <testinput>
+        <name>ans1</name>
+        <value><![CDATA[2*a1*x+2*b1*y<=2*c1]]></value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value><![CDATA[c2>=a2*x+b2*y]]></value>
+      </testinput>
+      <testinput>
+        <name>ans3</name>
+        <value>bst[1]</value>
+      </testinput>
+      <testinput>
+        <name>ans4</name>
+        <value>bst[2]</value>
+      </testinput>
+      <testinput>
+        <name>ans5</name>
+        <value>t</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt1-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt3</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt3-1-T | prt3-3-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt4</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt4-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>3</testcase>
+      <description>Conditions mixed; next to the vertex outside R; its profit</description>
+      <testinput>
+        <name>ans1</name>
+        <value>col1</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>col2</value>
+      </testinput>
+      <testinput>
+        <name>ans3</name>
+        <value>trp[1]</value>
+      </testinput>
+      <testinput>
+        <name>ans4</name>
+        <value>trp[2]</value>
+      </testinput>
+      <testinput>
+        <name>ans5</name>
+        <value>ptrp</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-1-F | prt1-2-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt2-1-F | prt2-2-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt3</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt3-1-F | prt3-2-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt4</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt4-1-F | prt4-2-F | prt4-3-T</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>4</testcase>
+      <description>Letters swapped; origin; profit at a vertex</description>
+      <testinput>
+        <name>ans1</name>
+        <value>sw1</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>sw2</value>
+      </testinput>
+      <testinput>
+        <name>ans3</name>
+        <value>0</value>
+      </testinput>
+      <testinput>
+        <name>ans4</name>
+        <value>0</value>
+      </testinput>
+      <testinput>
+        <name>ans5</name>
+        <value>tv2</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-1-F | prt1-2-F | prt1-3-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt2-1-F | prt2-2-F | prt2-3-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt3</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt3-1-T | prt3-3-F | prt3-4-F</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt4</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt4-1-F | prt4-2-T</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>5</testcase>
+      <description>Wrong direction; breaks a condition; generic profit</description>
+      <testinput>
+        <name>ans1</name>
+        <value>dr1</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>dr2</value>
+      </testinput>
+      <testinput>
+        <name>ans3</name>
+        <value>0</value>
+      </testinput>
+      <testinput>
+        <name>ans4</name>
+        <value>c1</value>
+      </testinput>
+      <testinput>
+        <name>ans5</name>
+        <value>t+100</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-1-F | prt1-2-F | prt1-3-F | prt1-4-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt2-1-F | prt2-2-F | prt2-3-F | prt2-4-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt3</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt3-1-F | prt3-2-F</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt4</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt4-1-F | prt4-2-F | prt4-3-F</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>6</testcase>
+      <description>Letters swapped with another number: generic</description>
+      <testinput>
+        <name>ans1</name>
+        <value><![CDATA[a1*y+b1*x<=c1+1]]></value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>ta2</value>
+      </testinput>
+      <testinput>
+        <name>ans3</name>
+        <value>bst[1]</value>
+      </testinput>
+      <testinput>
+        <name>ans4</name>
+        <value>bst[2]</value>
+      </testinput>
+      <testinput>
+        <name>ans5</name>
+        <value>t</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-1-F | prt1-2-F | prt1-3-F | prt1-4-F</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt3</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt3-1-T | prt3-3-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt4</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt4-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+    <qtest>
+      <testcase>7</testcase>
+      <description>Invalid: an expression in (a)</description>
+      <testinput>
+        <name>ans1</name>
+        <value>a1*x+b1*y</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>ta2</value>
+      </testinput>
+      <testinput>
+        <name>ans3</name>
+        <value>bst[1]</value>
+      </testinput>
+      <testinput>
+        <name>ans4</name>
+        <value>bst[2]</value>
+      </testinput>
+      <testinput>
+        <name>ans5</name>
+        <value>t</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore/>
+        <expectedpenalty/>
+        <expectedanswernote>NULL</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt3</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt3-1-T | prt3-3-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt4</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt4-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+  </question>
 </quiz>
