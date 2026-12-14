@@ -19,7 +19,7 @@
                     </p>
                 </li>
                 <li>
-                    <title>Specific Learning Outcomes</title> 
+                    <title>Specific Learning Outcomes</title>
                     <p>
                         Apply sets to real life situations
                     </p>
@@ -41,27 +41,22 @@
         </introduction>
     </objectives>
 
-    <!-- Planning notes (from the Combined Mathematics tab of the Grade 12 Book Structure Mapping sheet)
-         Content summary: Using sets and Venn diagrams to solve real-life classification and survey problems.
-         Suggested activity: Learners solve a real survey problem, e.g. how many households in a village keep cows, goats or both, using data collected from home. -->
-
-    <!-- Section notes (2026-11)
-         SLO: Core and Essential 1.1 (e); reflection (f) in lesson 6.2. Lessons 6.1 and 6.2 as subsections.
-         Activity: as planning notes (households keeping cows, goats or both)
-         Core-only: insight-greatest-and-least-overlap, example-tea-and-dairy, exercises-overlap-challenge,
-         ex-greatest-and-least-overlap (STACK), formula checks in example-traders-at-gikomba
+    <!-- Section notes (2026-12)
+         Focus: applying sets to real-life situations. The methods (Venn diagrams, x for an unknown region,
+         the centre-out method, impossible surveys) were taught in sec-venn-diagrams; this section uses them
+         and does not re-teach them. New here: turning everyday words into set language, using learners'
+         own survey data, interpreting answers in context, checking reports, and an unknown centre.
          STACK: assets/stack/top/1-numbers-and-algebra/01-sets/06-application-of-sets/ -->
 
     <!-- ============================================================ Lesson 6.1 -->
     <subsection xml:id="subsec-surveys-with-two-sets">
-        <title>Surveys with Two Sets</title>
+        <title>Real-Life Problems with Two Sets</title>
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> how to write an unknown region as <m>x</m>, and how to check that a survey is possible.</p></li>
-                <li component="core"><p><alert>Know (Core):</alert> the greatest and least possible overlap of two groups.</p></li>
-                <li><p><alert>Do:</alert> set up and solve an equation for an unknown region, and interpret the answer.</p></li>
-                <li><p><alert>Apply:</alert> households, homes, mobile money and bank accounts.</p></li>
+                <li><p><alert>Know:</alert> the set language for everyday words such as <q>both</q>, <q>either</q>, <q>neither</q>, <q>only</q> and <q>not</q>.</p></li>
+                <li><p><alert>Do:</alert> turn a real-life problem into sets, solve it with a Venn diagram, and answer in words.</p></li>
+                <li><p><alert>Apply:</alert> homes in the community, mobile money and bank accounts, vaccinations, and checking a published report.</p></li>
             </ol>
         </p>
 
@@ -69,35 +64,164 @@
             <title>Problem-Solving and Discovery</title>
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
-                <li><title>Objective</title><p>Learners solve the households problem with a Venn diagram, then with <m>x</m>.</p></li>
-                <li><title>Teacher's Role</title><p>The day before, ask each learner to find out whether five homes near them keep cows, goats, both or neither; combine the results in part (d). Learners record honestly and keep the names of homes private.</p></li>
+                <li><title>Objective</title><p>Groups combine data they collected from homes, draw the Venn diagram, ask each other questions in everyday words, and solve a hidden-number puzzle from another group.</p></li>
+                <li><title>Teacher's Role</title><p>The day before, ask each learner to find out whether five homes near them keep cows, goats, both or neither. Learners record honestly and keep the names of homes private. If data are missing, give groups the sample data in the lesson-plan solution.</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-cows-and-goats">
-            <title>Cows and Goats</title>
+            <title>Animals at Home</title>
             <statement>
-                <p>In a village survey of <m>50</m> households, <m>23</m> keep cows, <m>31</m> keep goats and <m>6</m> keep neither.</p>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Let <m>x</m> households keep both. Write the number in each of the four regions in terms of <m>x</m>.</p>
-                            <solution component="lesson-plan"><p>Cows only <m>23 - x</m>; both <m>x</m>; goats only <m>31 - x</m>; neither <m>6</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>The four regions hold all <m>50</m> households. Write an equation and solve it.</p>
-                            <solution component="lesson-plan"><p><m>(23 - x) + x + (31 - x) + 6 = 50</m>, so <m>60 - x = 50</m> and <m>x = 10</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>How many households keep cows only? Goats only?</p>
-                            <solution component="lesson-plan"><p>Cows only <m>13</m>; goats only <m>21</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Combine the class's data from home (on paper or in a spreadsheet) and draw the Venn diagram.</p>
-                            <solution component="lesson-plan"><p>Answers depend on the class. Check that the four regions add up to the number of homes surveyed.</p></solution>
-                        </li>
-                    </ol>
+                    <term>What you need</term>
                 </p>
+                <p>
+                    A pen, an exercise book and a small piece of paper for each group.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <task>
+                    <statement>
+                        <p>
+                            In your group, give each member a number: <m>1, 2, 3, \ldots</m>. Each member says which of these animals are kept at their home: cows (<m>C</m>), goats (<m>G</m>), dogs (<m>D</m>) and cats (<m>P</m>, for <q>paka</q>). Record the group's results in a table like this one, putting a tick for each animal kept.
+                        </p>
+                        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                            <row header="yes" bottom="medium"><cell halign="left">Member</cell><cell>Cows (<m>C</m>)</cell><cell>Goats (<m>G</m>)</cell><cell>Dogs (<m>D</m>)</cell><cell>Cats (<m>P</m>)</cell></row>
+                            <row bottom="minor"><cell halign="left">1</cell><cell><m>\checkmark</m></cell><cell></cell><cell><m>\checkmark</m></cell><cell></cell></row>
+                            <row bottom="minor"><cell halign="left">2</cell><cell></cell><cell></cell><cell></cell><cell></cell></row>
+                            <row bottom="minor"><cell halign="left">3</cell><cell></cell><cell></cell><cell></cell><cell></cell></row>
+                            <row><cell halign="left"><m>\vdots</m></cell><cell></cell><cell></cell><cell></cell><cell></cell></row>
+                        </tabular>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            The solutions that follow use this sample group of <m>10</m> members:
+                        </p>
+                        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                            <row header="yes" bottom="medium"><cell halign="left">Member</cell><cell>Cows</cell><cell>Goats</cell><cell>Dogs</cell><cell>Cats</cell></row>
+                            <row><cell halign="left">1</cell><cell><m>\checkmark</m></cell><cell></cell><cell><m>\checkmark</m></cell><cell></cell></row>
+                            <row><cell halign="left">2</cell><cell></cell><cell><m>\checkmark</m></cell><cell><m>\checkmark</m></cell><cell><m>\checkmark</m></cell></row>
+                            <row><cell halign="left">3</cell><cell></cell><cell></cell><cell></cell><cell><m>\checkmark</m></cell></row>
+                            <row><cell halign="left">4</cell><cell><m>\checkmark</m></cell><cell><m>\checkmark</m></cell><cell><m>\checkmark</m></cell><cell></cell></row>
+                            <row><cell halign="left">5</cell><cell></cell><cell></cell><cell><m>\checkmark</m></cell><cell></cell></row>
+                            <row><cell halign="left">6</cell><cell></cell><cell></cell><cell></cell><cell></cell></row>
+                            <row><cell halign="left">7</cell><cell></cell><cell><m>\checkmark</m></cell><cell></cell><cell><m>\checkmark</m></cell></row>
+                            <row><cell halign="left">8</cell><cell><m>\checkmark</m></cell><cell></cell><cell><m>\checkmark</m></cell><cell><m>\checkmark</m></cell></row>
+                            <row><cell halign="left">9</cell><cell></cell><cell></cell><cell><m>\checkmark</m></cell><cell><m>\checkmark</m></cell></row>
+                            <row><cell halign="left">10</cell><cell></cell><cell><m>\checkmark</m></cell><cell></cell><cell></cell></row>
+                        </tabular>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Choose any two of the four animals, for example cows and goats, or dogs and cats. Let <m>\xi</m> be the set of homes in your group, and use the letters from the table for the two sets you chose.
+                        </p>
+                        <p>
+                            Copy this Venn diagram. Label the circles with your two letters and write each member's number in the region where that home belongs.
+                        </p>
+                        <image width="45%">
+                            <description>An empty Venn diagram: a rectangle labelled xi containing two overlapping circles, labelled First animal and Second animal.</description>
+                            <latex-image label="img-animals-at-home-blank">
+                            \begin{tikzpicture}
+                                \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                                \node at (-3.6,2.4) {$\xi$};
+                                \draw[thick] (-1,0) circle (1.7);
+                                \draw[thick] (1,0) circle (1.7);
+                                \node[anchor=west,font=\small] at (-3.2,2.4) {First animal};
+                                \node[anchor=east,font=\small] at (3.85,2.4) {Second animal};
+                            \end{tikzpicture}
+                            </latex-image>
+                        </image>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            The sample group chose dogs (<m>D</m>) and cats (<m>P</m>):
+                        </p>
+                        <image width="55%">
+                            <description>A Venn diagram for dogs D and cats P in the sample group. Dogs only: members 1, 4, 5. Both: members 2, 8, 9. Cats only: members 3, 7. Neither: members 6, 10.</description>
+                            <latex-image label="img-animals-at-home-sample">
+                            \begin{tikzpicture}
+                                \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                                \node at (-3.6,2.4) {$\xi$};
+                                \draw[thick] (-1,0) circle (1.7);
+                                \node[anchor=west] at (-3.2,2.4) {Dogs ($D$)};
+                                \draw[thick] (1,0) circle (1.7);
+                                \node[anchor=east] at (3.85,2.4) {Cats ($P$)};
+                                \node at (-1.75,0) {$1,\ 4,\ 5$};
+                                \node at (0,0) {$2,\ 8,\ 9$};
+                                \node at (1.75,0) {$3,\ 7$};
+                                \node at (-3.1,-2.2) {$6,\ 10$};
+                            \end{tikzpicture}
+                            </latex-image>
+                        </image>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Using your two letters, write each of these in set notation and find how many homes it describes. The first one is done for dogs and cats.
+                        </p>
+                        <p>
+                            <ol marker="(a)">
+                                <li><p>homes that keep <em>both</em> animals (for dogs and cats: <m>D \cap P</m>);</p></li>
+                                <li><p>homes that keep <em>only</em> the first animal;</p></li>
+                                <li><p>homes that keep <em>either</em> the first animal <em>or</em> the second, or both;</p></li>
+                                <li><p>homes that keep <em>neither</em> animal.</p></li>
+                            </ol>
+                        </p>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            <ol marker="(a)">
+                                <li><p><m>D \cap P</m>: <m>3</m> homes.</p></li>
+                                <li><p><m>D \cap P'</m>: <m>3</m> homes.</p></li>
+                                <li><p><m>D \cup P</m>: <m>3 + 3 + 2 = 8</m> homes.</p></li>
+                                <li><p><m>(D \cup P)'</m>: <m>2</m> homes.</p></li>
+                            </ol>
+                        </p>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Make a puzzle for another group. On the small piece of paper, write the two animals you chose, <m>n(\xi)</m>, the number of homes keeping each animal, and the number keeping neither. Keep the number keeping both a secret.
+                        </p>
+                        <p>
+                            Swap puzzles with another group. Find how many homes on their puzzle keep both animals, then check your answer with them.
+                        </p>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            The sample puzzle reads: dogs and cats, <m>n(\xi) = 10</m>, <m>n(D) = 6</m>, <m>n(P) = 5</m>, neither <m>2</m>. Letting <m>x</m> homes keep both, the regions are <m>6 - x</m>, <m>x</m>, <m>5 - x</m> and <m>2</m>, so <m>13 - x = 10</m> and <m>x = 3</m>.
+                        </p>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Which of your two animals is kept by more homes in your group? Why might some homes keep dogs or cats but not cows or goats? Did other groups choose the same pair of animals?
+                        </p>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            Answers depend on the group. In the sample, more homes keep dogs (<m>6</m>) than cats (<m>5</m>). Homes in towns, or with little land, may keep dogs or cats because cows and goats need grazing space and cost more to feed.
+                        </p>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            A survey of <m>30</m> homes found that <m>18</m> keep goats, <m>12</m> keep cows and <m>5</m> keep neither. How many homes keep only goats?
+                        </p>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            Let <m>x</m> homes keep both. Then <m>(18 - x) + x + (12 - x) + 5 = 30</m>, so <m>35 - x = 30</m> and <m>x = 5</m>. Only goats: <m>18 - 5 = 13</m> homes.
+                        </p>
+                    </solution>
+                </task>
             </statement>
         </activity>
 
@@ -106,80 +230,199 @@
             <p>
                 <dl>
                     <li><title>Suggested Time</title><p>8 minutes</p></li>
-                    <li><title>Objective</title><p>To set out the method with one unknown region.</p></li>
+                    <li><title>Objective</title><p>To turn everyday words into set language and set out the steps for a real-life problem.</p></li>
                 </dl>
             </p>
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> parts (a) and (b) are the method: one unknown region, every region in terms of it, one equation.</p></li>
-                    <li><p>Every person is in exactly one region, so the regions add up to the total.</p></li>
-                    <li><p>Check the answer: no region may be negative.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> in task 2, learners turned words such as <q>both</q> and <q>neither</q> into set notation before counting.</p></li>
+                    <li><p>Every answer to a real-life problem ends with a sentence in words, and is checked against the situation.</p></li>
                 </ol>
             </paragraphs>
         </axiom>
 
-        <insight xml:id="insight-using-x-for-an-unknown-region">
-            <title>Using <m>x</m> for an Unknown Region</title>
-            <p>When a survey does not give the number in a region, call it <m>x</m> and write every other region in terms of <m>x</m>. Every person is in exactly one region, so the regions add up to the total. Solve the equation, then check that no region is negative and that every set total is right. If a region comes out negative, or the regions cannot add up to the total, the survey data contain a mistake.</p>
+        <insight xml:id="insight-solving-real-life-problems-with-sets">
+            <title>Solving Real-Life Problems with Sets</title>
+            <p>
+                Real-life problems are written in everyday words. The first step is to turn the words into set language:
+            </p>
+            <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
+                <row header="yes" bottom="medium"><cell>Words in the problem</cell><cell>Set language</cell></row>
+                <row bottom="minor"><cell>everyone in the survey</cell><cell><m>\xi</m></cell></row>
+                <row bottom="minor"><cell>both <m>A</m> and <m>B</m></cell><cell><m>A \cap B</m></cell></row>
+                <row bottom="minor"><cell>either <m>A</m> or <m>B</m> (or both), at least one of them</cell><cell><m>A \cup B</m></cell></row>
+                <row bottom="minor"><cell><m>A</m> only, <m>A</m> but not <m>B</m></cell><cell> <m>A \cap B'</m> or <m>A - B</m></cell></row>
+                <row bottom="minor"><cell>not <m>A</m></cell><cell><m>A'</m></cell></row>
+                <row><cell>neither <m>A</m> nor <m>B</m></cell><cell><m>(A \cup B)'</m></cell></row>
+            </tabular>
+            <p>
+                Then:
+            </p>
+            <p>
+                <ol>
+                    <li><p>Name <m>\xi</m> and the sets, using letters that remind you what they stand for.</p></li>
+                    <li><p>Draw the Venn diagram. Fill in the regions you know, and call an unknown region <m>x</m>.</p></li>
+                    <li><p>Solve for <m>x</m> and find the region or set the question asks for.</p></li>
+                    <li><p>Answer in a sentence, in the words of the problem.</p></li>
+                    <li><p>Check that the answer makes sense. If the data give a negative region, the survey or report contains a mistake.</p></li>
+                </ol>
+            </p>
+    
         </insight>
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
 
-        <example xml:id="example-solar-lamps-and-water-tanks">
-            <title>Solar Lamps and Water Tanks</title>
+        <example xml:id="example-mobile-money-and-bank-accounts">
             <statement>
-                <p>Of <m>70</m> homes in a village, <m>41</m> have a solar lamp, <m>33</m> have a water tank and <m>5</m> have neither. How many have both?</p>
+                <p>
+                    A SACCO in Machakos surveyed its <m>120</m> members. <m>85</m> use mobile money (<m>M</m>), <m>47</m> have a bank account (<m>B</m>) and <m>9</m> use neither.
+                </p>
+                <p>
+                    <ol marker="(a)">
+                        <li><p>Represent the information on a Venn diagram.</p></li>
+                        <li><p>How many members use both?</p></li>
+                        <li><p>The SACCO wants to help members who use mobile money but have no bank account to open one. Write this group in set notation and find how many members it should contact.</p></li>
+                    </ol>
+                </p>
             </statement>
             <solution>
-                <p>Let <m>x</m> homes have both. Then <m>(41 - x) + x + (33 - x) + 5 = 70</m>, so <m>79 - x = 70</m> and <m>x = 9</m>. Nine homes have both.</p>
+                <p>
+                    <ol marker="(a)">
+                        <li>
+                            <p>
+                                Let <m>x</m> members use both. The regions are <m>M</m> only <m>85 - x</m>, both <m>x</m>, <m>B</m> only <m>47 - x</m> and neither <m>9</m>. They add up to all <m>120</m> members:
+                                <md>
+                                    <mrow>(85 - x) + x + (47 - x) + 9 \amp= 120</mrow>
+                                    <mrow>141 - x \amp= 120</mrow>
+                                    <mrow>x \amp= 21</mrow>
+                                </md>
+                            </p>
+                            <image width="55%">
+                                <description>A Venn diagram for mobile money M and bank account B among 120 SACCO members. Mobile money only 64; both 21; bank only 26; neither 9.</description>
+                                <latex-image label="img-sacco-mobile-money-and-bank">
+                                \begin{tikzpicture}[scale=0.85]
+                                    \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                                    \node at (-3.6,2.4) {$\xi$};
+                                    \draw[thick] (-1,0) circle (1.7);
+                                    \node[anchor=west] at (-3.3,2.4) {Mobile money ($M$)};
+                                    \draw[thick] (1,0) circle (1.7);
+                                    \node[anchor=east] at (3.85,2.4) {Bank ($B$)};
+                                    \node at (-1.8,0) {$64$};
+                                    \node at (0,0) {$21$};
+                                    \node at (1.8,0) {$26$};
+                                    \node at (-3.4,-2.35) {$9$};
+                                \end{tikzpicture}
+                                </latex-image>
+                            </image>
+                        </li>
+                        <li><p><m>21</m> members use both mobile money and a bank account.</p></li>
+                        <li><p>The group is <m>M - B</m>, with <m>85 - 21 = 64</m> members. The SACCO should contact <m>64</m> members.</p></li>
+                    </ol>
+                </p>
+                <p>
+                    Check: <m>64 + 21 + 26 + 9 = 120</m>.
+                </p>
             </solution>
         </example>
 
-        <example xml:id="example-regions-in-terms-of-x">
-            <title>Regions in Terms of <m>x</m></title>
+        <example xml:id="example-following-up-vaccinations">
             <statement>
-                <p>In a class of <m>48</m>, the number who play football only is three times the number who play both football and volleyball. <m>14</m> play volleyball only and <m>6</m> play neither. How many play football?</p>
+                <p>
+                    A health clinic in Kisii has records for <m>200</m> children. <m>168</m> have had the polio vaccine (<m>P</m>), <m>152</m> the measles vaccine (<m>M</m>), and <m>140</m> have had both. A community health worker visits every child who has missed at least one of the two vaccines.
+                </p>
+                <p>
+                    <ol marker="(a)">
+                        <li><p>Write <q>children who have missed at least one vaccine</q> in set notation.</p></li>
+                        <li><p>How many children will the health worker visit?</p></li>
+                        <li><p>How many children have missed both vaccines?</p></li>
+                    </ol>
+                </p>
             </statement>
             <solution>
-                <p>Let <m>x</m> play both, so <m>3x</m> play football only. Then <m>3x + x + 14 + 6 = 48</m>, so <m>4x = 28</m> and <m>x = 7</m>. Football: <m>3 \times 7 + 7 = 28</m>.</p>
+                <p>
+                    Fill the diagram from the overlap: both <m>140</m>, <m>P</m> only <m>168 - 140 = 28</m>, <m>M</m> only <m>152 - 140 = 12</m>, and neither <m>200 - (28 + 140 + 12) = 20</m>.
+                </p>
+                <image width="55%">
+                    <description>A Venn diagram for the polio vaccine P and the measles vaccine M among 200 children. Polio only 28; both 140; measles only 12; neither 20.</description>
+                    <latex-image label="img-clinic-polio-and-measles">
+                    \begin{tikzpicture}[scale=0.85]
+                        \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                        \node at (-3.6,2.4) {$\xi$};
+                        \draw[thick] (-1,0) circle (1.7);
+                        \node[anchor=west] at (-3.3,2.4) {Polio ($P$)};
+                        \draw[thick] (1,0) circle (1.7);
+                        \node[anchor=east] at (3.85,2.4) {Measles ($M$)};
+                        \node at (-1.8,0) {$28$};
+                        \node at (0,0) {$140$};
+                        \node at (1.8,0) {$12$};
+                        \node at (-3.4,-2.35) {$20$};
+                    \end{tikzpicture}
+                    </latex-image>
+                </image>
+                <p>
+                    <ol marker="(a)">
+                        <li><p>Missing at least one vaccine means not having both: <m>(P \cap M)'</m>.</p></li>
+                        <li><p><m>n((P \cap M)') = 200 - 140 = 60</m>, that is, <m>28 + 12 + 20</m>. The health worker will visit <m>60</m> children.</p></li>
+                        <li><p>Missing both means having neither: <m>n((P \cup M)') = 20</m> children.</p></li>
+                    </ol>
+                </p>
             </solution>
         </example>
 
-        <example xml:id="example-an-impossible-survey">
-            <title>An Impossible Survey</title>
+        <example xml:id="example-checking-a-report">
             <statement>
-                <p>A report says that of <m>40</m> learners, <m>26</m> take subject <m>A</m>, <m>21</m> take subject <m>B</m>, <m>5</m> take both and <m>3</m> take neither. Is this possible?</p>
+                <p>
+                    A county agriculture officer surveyed <m>500</m> farmers. Her report says that <m>320</m> use fertiliser (<m>F</m>), <m>260</m> use certified seed (<m>S</m>), <m>60</m> use both and <m>10</m> use neither.
+                </p>
+                <p>
+                    <ol marker="(a)">
+                        <li><p>Show that the report cannot be correct.</p></li>
+                        <li><p>The officer checks her notes and finds that only the number using both was copied wrongly. Find the correct number.</p></li>
+                        <li><p>Hence find how many farmers use certified seed only, and write a sentence for the corrected report.</p></li>
+                    </ol>
+                </p>
             </statement>
             <solution>
-                <p><m>n(A \cup B) = 26 + 21 - 5 = 42</m>, which is more than the <m>40</m> learners in the class (and <m>3</m> more take neither). The report must contain an error.</p>
-            </solution>
-        </example>
-
-        <insight xml:id="insight-greatest-and-least-overlap" component="core">
-            <title>Greatest and Least Overlap</title>
-            <p>When only <m>n(\xi)</m>, <m>n(A)</m> and <m>n(B)</m> are known, the overlap <m>n(A \cap B)</m> can vary.
-                <ul>
-                    <li><p>It is greatest when the smaller set lies inside the larger one: the greatest possible <m>n(A \cap B)</m> is the smaller of <m>n(A)</m> and <m>n(B)</m>.</p></li>
-                    <li><p>It is least when <m>n(A \cup B)</m> is as big as possible. Since <m>n(A \cap B) = n(A) + n(B) - n(A \cup B)</m> and <m>n(A \cup B) \le n(\xi)</m>, the least possible overlap is <m>n(A) + n(B) - n(\xi)</m> when this is positive, and <m>0</m> otherwise.</p></li>
-                </ul>
-            </p>
-        </insight>
-
-        <example xml:id="example-tea-and-dairy" component="core">
-            <title>Tea and Dairy</title>
-            <statement>
-                <p>A cooperative in Kirinyaga has <m>130</m> farmers. <m>96</m> grow tea and <m>58</m> keep dairy cows. Find the greatest and least possible numbers who do both.</p>
-            </statement>
-            <solution>
-                <p>Greatest: all <m>58</m> dairy farmers also grow tea, so <m>58</m>. Least: <m>96 + 58 - 130 = 24</m>, when every farmer does at least one of the two.</p>
+                <p>
+                    <ol marker="(a)">
+                        <li><p>With <m>60</m> in the overlap, <m>F</m> only is <m>320 - 60 = 260</m> and <m>S</m> only is <m>260 - 60 = 200</m>. The four regions add up to <m>260 + 60 + 200 + 10 = 530</m>, but only <m>500</m> farmers were surveyed. So the report cannot be correct.</p></li>
+                        <li>
+                            <p>
+                                Let <m>x</m> farmers use both. Then
+                                <md>
+                                    <mrow>(320 - x) + x + (260 - x) + 10 \amp= 500</mrow>
+                                    <mrow>590 - x \amp= 500</mrow>
+                                    <mrow>x \amp= 90</mrow>
+                                </md>
+                                <m>90</m> farmers use both. The corrected report gives this Venn diagram:
+                            </p>
+                            <image width="55%">
+                                <description>A Venn diagram of 500 farmers. Fertiliser only: 230. Both fertiliser and certified seed: 90. Certified seed only: 170. Neither: 10.</description>
+                                <latex-image label="img-checking-a-report-corrected">
+                                \begin{tikzpicture}
+                                    \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                                    \node[anchor=west] at (-3.9,2.4) {$\xi = 500$};
+                                    \draw[thick] (-1,0) circle (1.7);
+                                    \draw[thick] (1,0) circle (1.7);
+                                    \node[anchor=west] at (-2.1,2.4) {Fertiliser ($F$)};
+                                    \node[anchor=east] at (3.85,2.4) {Seed ($S$)};
+                                    \node at (-1.75,0) {$230$};
+                                    \node at (0,0) {$90$};
+                                    \node at (1.75,0) {$170$};
+                                    \node at (-3.1,-2.2) {$10$};
+                                \end{tikzpicture}
+                                </latex-image>
+                            </image>
+                        </li>
+                        <li><p><m>S</m> only is <m>260 - 90 = 170</m>. Corrected report: <q>Of the <m>500</m> farmers surveyed, <m>90</m> use both fertiliser and certified seed, and <m>170</m> use certified seed only.</q></p></li>
+                    </ol>
+                </p>
             </solution>
         </example>
 
         <xi:include href="../lesson-plan-templates/assessment-intro.ptx" />
         <xi:include href="../lesson-plan-templates/checkpoint.ptx" />
-
-        <p>Type a set inside curly brackets with commas between the elements, for example <c>{2, 5, 9}</c>. On most phone keyboards the curly brackets are on the second page of symbols: tap <c>?123</c> (or <c>123</c>), then <c>=\&lt;</c> (or <c>#+=</c>). Type the empty set as <c>{}</c>. Type a count as a whole number.</p>
 
         <exercise xml:id="ex-two-set-survey-with-an-unknown">
             <!--<title></title>-->
@@ -197,34 +440,116 @@
         </exercise>
 
         <exercises xml:id="exercises-surveys-with-two-sets">
+            <exercise xml:id="ex-words-to-sets">
+                <statement>
+                    <p>
+                        Shoppers at a supermarket in Eldoret were asked how they pay. Let <m>M</m> be the set of shoppers who pay by mobile money and <m>C</m> the set who pay in cash. Write each group in set notation.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>Shoppers who use both.</p></li>
+                            <li><p>Shoppers who pay by mobile money but not in cash.</p></li>
+                            <li><p>Shoppers who use at least one of the two.</p></li>
+                            <li><p>Shoppers who do not pay in cash.</p></li>
+                            <li><p>Shoppers who use neither.</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p><m>M \cap C</m></p></li>
+                            <li><p><m>M - C</m></p></li>
+                            <li><p><m>M \cup C</m></p></li>
+                            <li><p><m>C'</m></p></li>
+                            <li><p><m>(M \cup C)'</m></p></li>
+                        </ol>
+                    </p>
+                </answer>
+            </exercise>
             <exercise xml:id="ex-reflector-jackets">
-                <statement><p>Of <m>55</m> boda boda riders in Nakuru, <m>38</m> wear a reflector jacket, <m>29</m> have a phone holder and <m>4</m> have neither. How many have both?</p></statement>
-                <answer><p><m>16</m></p></answer>
+                <statement>
+                    <p>
+                        Of <m>55</m> boda boda riders in Nakuru, <m>38</m> wear a reflector jacket, <m>29</m> have a phone holder and <m>4</m> have neither.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>How many riders have both?</p></li>
+                            <li><p>Road safety officers want to give a free reflector jacket to every rider who does not wear one. How many jackets do they need?</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p><m>(38 - x) + x + (29 - x) + 4 = 55</m> gives <m>x = 16</m>: <m>16</m> riders have both.</p></li>
+                            <li><p>Riders without a jacket: <m>55 - 38 = 17</m>. They need <m>17</m> jackets.</p></li>
+                        </ol>
+                    </p>
+                </answer>
             </exercise>
             <exercise xml:id="ex-business-and-computer">
-                <statement><p>In a class of <m>72</m>, the number who take Business Studies only is <m>2x</m>, Computer Studies only <m>x + 6</m>, both <m>x</m>, and <m>10</m> take neither. Find <m>x</m>.</p></statement>
-                <answer><p><m>x = 14</m></p></answer>
-                <solution><p><m>2x + (x + 6) + x + 10 = 72</m>, so <m>4x + 16 = 72</m> and <m>x = 14</m>.</p></solution>
+                <statement>
+                    <p>
+                        In a class of <m>72</m> learners, the number who take Business Studies only is <m>2x</m>, Computer Studies only is <m>x + 6</m>, both is <m>x</m>, and <m>10</m> take neither.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>Find <m>x</m>.</p></li>
+                            <li><p>How many learners take Business Studies altogether? Computer Studies altogether?</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p><m>2x + (x + 6) + x + 10 = 72</m>, so <m>4x + 16 = 72</m> and <m>x = 14</m>.</p></li>
+                            <li><p>Business Studies: <m>2x + x = 42</m> learners. Computer Studies: <m>(x + 6) + x = 34</m> learners.</p></li>
+                        </ol>
+                    </p>
+                </answer>
             </exercise>
-            <exercise xml:id="ex-sixty-twelve-none">
-                <statement><p>Of <m>60</m> learners, <m>12</m> take neither Geography nor History, <m>31</m> take Geography and <m>26</m> take History. How many take both?</p></statement>
-                <answer><p><m>9</m></p></answer>
+            <exercise xml:id="ex-matatus-wifi-and-screens">
+                <statement>
+                    <p>
+                        A matatu SACCO has <m>60</m> matatus. <m>31</m> have Wi-Fi, <m>26</m> have a screen and <m>12</m> have neither.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>How many matatus have both?</p></li>
+                            <li><p>How many have Wi-Fi but no screen?</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p><m>(31 - x) + x + (26 - x) + 12 = 60</m> gives <m>x = 9</m>: <m>9</m> matatus have both.</p></li>
+                            <li><p><m>31 - 9 = 22</m> matatus.</p></li>
+                        </ol>
+                    </p>
+                </answer>
             </exercise>
             <exercise xml:id="ex-impossible-report">
-                <statement><p>A report on <m>36</m> learners says <m>21</m> are in the choir, <m>19</m> in the drama club, <m>3</m> in both and <m>2</m> in neither. Is this possible?</p></statement>
-                <answer><p>No: <m>n(C \cup D) = 21 + 19 - 3 = 37 \gt 36</m>.</p></answer>
-            </exercise>
-            <exercise xml:id="ex-solar-check">
-                <statement><p>Check the answer to <xref ref="example-solar-lamps-and-water-tanks"/> by adding the four regions.</p></statement>
-                <answer><p><m>32 + 9 + 24 + 5 = 70</m></p></answer>
-            </exercise>
-        </exercises>
-
-        <exercises xml:id="exercises-overlap-challenge" component="core">
-            <title>Challenge for Core</title>
-            <exercise xml:id="ex-rice-and-chapati-overlap">
-                <statement><p>In a class of <m>50</m>, <m>36</m> learners like rice and <m>29</m> like chapati. Find the greatest and least possible numbers who like both.</p></statement>
-                <answer><p>Greatest <m>29</m>; least <m>36 + 29 - 50 = 15</m></p></answer>
+                <statement>
+                    <p>
+                        A report on <m>36</m> learners says <m>21</m> are in the choir (<m>C</m>), <m>19</m> in the drama club (<m>D</m>), <m>3</m> in both and <m>2</m> in neither.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>Show that the report cannot be correct.</p></li>
+                            <li><p>If only the number in both is wrong, what should it be?</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>The regions would be <m>C</m> only <m>18</m>, both <m>3</m>, <m>D</m> only <m>16</m> and neither <m>2</m>, which add up to <m>39</m>, more than the <m>36</m> learners.</p></li>
+                            <li><p><m>(21 - x) + x + (19 - x) + 2 = 36</m> gives <m>x = 6</m>.</p></li>
+                        </ol>
+                    </p>
+                </answer>
             </exercise>
         </exercises>
 
@@ -234,12 +559,11 @@
                 <title>Differentiation Strategies</title>
                 <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
-                    <row><cell>Struggling Learners (Support)</cell><cell>Work through the activity and <xref ref="example-solar-lamps-and-water-tanks"/>. Assign <xref ref="ex-reflector-jackets"/> and <xref ref="ex-solar-check"/>.</cell></row>
+                    <row><cell>Struggling Learners (Support)</cell><cell>Work through the activity and <xref ref="example-mobile-money-and-bank-accounts"/> with a card of the words-to-sets table in <xref ref="insight-solving-real-life-problems-with-sets"/>. Assign <xref ref="ex-words-to-sets"/> and <xref ref="ex-reflector-jackets"/>.</cell></row>
                     <row><cell>On-Level Learners (Core)</cell><cell>Full activity and all examples. Assign all the exercises.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell><xref ref="ex-impossible-report"/>, then change one number in it to make the report possible.</cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises. Extension: find a survey result in a newspaper or online report, check whether its numbers are possible, and present your check to the class.</cell></row>
                 </tabular>
             </table>
-            <p component="core">Core: advanced learners also work through <xref ref="ex-rice-and-chapati-overlap"/>.</p>
         </axiom>
 
         <xi:include href="../lesson-plan-templates/assessment-methods.ptx" />
@@ -248,13 +572,13 @@
 
     <!-- ============================================================ Lesson 6.2 -->
     <subsection xml:id="subsec-surveys-with-three-sets">
-        <title>Surveys with Three Sets</title>
+        <title>Real-Life Problems with Three Sets</title>
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> the centre as <m>x</m>; the difference between <q>exactly two</q> counts and pair totals.</p></li>
-                <li><p><alert>Do:</alert> solve for the centre and complete a three-set diagram.</p></li>
-                <li><p><alert>Apply:</alert> clubs, foods and market traders; reflect on how sets help us count.</p></li>
+                <li><p><alert>Know:</alert> the difference between <q>exactly two</q> counts and <q>both</q> counts in a survey.</p></li>
+                <li><p><alert>Do:</alert> find an unknown number in all three sets, complete the diagram and answer in words.</p></li>
+                <li><p><alert>Apply:</alert> a school survey, languages, market traders and lunch choices; reflect on how sets help us count.</p></li>
             </ol>
         </p>
 
@@ -262,35 +586,153 @@
             <title>Problem-Solving and Discovery</title>
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
-                <li><title>Objective</title><p>Learners find an unknown centre by writing every region in terms of <m>x</m>.</p></li>
-                <li><title>Teacher's Role</title><p>Stress the words <q>exactly two</q>: these counts do not include the centre.</p></li>
+                <li><title>Objective</title><p>Groups survey <m>20</m> classmates on three school activities, then set another group a puzzle with the centre hidden.</p></li>
+                <li><title>Teacher's Role</title><p>Stress the words <q>exactly two</q>: these counts do not include the learners in all three. Remind learners to ask politely and keep answers private.</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-three-clubs">
-            <title>Three Clubs</title>
-            <statement>
-                <p>A school asked <m>40</m> learners about three clubs. <m>18</m> are in Drama, <m>19</m> in Music and <m>21</m> in the Environment club. Exactly <m>4</m> are in Drama and Music only, <m>5</m> in Drama and Environment only, and <m>5</m> in Music and Environment only. <m>2</m> are in none of the three. Let <m>x</m> be the number in all three.</p>
+
+             <statement>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Write the number in Drama only, Music only and Environment only in terms of <m>x</m>.</p>
-                            <solution component="lesson-plan"><p>Drama only <m>18 - 4 - 5 - x = 9 - x</m>; Music only <m>19 - 4 - 5 - x = 10 - x</m>; Environment only <m>21 - 5 - 5 - x = 11 - x</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Add all eight regions.</p>
-                            <solution component="lesson-plan"><p><m>(9 - x) + (10 - x) + (11 - x) + 4 + 5 + 5 + x + 2 = 46 - 2x</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Solve <m>46 - 2x = 40</m>.</p>
-                            <solution component="lesson-plan"><p><m>2x = 6</m>, so <m>x = 3</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Complete the Venn diagram.</p>
-                            <solution component="lesson-plan"><p>Drama only <m>6</m>, Music only <m>7</m>, Environment only <m>8</m>; the exactly-two regions <m>4</m>, <m>5</m>, <m>5</m>; centre <m>3</m>; none <m>2</m>. Check: <m>6 + 7 + 8 + 4 + 5 + 5 + 3 + 2 = 40</m>.</p></solution>
-                        </li>
-                    </ol>
+                    <term>What you need</term>
                 </p>
+                <p>
+                    Chalk / marker pen, an exercise book and a pen.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <task>
+                    <statement>
+                        <p>
+                            As a class, choose three clubs, for example Drama (<m>D</m>), Music (<m>M</m>) and the Environment club (<m>E</m>).</p>
+                            <p> Decide which region of the Venn diagram on the board you belong to.</p>
+                            <p> When your row is called, go to the board and make one tally mark in that region. If you are in none of the three clubs, make your mark outside the circles.
+                        </p>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            The solutions that follow use this sample class of <m>40</m> learners:
+                        </p>
+                        <image width="60%">
+                            <description>A three-set Venn diagram for Drama D, Music M and Environment E. Drama only 6; Drama and Music only 4; Music only 7; Drama and Environment only 5; all three 3; Music and Environment only 5; Environment only 8; none 2.</description>
+                            <latex-image label="img-three-clubs-sample">
+                            \begin{tikzpicture}[scale=0.85]
+                                \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                                \node at (-3.6,2.4) {$\xi$};
+                                \draw[thick] (-0.85,0.55) circle (1.55);
+                                \node[anchor=west] at (-3.35,2.4) {Drama ($D$)};
+                                \draw[thick] (0.85,0.55) circle (1.55);
+                                \node[anchor=east] at (3.85,2.4) {Music ($M$)};
+                                \draw[thick] (0,-0.9) circle (1.55);
+                                \node[anchor=east] at (3.9,-2.45) {Environment ($E$)};
+                                \node at (-1.6,1.0) {$6$};
+                                \node at (0,1.35) {$4$};
+                                \node at (1.6,1.0) {$7$};
+                                \node at (-1.05,-0.55) {$5$};
+                                \node at (0,0.05) {$3$};
+                                \node at (1.05,-0.55) {$5$};
+                                \node at (0,-1.85) {$8$};
+                                \node at (-3.4,-2.4) {$2$};
+                            \end{tikzpicture}
+                            </latex-image>
+                        </image>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            In groups, copy the class diagram into your book, writing the count in each region. Then find how many learners:
+                        </p>
+                        <p>
+                            <ol marker="(a)">
+                                <li><p>are in the class, <m>n(\xi)</m>;</p></li>
+                                <li><p>are in the first club <em>only</em>;</p></li>
+                                <li><p>are in <em>exactly two</em> of the clubs;</p></li>
+                                <li><p>are in <em>at least one</em> of the clubs;</p></li>
+                                <li><p>are in <em>none</em> of the clubs.</p></li>
+                            </ol>
+                        </p>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            <ol marker="(a)">
+                                <li><p><m>n(\xi) = 40</m>.</p></li>
+                                <li><p>Drama only: <m>6</m>.</p></li>
+                                <li><p>Exactly two: <m>4 + 5 + 5 = 14</m>.</p></li>
+                                <li><p><m>n(D \cup M \cup E) = 40 - 2 = 38</m>.</p></li>
+                                <li><p><m>n(D \cup M \cup E)' = 2</m>.</p></li>
+                            </ol>
+                        </p>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            The school can give one extra practice afternoon to only one of the three clubs. Which club would you choose? Give a reason using numbers from the diagram.
+                        </p>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            Answers will vary but must use the diagram. For example: the Environment club, because it has the most members, <m>n(E) = 21</m>, and the most learners who belong to it only (<m>8</m>), so the afternoon helps the most learners who have no other club.
+                        </p>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            The patron of a nearby school asked <m>39</m> learners about the same three clubs. Her record shows:
+                        </p>
+                        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                            <row header="yes" bottom="medium"><cell halign="left">Club</cell><cell>Members</cell></row>
+                            <row bottom="minor"><cell halign="left">Drama (<m>D</m>)</cell><cell><m>16</m></cell></row>
+                            <row bottom="minor"><cell halign="left">Music (<m>M</m>)</cell><cell><m>18</m></cell></row>
+                            <row><cell halign="left">Environment (<m>E</m>)</cell><cell><m>20</m></cell></row>
+                        </tabular>
+                        <p>
+                            She also filled in the diagram below: the number in exactly two clubs and the number in none. She forgot to record how many learners are in all three clubs.
+                        </p>
+                        <image width="55%">
+                            <description>A three-set Venn diagram of 39 learners for Drama D, Music M and Environment E. Drama and Music only: 3. Drama and Environment only: 2. Music and Environment only: 5. None: 3. All three: x. The three "only" regions are marked with question marks.</description>
+                            <latex-image label="img-three-clubs-puzzle">
+                            \begin{tikzpicture}[scale=0.85]
+                            \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                            \node[anchor=west] at (-3.95,2.4) {$\xi = 39$};
+                            \draw[thick] (-0.85,0.55) circle (1.55);
+                            \draw[thick] (0.85,0.55) circle (1.55);
+                            \draw[thick] (0,-0.9) circle (1.55);
+                            \node[anchor=west] at (-2.45,2.4) {Drama ($D$)};
+                            \node[anchor=east] at (3.85,2.4) {Music ($M$)};
+                            \node[anchor=east] at (3.9,-2.45) {Environment ($E$)};
+                            \node at (-1.6,1.0) {$?$};
+                            \node at (0,1.35) {$3$};
+                            \node at (1.6,1.0) {$?$};
+                            \node at (-1.05,-0.55) {$2$};
+                            \node at (0,0.05) {$x$};
+                            \node at (1.05,-0.55) {$5$};
+                            \node at (0,-1.85) {$?$};
+                            \node at (-3.4,-2.4) {$3$};
+                            \end{tikzpicture}
+                            </latex-image>
+                        </image>
+                        <p>
+                            In your group, let <m>x</m> be the number in all three clubs. Write each <q>only</q> region in terms of <m>x</m>, add all eight regions, and solve for <m>x</m>. 
+                        </p>
+                    </statement>
+                    <solution component="lesson-plan">
+                        <p>
+                            Drama only <m>16 - 3 - 2 - x = 11 - x</m>; Music only <m>18 - 3 - 5 - x = 10 - x</m>; Environment only <m>20 - 2 - 5 - x = 13 - x</m>. The eight regions add up to <m>(11 - x) + (10 - x) + (13 - x) + 3 + 2 + 5 + x + 3 = 47 - 2x</m>, so <m>47 - 2x = 39</m> and <m>x = 4</m>.
+                        </p>
+                    </solution>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Share your work with your fellow learners.
+                        </p>
+                    </statement>
+                </task>
             </statement>
         </activity>
 
@@ -299,98 +741,240 @@
             <p>
                 <dl>
                     <li><title>Suggested Time</title><p>8 minutes</p></li>
-                    <li><title>Objective</title><p>To compare the two kinds of survey data for three sets.</p></li>
+                    <li><title>Objective</title><p>To compare the two kinds of overlap data in three-set surveys.</p></li>
                 </dl>
             </p>
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> every region was written in <m>x</m>; the centre appears inside all three set totals.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> the puzzle cards gave <q>exactly two</q> counts, which go straight into their regions.</p></li>
                     <li><p>Always check that no region is negative and that the regions add up to the total.</p></li>
                 </ol>
             </paragraphs>
         </axiom>
 
-        <insight xml:id="insight-finding-the-centre">
-            <title>Finding the Centre</title>
-            <p>Let <m>x</m> be the number in all three sets. Surveys give the overlaps in one of two ways.
-                <ul>
-                    <li><p><q>Exactly two</q> counts do not include the centre. Then each <q>only</q> region is a set total minus two known numbers minus <m>x</m>, and the sum of the eight regions contains <m>-2x</m>.</p></li>
-                    <li><p>Pair totals (<q>maize and beans</q>) include the centre. Then each <q>exactly two</q> region is a pair total minus <m>x</m>, and each <q>only</q> region comes out as a number plus <m>x</m>.</p></li>
-                </ul>
-                Either way, add the eight regions, set the sum equal to the total and solve for <m>x</m>.</p>
+        <insight xml:id="insight-exactly-two-or-both">      
+                <p>
+                    Surveys describe the overlaps of three sets in two different ways. <q>Exactly two</q> leaves out the centre; <q>both</q> includes it:
+                </p>
+                <image width="70%">
+                    <description>Two three-set Venn diagrams for D, M and E. In the first, labelled Exactly two: D and M, only the part of D and M outside E is shaded. In the second, labelled Both D and M, the whole overlap of D and M is shaded, including the centre.</description>
+                    <latex-image label="img-exactly-two-or-both">
+                    \begin{tikzpicture}[scale=0.7]
+                        \foreach \dx/\lab/\both in {-3.3/{Exactly two: $D$ and $M$}/0, 3.3/{Both $D$ and $M$}/1} {
+                            \begin{scope}[xshift=\dx cm]
+                                \begin{scope}
+                                    \clip (-0.85,0.55) circle (1.55);
+                                    \clip (0.85,0.55) circle (1.55);
+                                    \fill[blue!35] (-3,-3) rectangle (3,3);
+                                    \ifnum\both=0 \fill[white] (0,-0.9) circle (1.55); \fi
+                                \end{scope}
+                                \draw[thick] (-3,-2.7) rectangle (3,2.5);
+                                \draw[thick] (-0.85,0.55) circle (1.55);
+                                \draw[thick] (0.85,0.55) circle (1.55);
+                                \draw[thick] (0,-0.9) circle (1.55);
+                                \node at (-2.1,1.9) {$D$};
+                                \node at (2.1,1.9) {$M$};
+                                \node at (2.0,-2.2) {$E$};
+                                \node[below] at (0,-2.8) {\lab};
+                            \end{scope}
+                        }
+                    \end{tikzpicture}
+                    </latex-image>
+                </image>
+                <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
+                    <row header="yes" bottom="medium"><cell>Words in the survey</cell><cell>Includes the centre?</cell><cell>What to write in the region</cell><cell>Example (<m>3</m> in all three)</cell></row>
+                    <row bottom="minor"><cell><q>exactly two</q>, <q>only these two</q></cell><cell>No</cell><cell>the number as given</cell><cell>exactly two, <m>D</m> and <m>M</m>: <m>4</m> <m>\rightarrow</m> write <m>4</m></cell></row>
+                    <row><cell><q>both <m>A</m> and <m>B</m></q></cell><cell>Yes</cell><cell>the number given minus the number in all three</cell><cell>both <m>D</m> and <m>M</m>: <m>7</m> <m>\rightarrow</m> write <m>7 - 3 = 4</m></cell></row>
+                </tabular>
+                <p>
+                    When the number in all three is not given, call it <m>x</m>, write every region in terms of <m>x</m>, and make the eight regions add up to <m>n(\xi)</m>.
+                </p>
+                <!-- Hidden-centre interactive goes here (format to follow). -->
         </insight>
+        <exploration xml:id="exploration-hidden-centre">
+    <title>A three-set survey with the number in all three hidden </title>
+    <p>
+        Use the sliders to find it, and to test whether a report can be correct.
+    </p>
+    <figure xml:id="fig-hidden-centre">
+        <caption></caption>
+        <interactive xml:id="interactive-hidden-centre" platform="jsxgraph" width="90%" aspect="16:12" source="jsxgraph/hidden-centre.js">
+            <slate xml:id="jsxgraph-hidden-centre" surface="jsxboard" aspect="16:12"/>
+            <instructions>
+                <p>
+                    <ul>
+                        <li><p>Read the survey card. It gives the number in each set, the number in <em>exactly two</em> sets and the number in none. The number in all three, <m>x</m>, is hidden.</p></li>
+                        <li><p>Drag the <alert>x</alert> slider. Watch the <q>only</q> regions change, and stop when the regions add up to <m>n(\xi)</m>.</p></li>
+                        <li><p>Press <alert>Exactly two</alert>, then <alert>Both</alert>. Which one includes the centre? How are the two numbers connected?</p></li>
+                        <li><p>Drag <m>x</m> too far. What happens to the regions? Now change the <alert>n(ξ)</alert> slider: why do some survey sizes have no answer?</p></li>
+                        <li><p>Press <alert>Next survey</alert> to try farmers and savings.</p></li>
+                    </ul>
+                </p>
+            </instructions>
+        </interactive>
+    </figure>
+</exploration>
+
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
 
-        <example xml:id="example-traders-at-gikomba">
-            <title>Traders at Gikomba</title>
+        <example xml:id="example-languages-at-home">
+            <title>Languages at Home</title>
             <statement>
-                <p>At Gikomba market, <m>57</m> traders each sell at least one of clothes, shoes and bags. <m>37</m> sell clothes, <m>26</m> shoes and <m>22</m> bags; <m>13</m> sell clothes and shoes, <m>11</m> clothes and bags, and <m>9</m> shoes and bags. How many sell all three? Complete the Venn diagram.</p>
+                <p>
+                    In an estate in Nairobi, <m>60</m> residents were asked which languages they speak. Every resident speaks at least one of Kiswahili (<m>K</m>), English (<m>E</m>) and their mother tongue (<m>T</m>). <m>48</m> speak Kiswahili, <m>36</m> English and <m>30</m> their mother tongue. Exactly <m>12</m> speak Kiswahili and English only, <m>10</m> Kiswahili and mother tongue only, and <m>4</m> English and mother tongue only.
+                </p>
+                <p>
+                    <ol marker="(a)">
+                        <li><p>How many residents speak all three languages?</p></li>
+                        <li><p>Complete the Venn diagram.</p></li>
+                        <li><p>A notice is to be written in one language only. Which language reaches the most residents, and how many residents does it miss?</p></li>
+                    </ol>
+                </p>
             </statement>
             <solution>
-                <p>Let <m>x</m> sell all three. The pair totals include the centre, so the <q>exactly two</q> regions are <m>13 - x</m>, <m>11 - x</m> and <m>9 - x</m>. Then
-                    <ul>
-                        <li><p>clothes only <m>37 - (13 - x) - (11 - x) - x = 13 + x</m>;</p></li>
-                        <li><p>shoes only <m>26 - (13 - x) - (9 - x) - x = 4 + x</m>;</p></li>
-                        <li><p>bags only <m>22 - (11 - x) - (9 - x) - x = 2 + x</m>.</p></li>
-                    </ul>
-                    Nobody is outside all three, so the seven regions add up to <m>57</m>:
-                    <md>(13 + x) + (4 + x) + (2 + x) + (13 - x) + (11 - x) + (9 - x) + x = 52 + x = 57</md>
-                    so <m>x = 5</m>. The regions are clothes only <m>18</m>, clothes and shoes only <m>8</m>, shoes only <m>9</m>, clothes and bags only <m>6</m>, all three <m>5</m>, shoes and bags only <m>4</m>, bags only <m>7</m>, none <m>0</m>.</p>
-                <p component="core">Check with the formula: <m>37 + 26 + 22 - 13 - 11 - 9 + 5 = 57</m>.</p>
-                <figure xml:id="fig-traders-at-gikomba">
-                    <caption>What <m>57</m> traders at Gikomba sell.</caption>
-                    <image width="60%">
-                        <shortdescription>A three-set Venn diagram, clothes, shoes and bags, with the number of traders in each region.</shortdescription>
-                        <description><p>Clothes only <m>18</m>; clothes and shoes only <m>8</m>; shoes only <m>9</m>; clothes and bags only <m>6</m>; all three <m>5</m>; shoes and bags only <m>4</m>; bags only <m>7</m>; none <m>0</m>.</p></description>
-                        <latex-image>
-\begin{tikzpicture}[scale=0.85]
-% universal set
-\draw[thick] (-4,-2.8) rectangle (4,2.8);
-\node at (-3.6,2.4) {$\xi$};
-% sets (solid circles, labelled outside)
-\draw[thick] (-0.85,0.55) circle (1.55);
-\node at (-2.35,2.1) {Clothes};
-\draw[thick] (0.85,0.55) circle (1.55);
-\node at (2.35,2.1) {Shoes};
-\draw[thick] (0,-0.9) circle (1.55);
-\node at (1.6,-2.4) {Bags};
-% regions
-\node[font=\small,align=center] at (-1.6,1.0) {$18$};
-\node[font=\small,align=center] at (0,1.35) {$8$};
-\node[font=\small,align=center] at (1.6,1.0) {$9$};
-\node[font=\small,align=center] at (-1.05,-0.55) {$6$};
-\node[font=\small,align=center] at (0,0.05) {$5$};
-\node[font=\small,align=center] at (1.05,-0.55) {$4$};
-\node[font=\small,align=center] at (0,-1.85) {$7$};
-\node[font=\small,align=center] at (-3.4,-2.4) {$0$};
-\end{tikzpicture}
-                        </latex-image>
-                    </image>
-                </figure>
+                <p>
+                    <ol marker="(a)">
+                        <li>
+                            <p>
+                                The <q>exactly two</q> counts go straight into their regions. Let <m>x</m> speak all three. Then Kiswahili only is <m>48 - 12 - 10 - x = 26 - x</m>, English only is <m>36 - 12 - 4 - x = 20 - x</m>, and mother tongue only is <m>30 - 10 - 4 - x = 16 - x</m>. Nobody is outside all three, so
+                                <md>
+                                    <mrow>(26 - x) + (20 - x) + (16 - x) + 12 + 10 + 4 + x \amp= 60</mrow>
+                                    <mrow>88 - 2x \amp= 60</mrow>
+                                    <mrow>x \amp= 14</mrow>
+                                </md>
+                                <m>14</m> residents speak all three languages.
+                            </p>
+                        </li>
+                        <li>
+                            <image width="60%">
+                                <description>A three-set Venn diagram for Kiswahili K, English E and mother tongue T. Kiswahili only 12; Kiswahili and English only 12; English only 6; Kiswahili and mother tongue only 10; all three 14; English and mother tongue only 4; mother tongue only 2; none 0.</description>
+                                <latex-image label="img-languages-at-home">
+                                \begin{tikzpicture}[scale=0.85]
+                                    \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                                    \node at (-3.6,2.4) {$\xi$};
+                                    \draw[thick] (-0.85,0.55) circle (1.55);
+                                    \node[anchor=west] at (-3.35,2.4) {Kiswahili ($K$)};
+                                    \draw[thick] (0.85,0.55) circle (1.55);
+                                    \node[anchor=east] at (3.85,2.4) {English ($E$)};
+                                    \draw[thick] (0,-0.9) circle (1.55);
+                                    \node[anchor=east] at (3.9,-2.6) {Mother tongue ($T$)};
+                                    \node at (-1.6,1.0) {$12$};
+                                    \node at (0,1.35) {$12$};
+                                    \node at (1.6,1.0) {$6$};
+                                    \node at (-1.05,-0.55) {$10$};
+                                    \node at (0,0.05) {$14$};
+                                    \node at (1.05,-0.55) {$4$};
+                                    \node at (0,-1.85) {$2$};
+                                    \node at (-3.4,-2.4) {$0$};
+                                \end{tikzpicture}
+                                </latex-image>
+                            </image>
+                        </li>
+                        <li><p>Kiswahili, with <m>n(K) = 48</m>. It misses <m>n(K') = 60 - 48 = 12</m> residents: <m>6 + 4 + 2</m>, those who speak English or their mother tongue but not Kiswahili.</p></li>
+                    </ol>
+                </p>
             </solution>
         </example>
 
-        <insight xml:id="insight-why-sets">
+        <example xml:id="example-traders-at-toi-market">
+            <title>Traders at Toi Market</title>
+            <statement>
+                <p>
+                    At Toi Market in Nairobi, <m>57</m> traders each sell at least one of clothes (<m>C</m>), shoes (<m>S</m>) and bags (<m>B</m>). <m>37</m> sell clothes, <m>26</m> shoes and <m>22</m> bags. <m>13</m> sell both clothes and shoes, <m>11</m> both clothes and bags, and <m>9</m> both shoes and bags.
+                </p>
+                <p>
+                    <ol marker="(a)">
+                        <li><p>How many traders sell all three?</p></li>
+                        <li><p>Complete the Venn diagram.</p></li>
+                        <li><p>The county is running a training for traders who sell only one kind of item. How many traders should it invite?</p></li>
+                    </ol>
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    <ol marker="(a)">
+                        <li>
+                            <p>
+                                Here the survey says <q>both</q>, so each pair total includes the centre. Let <m>x</m> sell all three. The <q>exactly two</q> regions are <m>13 - x</m>, <m>11 - x</m> and <m>9 - x</m>, and
+                            </p>
+                            <p>
+                                <ul>
+                                    <li><p>clothes only <m>37 - (13 - x) - (11 - x) - x = 13 + x</m>;</p></li>
+                                    <li><p>shoes only <m>26 - (13 - x) - (9 - x) - x = 4 + x</m>;</p></li>
+                                    <li><p>bags only <m>22 - (11 - x) - (9 - x) - x = 2 + x</m>.</p></li>
+                                </ul>
+                            </p>
+                            <p>
+                                Nobody is outside all three, so the seven regions add up to <m>57</m>:
+                            </p>
+                            <p>
+                                <m>
+                                    (13 + x) + (4 + x) + (2 + x) + (13 - x) + (11 - x) + (9 - x) + x = 57
+                                    
+                                </m>
+                                <md>
+                                    <mrow>52 + x \amp= 57</mrow>
+                                    <mrow>x \amp= 5</mrow>
+                                </md>
+                                
+                                <m>5</m> traders sell all three.
+                            </p>
+                        </li>
+                        <li>
+                            <image width="60%">
+                                <description>A three-set Venn diagram for clothes C, shoes S and bags B. Clothes only 18; clothes and shoes only 8; shoes only 9; clothes and bags only 6; all three 5; shoes and bags only 4; bags only 7; none 0.</description>
+                                <latex-image label="img-toi-market-traders">
+                                \begin{tikzpicture}[scale=0.85]
+                                    \draw[thick] (-4,-2.8) rectangle (4,2.8);
+                                    \node at (-3.6,2.4) {$\xi$};
+                                    \draw[thick] (-0.85,0.55) circle (1.55);
+                                    \node[anchor=west] at (-3.35,2.4) {Clothes ($C$)};
+                                    \draw[thick] (0.85,0.55) circle (1.55);
+                                    \node[anchor=east] at (3.85,2.4) {Shoes ($S$)};
+                                    \draw[thick] (0,-0.9) circle (1.55);
+                                    \node[anchor=east] at (3.9,-2.6) {Bags ($B$)};
+                                    \node at (-1.6,1.0) {$18$};
+                                    \node at (0,1.35) {$8$};
+                                    \node at (1.6,1.0) {$9$};
+                                    \node at (-1.05,-0.55) {$6$};
+                                    \node at (0,0.05) {$5$};
+                                    \node at (1.05,-0.55) {$4$};
+                                    \node at (0,-1.85) {$7$};
+                                    \node at (-3.4,-2.4) {$0$};
+                                \end{tikzpicture}
+                                </latex-image>
+                            </image>
+                        </li>
+                        <li><p>Only one kind of item: <m>18 + 9 + 7 = 34</m>. The county should invite <m>34</m> traders.</p></li>
+                    </ol>
+                </p>
+                <p component="core">
+                    Check with the formula: <m>37 + 26 + 22 - 13 - 11 - 9 + 5 = 57</m>.
+                </p>
+            </solution>
+        </example>
+
+        <!-- <insight xml:id="insight-why-sets">
             <title>Why Sets?</title>
             <p>A set with a clear rule describes a group without any doubt about who belongs. Union, intersection, complement and difference sort a group into parts. A Venn diagram puts each person in exactly one region, so a survey can be counted without counting anyone twice, and a negative region shows at once that the data contain a mistake.</p>
-        </insight>
+        </insight> -->
 
         <axiom component="lesson-plan">
             <title>Curriculum Links</title>
             <dl>
-                <li><title>Key Inquiry Question</title><p>How do sets help us sort, describe and count the things around us? Revisit it with <xref ref="insight-why-sets"/>.</p></li>
-                <li><title>Core Competencies</title><p>Critical thinking and problem solving (operations on sets; the centre-out method); communication and collaboration (planning and running surveys in groups).</p></li>
+                <li><title>Key Inquiry Question</title><p>How do sets help us sort, describe and count the things around us?</p></li>
+                <li><title>Core Competencies</title><p>Critical thinking and problem solving (turning everyday words into sets; finding an unknown region); communication and collaboration (planning and running surveys in groups).</p></li>
                 <li><title>Values</title><p>Responsibility (recording survey data honestly); respect (asking classmates' consent and keeping their answers private).</p></li>
-                <li><title>Pertinent and Contemporary Issues</title><p>Life skills; social awareness.</p></li>
+                <li><title>Pertinent and Contemporary Issues</title><p>Life skills; health (vaccinations); financial literacy (mobile money and banking); social awareness.</p></li>
             </dl>
         </axiom>
 
         <xi:include href="../lesson-plan-templates/assessment-intro.ptx" />
         <xi:include href="../lesson-plan-templates/checkpoint.ptx" />
 
-        <p>Type a set inside curly brackets with commas between the elements, for example <c>{2, 5, 9}</c>. On most phone keyboards the curly brackets are on the second page of symbols: tap <c>?123</c> (or <c>123</c>), then <c>=\&lt;</c> (or <c>#+=</c>). Type the empty set as <c>{}</c>. Type a count as a whole number.</p>
+        <!-- <p>Type a set inside curly brackets with commas between the elements, for example <c>{2, 5, 9}</c>. On most phone keyboards the curly brackets are on the second page of symbols: tap <c>?123</c> (or <c>123</c>), then <c>=\&lt;</c> (or <c>#+=</c>). Type the empty set as <c>{}</c>. Type a count as a whole number.</p> -->
 
         <exercise xml:id="ex-three-set-survey-with-an-unknown-centre">
             <!--<title></title>-->
@@ -399,23 +983,102 @@
 
         <exercises xml:id="exercises-surveys-with-three-sets">
             <exercise xml:id="ex-ugali-rice-chapati">
-                <statement><p>At lunch, <m>58</m> learners were asked what they ate last week: <m>30</m> ate ugali, <m>22</m> rice and <m>22</m> chapati. Exactly <m>4</m> ate ugali and rice only, <m>5</m> ugali and chapati only, and <m>3</m> rice and chapati only; <m>4</m> ate none of the three. How many ate all three? How many ate ugali only?</p></statement>
-                <answer><p>All three <m>4</m>; ugali only <m>17</m></p></answer>
-                <solution><p>Let <m>x</m> eat all three. Ugali only <m>21 - x</m>, rice only <m>15 - x</m>, chapati only <m>14 - x</m>. The sum of the eight regions is <m>(21 - x) + (15 - x) + (14 - x) + 4 + 5 + 3 + x + 4 = 66 - 2x = 58</m>, so <m>x = 4</m> and ugali only is <m>17</m>.</p></solution>
+                <statement>
+                    <p>
+                        At lunch, <m>58</m> learners were asked what they ate last week: <m>30</m> ate ugali, <m>22</m> rice and <m>22</m> chapati. Exactly <m>4</m> ate ugali and rice only, <m>5</m> ugali and chapati only, and <m>3</m> rice and chapati only; <m>4</m> ate none of the three.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>How many ate all three?</p></li>
+                            <li><p>How many ate ugali only?</p></li>
+                            <li><p>The school cook wants to know how many learners ate exactly one of the three foods. Find this number.</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p><m>4</m></p></li>
+                            <li><p><m>17</m></p></li>
+                            <li><p><m>17 + 11 + 10 = 38</m></p></li>
+                        </ol>
+                    </p>
+                </answer>
+                <solution>
+                    <p>
+                        The <q>exactly two</q> counts go straight into their regions. Let <m>x</m> eat all three. Ugali only <m>30 - 4 - 5 - x = 21 - x</m>, rice only <m>22 - 4 - 3 - x = 15 - x</m>, chapati only <m>22 - 5 - 3 - x = 14 - x</m>. The eight regions add up to <m>(21 - x) + (15 - x) + (14 - x) + 4 + 5 + 3 + x + 4 = 66 - 2x = 58</m>, so <m>x = 4</m>. Then ugali only <m>17</m>, rice only <m>11</m> and chapati only <m>10</m>.
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-hawkers">
-                <statement><p><m>55</m> hawkers each sell at least one of fruit, vegetables and eggs. <m>32</m> sell fruit, <m>25</m> vegetables and <m>25</m> eggs; <m>11</m> sell fruit and vegetables, <m>12</m> fruit and eggs, and <m>9</m> vegetables and eggs. How many sell all three?</p></statement>
-                <answer><p><m>5</m></p></answer>
-                <solution><p>With <m>x</m> in the centre, the only regions are <m>9 + x</m>, <m>5 + x</m> and <m>4 + x</m> and the exactly-two regions are <m>11 - x</m>, <m>12 - x</m> and <m>9 - x</m>. The seven regions add to <m>50 + x = 55</m>, so <m>x = 5</m>.</p></solution>
+                <statement>
+                    <p>
+                        <m>55</m> hawkers each sell at least one of fruit, vegetables and eggs. <m>32</m> sell fruit, <m>25</m> vegetables and <m>25</m> eggs. <m>11</m> sell both fruit and vegetables, <m>12</m> both fruit and eggs, and <m>9</m> both vegetables and eggs.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>How many hawkers sell all three?</p></li>
+                            <li><p>How many sell exactly one kind of item?</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p><m>5</m></p></li>
+                            <li><p><m>14 + 10 + 9 = 33</m></p></li>
+                        </ol>
+                    </p>
+                </answer>
+                <solution>
+                    <p>
+                        The survey says <q>both</q>, so each pair total includes the centre. With <m>x</m> in the centre, the <q>exactly two</q> regions are <m>11 - x</m>, <m>12 - x</m> and <m>9 - x</m>, and the <q>only</q> regions are fruit <m>9 + x</m>, vegetables <m>5 + x</m> and eggs <m>4 + x</m>. The seven regions add up to <m>50 + x = 55</m>, so <m>x = 5</m>, and the <q>only</q> regions are <m>14</m>, <m>10</m> and <m>9</m>.
+                    </p>
+                </solution>
             </exercise>
-            <exercise xml:id="ex-hawkers-exactly-one">
-                <statement><p>In <xref ref="ex-hawkers"/>, how many hawkers sell exactly one kind of item?</p></statement>
-                <answer><p><m>14 + 10 + 9 = 33</m></p></answer>
+            <exercise xml:id="ex-sports-report">
+                <statement>
+                    <p>
+                        A sports teacher reports that of <m>40</m> learners, <m>20</m> play football, <m>15</m> do athletics and <m>10</m> swim. <m>12</m> do both football and athletics, <m>9</m> both football and swimming, <m>7</m> both athletics and swimming, <m>2</m> do all three and <m>5</m> do none.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>Fill the Venn diagram from the centre outwards.</p></li>
+                            <li><p>Explain why the report cannot be correct.</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>All three <m>2</m>; exactly two: football and athletics <m>10</m>, football and swimming <m>7</m>, athletics and swimming <m>5</m>; football only <m>20 - 10 - 7 - 2 = 1</m>; athletics only <m>15 - 10 - 5 - 2 = -2</m>; swimming only <m>10 - 7 - 5 - 2 = -4</m>.</p></li>
+                            <li><p>Athletics only and swimming only come out negative, but a region cannot have fewer than <m>0</m> learners. So some of the numbers in the report are wrong.</p></li>
+                        </ol>
+                    </p>
+                </answer>
             </exercise>
             <exercise xml:id="ex-centre-needs-pairs">
-                <title>Challenge: Is the Centre Fixed?</title>
-                <statement><p>Can the number in all three sets be found from the three set totals, the overall total and the number in none alone? Explain.</p></statement>
-                <answer><p>No. Different diagrams fit the same numbers. A diagram with <m>1</m> person in all three sets and <m>1</m> in <m>C</m> only, and a diagram with <m>1</m> person in <m>A</m> and <m>C</m> only and <m>1</m> in <m>B</m> and <m>C</m> only, both give <m>n(A) = 1</m>, <m>n(B) = 1</m>, <m>n(C) = 2</m> and <m>2</m> people in at least one set, but their centres are <m>1</m> and <m>0</m>. The overlap counts are needed.</p></answer>
+                <statement>
+                    <p>
+                        Two different surveys of <m>2</m> people give the same totals: <m>n(A) = 1</m>, <m>n(B) = 1</m>, <m>n(C) = 2</m>, and nobody is outside all three sets.
+                    </p>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>In the first survey, one person is in all three sets. Where is the other person?</p></li>
+                            <li><p>In the second survey, nobody is in all three sets. Where are the two people?</p></li>
+                            <li><p>Can the number in all three sets be found from the set totals and the overall total alone? Explain.</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <answer>
+                    <p>
+                        <ol marker="(a)">
+                            <li><p>In <m>C</m> only.</p></li>
+                            <li><p>One in <m>A</m> and <m>C</m> only, the other in <m>B</m> and <m>C</m> only.</p></li>
+                            <li><p>No. Both surveys have the same totals but different centres, <m>1</m> and <m>0</m>. The overlap counts are also needed.</p></li>
+                        </ol>
+                    </p>
+                </answer>
             </exercise>
         </exercises>
 
@@ -425,9 +1088,9 @@
                 <title>Differentiation Strategies</title>
                 <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
-                    <row><cell>Struggling Learners (Support)</cell><cell>Work through the activity with a card of <xref ref="fig-three-set-regions"/>. Assign <xref ref="ex-ugali-rice-chapati"/>.</cell></row>
-                    <row><cell>On-Level Learners (Core)</cell><cell>Full activity and the example. Assign <xref ref="ex-ugali-rice-chapati"/> to <xref ref="ex-hawkers-exactly-one"/>.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell><xref ref="ex-centre-needs-pairs"/>. Extension: design a three-set survey for the school, collect the data and present the Venn diagram to the class.</cell></row>
+                    <row><cell>Struggling Learners (Support)</cell><cell>Work through the activity with a card of the table in <xref ref="insight-exactly-two-or-both"/>. Assign <xref ref="ex-ugali-rice-chapati"/>.</cell></row>
+                    <row><cell>On-Level Learners (Core)</cell><cell>Full activity and both examples. Assign <xref ref="ex-ugali-rice-chapati"/> to <xref ref="ex-sports-report"/>.</cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell><xref ref="ex-centre-needs-pairs"/>. Extension: design a three-set survey for the school, collect the data and present the Venn diagram and one recommendation to the class.</cell></row>
                 </tabular>
             </table>
         </axiom>
