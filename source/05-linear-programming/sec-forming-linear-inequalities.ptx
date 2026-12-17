@@ -60,7 +60,7 @@
             A Grade 12 class running a fundraiser has only so much money for ingredients and so many hours to cook. A farmer has a fixed area of land and a fixed number of workers. A transporter has a few vehicles and a load that must be moved. Each of them has limits, and each has a goal, such as the most profit, the least cost or the least waste. <term>Linear programming</term> is the mathematics of choosing the best plan inside such limits.
         </p>
         <p>
-            We work in four steps, one for each section of this chapter. First we <em>form</em> the limits as inequalities in two unknowns. Then we <em>graph</em> them, so that every possible plan is a point of one region. Next we <em>optimise</em>, which means we find the point of that region that does best. Finally we <em>apply</em> the answer to the real situation and check that it makes sense there. These are the stages of any mathematical model. We describe the situation in symbols, work with the symbols, turn the result back into words, and check it.
+            We work in four stages, one for each section of this chapter. First we <em>form</em> the limits as inequalities in two unknowns. Then we <em>graph</em> them, so that every possible plan is a point of one region. Next we <em>optimise</em>, which means we find the point of that region that does best. Finally we <em>apply</em> the answer to the real situation and check that it makes sense there. These are the stages of any mathematical model. We describe the situation in symbols, work with the symbols, turn the result back into words, and check it.
         </p>
     </introduction>
 
@@ -70,9 +70,9 @@
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> each limit in a situation is one inequality in two unknowns; the words decide the sign and whether the boundary is included; counted things are whole numbers and not negative.</p></li>
-                <li><p><alert>Do:</alert> define <m>x</m> and <m>y</m>; write budget, capacity, minimum, strict and ratio constraints; check a plan against them.</p></li>
-                <li><p><alert>Apply:</alert> write the constraints of a class fundraiser and test plans against them.</p></li>
+                <li><p><alert>Know:</alert> Each limit in a situation gives one inequality in two unknowns. The words decide the sign and whether the boundary is included. Counted things are whole numbers and are never negative.</p></li>
+                <li><p><alert>Do:</alert> Define <m>x</m> and <m>y</m> in words, write budget, capacity, minimum, strict and ratio constraints, and check a plan against them.</p></li>
+                <li><p><alert>Apply:</alert> Write the constraints of a class fundraiser and test plans against them.</p></li>
             </ol>
         </p>
 
@@ -81,45 +81,98 @@
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
                 <li><title>Objective</title><p>Learners turn the limits of a fundraiser into inequalities and test plans against them.</p></li>
-                <li><title>Teacher's Role</title><p>Put learners in groups of 3 or 4. Ask each group to propose a plan (how many mandazi, how many samosas) before writing any symbols. After part (c), ask <q>Which words told you the sign?</q></p></li>
+                <li><title>Teacher's Role</title><p>Put learners in groups of 3 or 4. In part (a), let each group suggest a plan and say how they know it is possible, before anyone writes a symbol. After part (c), ask <q>Which words told you the sign?</q> Part (e) is worth a short class discussion, because many learners think that a plan using exactly <m>100</m> items breaks the time limit.</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-planning-the-fundraiser">
             <title>Planning the Fundraiser</title>
-            <statement>
-                <p>Work in groups of three or four. Imagine your class is the Grade 12 class in Machakos that will cook mandazi and samosas to sell at a school fundraiser. The cooks have time to make at most <m>100</m> items altogether. Ingredients cost Ksh <m>15</m> for a mandazi and Ksh <m>35</m> for a samosa, and the class has Ksh <m>2520</m> to spend. Samosas sell fast, so the class wants at least <m>30</m> of them.</p>
+            <introduction>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Choose letters for the two numbers the class must decide, and say what each one means.</p>
-                            <solution component="lesson-plan"><p>Let <m>x</m> be the number of mandazi and <m>y</m> the number of samosas made for the fundraiser.</p></solution>
-                        </li>
-                        <li>
-                            <p>Write an inequality for each limit, that is, for the time, the money and the number of samosas. What else must be true of <m>x</m>?</p>
-                            <solution component="lesson-plan"><p>The time gives <m>x + y \le 100</m>, the money gives <m>15x + 35y \le 2520</m> and the samosas give <m>y \ge 30</m>. Also <m>x \ge 0</m>, because the class cannot make a negative number of mandazi.</p></solution>
-                        </li>
-                        <li>
-                            <p>Each member of the group proposes one of the plans below. Test each plan against your inequalities. Which plans are possible? For each plan that is not, say which limit it breaks.</p>
-                            <p><ol marker="i.">
-                                <li><p><m>60</m> mandazi and <m>30</m> samosas</p></li>
-                                <li><p><m>50</m> mandazi and <m>55</m> samosas</p></li>
-                                <li><p><m>20</m> mandazi and <m>25</m> samosas</p></li>
-                                <li><p><m>30</m> mandazi and <m>70</m> samosas</p></li>
-                            </ol></p>
-                            <solution component="lesson-plan"><p>i. This plan is possible, with <m>90</m> items costing Ksh <m>1950</m> and <m>30</m> samosas. ii. This is not possible, because <m>105</m> items breaks the time limit. iii. This is not possible, because there are fewer than <m>30</m> samosas. iv. This is not possible, because Ksh <m>2900</m> breaks the budget. It uses exactly <m>100</m> items, which is allowed.</p></solution>
-                        </li>
-                        <li>
-                            <p>Could the class plan to make <m>40.5</m> mandazi? Explain.</p>
-                            <solution component="lesson-plan"><p>No. Mandazi are counted, so <m>x</m> and <m>y</m> must be whole numbers.</p></solution>
-                        </li>
-                        <li>
-                            <p>As a group, agree on one more limit that your own class would have for such a fundraiser. Write it in words and as an inequality, and present it to the class.</p>
-                            <solution component="lesson-plan"><p>Answers vary. For example, <q>the cook has one pan, so at most <m>60</m> mandazi</q>, which gives <m>x \le 60</m>. Check that each group's inequality points the right way by trying a number.</p></solution>
-                        </li>
-                    </ol>
+                    <term>What you need</term>
                 </p>
-            </statement>
+                <p>
+                    An exercise book, a pencil and a calculator.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <p>
+                    Work in a group of three or four. Imagine that your class is the Grade 12 class in Machakos that will cook mandazi and samosas to sell at a school fundraiser. Read the limits below, and talk about them in your group before you write anything in symbols.
+                </p>
+                <p>
+                    The cooks have time to make at most <m>100</m> items altogether. Ingredients cost Ksh <m>15</m> for a mandazi and Ksh <m>35</m> for a samosa, and the class has Ksh <m>2520</m> to spend. Samosas sell fast, so the class wants at least <m>30</m> of them.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>Suggest one plan, that is, a number of mandazi and a number of samosas that the class could make. How do you know that your plan keeps every limit?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Answers vary. For example, <m>50</m> mandazi and <m>40</m> samosas make <m>90</m> items, cost <m>750 + 1400 = 2150</m> shillings and include <m>40</m> samosas, so every limit is kept. Learners check each limit in words here, which is exactly what the inequalities will do in symbols.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>The class must decide two numbers. Choose a letter for each one, and say in words what it stands for.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Let <m>x</m> be the number of mandazi and <m>y</m> the number of samosas made for the fundraiser.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Write an inequality for each of the three limits, the time, the money and the number of samosas. Which words in the limits tell you which sign to use? What else must be true of <m>x</m>?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The time gives <m>x + y \le 100</m>, the money gives <m>15x + 35y \le 2520</m> and the samosas give <m>y \ge 30</m>. The words <q>at most</q> give <m>\le</m> and <q>at least</q> gives <m>\ge</m>. Also <m>x \ge 0</m>, because the class cannot make a negative number of mandazi. There is no need for <m>y \ge 0</m>, since <m>y \ge 30</m> already makes <m>y</m> positive.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Each member of your group takes one of the plans below and tests it in all three inequalities. Which plans are possible? For each plan that is not, which limit does it break?</p>
+                    <p><ol marker="i.">
+                        <li><p><m>60</m> mandazi and <m>30</m> samosas</p></li>
+                        <li><p><m>50</m> mandazi and <m>55</m> samosas</p></li>
+                        <li><p><m>20</m> mandazi and <m>25</m> samosas</p></li>
+                        <li><p><m>30</m> mandazi and <m>70</m> samosas</p></li>
+                    </ol></p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>i. This plan is possible. It has <m>90</m> items, costs <m>900 + 1050 = 1950</m> shillings and has <m>30</m> samosas. ii. This plan is not possible, because <m>105</m> items breaks the time limit. iii. This plan is not possible, because there are fewer than <m>30</m> samosas. iv. This plan is not possible, because it costs <m>450 + 2450 = 2900</m> shillings, which breaks the budget.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Plan iv uses exactly <m>100</m> items. Does that break the time limit? How does your inequality show it?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>No. <q>At most <m>100</m></q> includes <m>100</m> itself, and <m>100 \le 100</m> is true. Plan iv fails only because of the money.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Could the class plan to make <m>40.5</m> mandazi? What does this tell you about the numbers <m>x</m> and <m>y</m>?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>No. Mandazi and samosas are counted, so <m>x</m> and <m>y</m> must be whole numbers.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>As a group, think of one more limit that your own class might have at such a fundraiser. Write it in words and as an inequality. Then give the class a plan that keeps the first three limits but breaks yours, and let them find which limit it breaks.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Answers vary. For example, <q>the cook has one pan and time to fry at most <m>60</m> mandazi</q> gives <m>x \le 60</m>. The plan of <m>65</m> mandazi and <m>30</m> samosas keeps the first three limits, since it has <m>95</m> items, costs <m>975 + 1050 = 2025</m> shillings and has <m>30</m> samosas, but it breaks <m>x \le 60</m>. Check that each group's inequality points the right way by trying a number in it.</p>
+                </solution>
+            </task>
         </activity>
 
         <axiom component="lesson-plan">
@@ -133,7 +186,7 @@
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> each limit in the fundraiser gave one inequality in part (b); these are the constraints.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> Each limit of the fundraiser gave one inequality in part (c). These inequalities are the constraints.</p></li>
                     <li><p>Define the unknowns in words, with the unit and the time period, before writing any inequality.</p></li>
                     <li><p>The words decide the sign, as listed in <xref ref="insight-constraints"/>.</p></li>
                     <li><p>Counted things are whole numbers and never negative.</p></li>
@@ -145,19 +198,19 @@
         <insight xml:id="insight-constraints">
             <title>Constraints</title>
             <p>
-                In a linear programming problem the two unknowns are always called <m>x</m> and <m>y</m>, and each is defined in words with its unit and time period, for example <q>let <m>x</m> be the number of shirts made in a week</q>. Each limit on what is possible becomes one inequality, called a <term>constraint</term>. The words of the limit decide the sign, as follows.
+                In a linear programming problem we usually call the two unknowns <m>x</m> and <m>y</m>. Before writing any inequality, we define each one in words, with its unit and its time period, for example <q>let <m>x</m> be the number of shirts made in a week</q>. Each limit on what is possible then becomes one inequality, called a <term>constraint</term>. The words of the limit decide the sign.
             </p>
             <p>
                 <ul>
-                    <li><p><q>at most</q>, <q>not more than</q>, <q>no more than</q>, <q>cannot exceed</q>, <q>a maximum of</q> give <m>\le</m>.</p></li>
-                    <li><p><q>at least</q>, <q>not less than</q>, <q>a minimum of</q> give <m>\ge</m>.</p></li>
-                    <li><p><q>more than</q>, <q>exceeds</q> give <m>\gt</m>.</p></li>
-                    <li><p><q>less than</q>, <q>fewer than</q> give <m>\lt</m>.</p></li>
-                    <li><p><q><m>k</m> times as many A as B</q> gives A <m>\ge k \times</m> B. Check with a number. If there are <m>10</m> of B, there must be at least <m>10k</m> of A.</p></li>
+                    <li><p><q>At most</q>, <q>not more than</q>, <q>no more than</q>, <q>cannot exceed</q> and <q>a maximum of</q> give <m>\le</m>.</p></li>
+                    <li><p><q>At least</q>, <q>not less than</q> and <q>a minimum of</q> give <m>\ge</m>.</p></li>
+                    <li><p><q>More than</q> and <q>exceeds</q> give <m>\gt</m>.</p></li>
+                    <li><p><q>Less than</q> and <q>fewer than</q> give <m>\lt</m>.</p></li>
+                    <li><p><q>At least <m>k</m> times as many A as B</q> gives A <m>\ge k \times</m> B. Check with a number. If there are <m>10</m> of B, there must be at least <m>10k</m> of A.</p></li>
                 </ul>
             </p>
             <p>
-                Numbers of things cannot be negative, so every model includes the <term>non-negativity</term> constraints <m>x \ge 0</m> and <m>y \ge 0</m>. When <m>x</m> and <m>y</m> count things (people, vehicles, items, animals) we also say in words that they are whole numbers. Areas, masses and volumes need not be whole numbers.
+                A number of things cannot be negative, so every model needs the <term>non-negativity</term> constraints <m>x \ge 0</m> and <m>y \ge 0</m>. When <m>x</m> and <m>y</m> count things, such as people, vehicles or animals, we also say in words that they are whole numbers. Areas, masses and volumes need not be whole numbers.
             </p>
         </insight>
 
@@ -172,29 +225,32 @@
                 <p>The environment club of a school is buying tree seedlings for the school compound. Grevillea seedlings cost Ksh <m>50</m> each and avocado seedlings Ksh <m>120</m> each, and the club has Ksh <m>6000</m>. The club wants at least <m>20</m> grevillea for a windbreak, and there is space for <m>80</m> seedlings at most. Write the constraints.</p>
             </statement>
             <solution>
-                <p>Let <m>x</m> be the number of grevillea seedlings and <m>y</m> the number of avocado seedlings bought.</p>
-                <p>
-                    <ul>
-                        <li><p>The seedlings cost <m>50x + 120y</m> shillings, which is at most <m>6000</m>, so <m>50x + 120y \le 6000</m>. Dividing by <m>10</m> gives <m>5x + 12y \le 600</m>.</p></li>
-                        <li><p>At least <m>20</m> grevillea gives <m>x \ge 20</m>.</p></li>
-                        <li><p>Space for at most <m>80</m> gives <m>x + y \le 80</m>.</p></li>
-                        <li><p>Non-negativity gives <m>y \ge 0</m>. There is no need to write <m>x \ge 0</m> as well, since <m>x \ge 20</m>.</p></li>
-                    </ul>
-                </p>
-                <p><m>x</m> and <m>y</m> are whole numbers, because seedlings are counted.</p>
+                <p>We start by naming the two numbers the club must decide. Let <m>x</m> be the number of grevillea seedlings and <m>y</m> the number of avocado seedlings bought.</p>
+                <p>Now we take the limits one at a time. The seedlings cost <m>50x + 120y</m> shillings, and the club cannot spend more than <m>6000</m>, so <m>50x + 120y \le 6000</m>. Every number here is a multiple of <m>10</m>, so we may divide through by <m>10</m> to get the simpler <m>5x + 12y \le 600</m>.</p>
+                <p>The club wants at least <m>20</m> grevillea. <q>At least</q> includes <m>20</m> itself, so <m>x \ge 20</m>. There is space for at most <m>80</m> seedlings altogether, so <m>x + y \le 80</m>.</p>
+                <p>Finally, the club cannot buy a negative number of avocado seedlings, so <m>y \ge 0</m>. Do we also need <m>x \ge 0</m>? No, because <m>x \ge 20</m> already makes <m>x</m> positive.</p>
+                <p>Seedlings are counted, so <m>x</m> and <m>y</m> are whole numbers. The constraints are
+                    <md>
+                        <mrow>5x + 12y \amp \le 600</mrow>
+                        <mrow>x \amp \ge 20</mrow>
+                        <mrow>x + y \amp \le 80</mrow>
+                        <mrow>y \amp \ge 0</mrow>
+                    </md>
+                with <m>x</m> and <m>y</m> whole numbers.</p>
             </solution>
         </example>
 
         <example xml:id="example-tuk-tuk-day">
             <title>A Tuk-Tuk Driver's Day</title>
             <statement>
-                <p>A tuk-tuk driver in Malindi charges Ksh <m>100</m> for a short trip and Ksh <m>350</m> for a long trip. Today the driver wants to earn more than Ksh <m>2000</m> and has fuel for fewer than <m>24</m> trips. Write the constraints, and check whether <m>10</m> short trips and <m>5</m> long trips would do.</p>
+                <p>A tuk-tuk driver in Malindi charges Ksh <m>100</m> for a short trip and Ksh <m>350</m> for a long trip. Today the driver wants to earn more than Ksh <m>2000</m> and to make fewer than <m>24</m> trips. Write the constraints, and check whether <m>10</m> short trips and <m>5</m> long trips would do.</p>
             </statement>
             <solution>
                 <p>Let <m>x</m> be the number of short trips and <m>y</m> the number of long trips today.</p>
-                <p>The earnings give <m>100x + 350y \gt 2000</m>, or <m>2x + 7y \gt 40</m> after dividing by <m>50</m>. The fuel gives <m>x + y \lt 24</m>. Also <m>x \ge 0</m> and <m>y \ge 0</m>, and both are whole numbers.</p>
-                <p>For <m>x = 10</m> and <m>y = 5</m>, the earnings are <m>100 \times 10 + 350 \times 5 = 2750 \gt 2000</m>, and there are <m>10 + 5 = 15 \lt 24</m> trips. Both hold, so this plan works.</p>
-                <p>The words <q>more than</q> and <q>fewer than</q> give strict inequalities, so earning exactly Ksh <m>2000</m>, or making exactly <m>24</m> trips, is not allowed.</p>
+                <p>What does the driver earn? Each short trip brings Ksh <m>100</m> and each long trip Ksh <m>350</m>, so the day's earnings are <m>100x + 350y</m> shillings. The driver wants more than <m>2000</m>, and <q>more than</q> leaves out <m>2000</m> itself, so <m>100x + 350y \gt 2000</m>. Dividing by <m>50</m> gives <m>2x + 7y \gt 40</m>.</p>
+                <p>In the same way, <q>fewer than <m>24</m> trips</q> leaves out <m>24</m>, so <m>x + y \lt 24</m>. Also <m>x \ge 0</m> and <m>y \ge 0</m>, and both are whole numbers.</p>
+                <p>Now we test the plan <m>x = 10</m>, <m>y = 5</m>. The earnings are <m>100 \times 10 + 350 \times 5 = 2750</m>, and <m>2750 \gt 2000</m>. The number of trips is <m>10 + 5 = 15</m>, and <m>15 \lt 24</m>. Both constraints hold, so the plan works.</p>
+                <p>Notice that the strict signs matter. Earning exactly Ksh <m>2000</m>, or making exactly <m>24</m> trips, would not meet the driver's wishes.</p>
             </solution>
         </example>
 
@@ -205,10 +261,10 @@
             </statement>
             <solution>
                 <p>Let <m>x</m> be the mass of beef and <m>y</m> the mass of chicken ordered in a week, both in kg.</p>
-                <p>At least three times as much chicken as beef gives <m>y \ge 3x</m>. Check with a number. With <m>x = 12\,\text{kg}</m> of beef the hotel needs at least <m>36\,\text{kg}</m> of chicken, and <m>y \ge 3 \times 12 = 36</m> says exactly that.</p>
-                <p>At most <m>60\,\text{kg}</m> gives <m>x + y \le 60</m>, and at least <m>10\,\text{kg}</m> of beef gives <m>x \ge 10</m>. Also <m>y \ge 0</m>. Masses need not be whole numbers.</p>
-                <p>For <m>(12, 40)</m>, <m>40 \ge 36</m>, <m>12 + 40 = 52 \le 60</m> and <m>12 \ge 10</m>. All hold, so this order works.</p>
-                <p>For <m>(15, 40)</m>, <m>3 \times 15 = 45</m> and <m>40 \lt 45</m>, so there is not enough chicken. This order does not work.</p>
+                <p>The first condition is the tricky one. Which way round does it go? The chicken must be at least three times the beef, so <m>y \ge 3x</m>. We check with a number. With <m>x = 12</m>, that is <m>12\,\text{kg}</m> of beef, the hotel needs at least <m>36\,\text{kg}</m> of chicken, and <m>y \ge 3 \times 12 = 36</m> says exactly that.</p>
+                <p>The other conditions are easier. At most <m>60\,\text{kg}</m> of meat gives <m>x + y \le 60</m>, and at least <m>10\,\text{kg}</m> of beef gives <m>x \ge 10</m>. Also <m>y \ge 0</m>. Masses can be parts of a kilogram, so <m>x</m> and <m>y</m> need not be whole numbers.</p>
+                <p>Now we test the orders. For <m>(12, 40)</m>, we have <m>40 \ge 36</m>, <m>12 + 40 = 52 \le 60</m> and <m>12 \ge 10</m>. All three hold, so this order works.</p>
+                <p>For <m>(15, 40)</m>, the hotel needs at least <m>3 \times 15 = 45\,\text{kg}</m> of chicken, but <m>40 \lt 45</m>. There is not enough chicken, so this order does not work, even though it keeps the other two conditions.</p>
             </solution>
         </example>
 
@@ -251,9 +307,9 @@
                 <solution><p>The cost is <m>200x + 700y</m> shillings, which is at most <m>10\,000</m>, so <m>200x + 700y \le 10\,000</m>. Dividing by <m>100</m> gives <m>2x + 7y \le 100</m>.</p></solution>
             </exercise>
             <exercise xml:id="ex-hardware-store-floor">
-                <statement><p>A hardware shop in Nyeri stocks <m>x</m> bags of cement of mass <m>50\,\text{kg}</m> and <m>y</m> bags of lime of mass <m>45\,\text{kg}</m>. The floor of its store can hold at most <m>4500\,\text{kg}</m>. Write the constraint.</p></statement>
-                <answer><p><m>50x + 45y \le 4500</m>, or <m>10x + 9y \le 900</m></p></answer>
-                <solution><p>The bags have a mass of <m>50x + 45y</m> kg, which is at most <m>4500</m>, so <m>50x + 45y \le 4500</m>. Dividing by <m>5</m> gives <m>10x + 9y \le 900</m>.</p></solution>
+                <statement><p>A hardware shop in Nyeri stocks <m>x</m> bags of cement of mass <m>50\,\text{kg}</m> and <m>y</m> bags of building lime of mass <m>25\,\text{kg}</m>. The floor of its store can hold at most <m>4500\,\text{kg}</m>. Write the constraint in its simplest form.</p></statement>
+                <answer><p><m>50x + 25y \le 4500</m>, or <m>2x + y \le 180</m></p></answer>
+                <solution><p>The bags have a mass of <m>50x + 25y</m> kg, which is at most <m>4500</m>, so <m>50x + 25y \le 4500</m>. Dividing by <m>25</m> gives <m>2x + y \le 180</m>.</p></solution>
             </exercise>
             <exercise xml:id="ex-kales-and-cabbages">
                 <statement><p>A farmer plants <m>x</m> kale seedlings and <m>y</m> cabbage seedlings. She wants at least four times as many kales as cabbages. Write the constraint and check it with a number.</p></statement>
@@ -272,11 +328,11 @@
                 <solution><p>For <m>(12, 7)</m>, <m>3 \times 12 + 7 \times 7 = 85 \le 90</m>, <m>12 + 7 = 19 \ge 18</m> and <m>7 \ge 5</m>. All hold. For <m>(14, 8)</m>, <m>3 \times 14 + 7 \times 8 = 98 \gt 90</m>, so the first constraint fails and the plan is ruled out.</p></solution>
             </exercise>
             <exercise xml:id="ex-between-two-totals">
-                <title>Challenge: Between Two Totals</title>
-                <statement><p>A matatu stage manager wants between <m>22</m> and <m>36</m> passengers in total, inclusive, on a trip. Let <m>x</m> be the number of adults and <m>y</m> the number of children. Write the condition as inequalities and explain why one inequality is not enough.</p></statement>
-                <hint><p><q>Between</q> has two ends.</p></hint>
+                <title>Between Two Totals (Challenge)</title>
+                <statement><p>A school is planning a class trip. The bus company will run the trip only if at least <m>22</m> people go, and the bus has <m>36</m> seats. Let <m>x</m> be the number of learners and <m>y</m> the number of teachers who go. Write the conditions on the total as inequalities, and explain why one inequality is not enough.</p></statement>
+                <hint><p>The total has a lower end and an upper end.</p></hint>
                 <answer><p><m>x + y \ge 22</m> and <m>x + y \le 36</m></p></answer>
-                <solution><p>The total <m>x + y</m> must be at least <m>22</m> and at most <m>36</m>, so <m>x + y \ge 22</m> and <m>x + y \le 36</m>. Each end of <q>between</q> is a separate limit, so it gives a separate constraint. With only <m>x + y \le 36</m>, a trip with <m>5</m> passengers would be allowed, and with only <m>x + y \ge 22</m>, a trip with <m>50</m> would be.</p></solution>
+                <solution><p>The total <m>x + y</m> must be at least <m>22</m> and at most <m>36</m>, so <m>x + y \ge 22</m> and <m>x + y \le 36</m>. Each end is a separate limit, so it gives a separate constraint. With only <m>x + y \le 36</m>, a trip with <m>5</m> people would be allowed, and with only <m>x + y \ge 22</m>, a trip with <m>50</m> people would be allowed.</p></solution>
             </exercise>
         </exercises>
 
@@ -288,7 +344,7 @@
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
                     <row><cell>Struggling Learners (Support)</cell><cell>Give the list of words and signs from <xref ref="insight-constraints"/> on a card. Work through <xref ref="example-seedlings"/> and <xref ref="example-tuk-tuk-day"/>. Assign <xref ref="ex-words-to-symbols"/> and <xref ref="ex-chama-shares-and-bonds"/>.</cell></row>
                     <row><cell>On-Level Learners (Core)</cell><cell>Full activity and all examples. Assign <xref ref="ex-words-to-symbols"/> to <xref ref="ex-check-a-plan"/>.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-between-two-totals"/>. Extension: write three constraints of your own for a class trip, and a plan that breaks exactly one of them. (One answer is a class trip to a museum that sells <m>x</m> adult tickets and <m>y</m> learner tickets, with <m>x + y \le 45</m> seats on the bus, <m>400x + 150y \ge 6000</m> shillings to pay for the bus, and <m>y \ge 30</m>. The plan <m>(20, 25)</m> breaks only <m>y \ge 30</m>.)</cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-between-two-totals"/>. Extension. Write three constraints of your own for a class trip, and a plan that breaks exactly one of them. (One answer is a class trip to a museum that sells <m>x</m> adult tickets and <m>y</m> learner tickets, with <m>x + y \le 45</m> seats on the bus, <m>400x + 150y \ge 6000</m> shillings to pay for the bus, and <m>y \ge 30</m>. The plan <m>(20, 25)</m> breaks only <m>y \ge 30</m>.)</cell></row>
                 </tabular>
             </table>
         </axiom>
@@ -303,9 +359,9 @@
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> a resource table gives one constraint for each row; the objective function is the quantity to make largest or smallest; a model is the variables, the constraints and the objective.</p></li>
-                <li><p><alert>Do:</alert> read a table into inequalities; write the objective function <m>P</m> or <m>C</m>.</p></li>
-                <li><p><alert>Apply:</alert> build models for a tailor, a jua kali workshop and a tour company.</p></li>
+                <li><p><alert>Know:</alert> Each resource row of a table gives one constraint. The objective function is the quantity to make as large or as small as possible. A model is made of the variables, the constraints and the objective function.</p></li>
+                <li><p><alert>Do:</alert> Read a resource table into inequalities, and write the objective function <m>P</m> or <m>C</m>.</p></li>
+                <li><p><alert>Apply:</alert> Build models for a tailor, a jua kali workshop and a tour company.</p></li>
             </ol>
         </p>
 
@@ -314,13 +370,22 @@
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
                 <li><title>Objective</title><p>Learners build a full model from a table and see that the profit expression is not a constraint.</p></li>
-                <li><title>Teacher's Role</title><p>Put learners in pairs and copy the table onto the board. Ask <q>Which number is the limit in each row?</q> After part (c), ask whether the profit row gives an inequality.</p></li>
+                <li><title>Teacher's Role</title><p>Put learners in pairs and copy the table onto the board. Ask <q>Which number is the limit in each row?</q> After part (c), ask whether the profit row gives an inequality. Leave part (f) open. No pair will beat Ksh <m>13\,200</m>, and <xref ref="sec-optimisation-of-linear-inequalities"/> explains why.</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-the-tailors-week">
             <title>The Tailor's Week</title>
-            <statement>
+            <introduction>
+                <p>
+                    <term>What you need</term>
+                </p>
+                <p>
+                    An exercise book, a pencil and a calculator.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
                 <p>Work in pairs. One of you plays a tailor in Kisumu who makes school shirts and dresses, and the other plays an adviser who helps her plan her week. The table shows what each garment needs, what she has in a week, and the profit on each.</p>
                 <table xml:id="table-the-tailors-week">
                     <title>Resources for the Tailor's Week</title>
@@ -332,31 +397,61 @@
                     </tabular>
                 </table>
                 <p>Let <m>x</m> be the number of shirts and <m>y</m> the number of dresses she makes in a week.</p>
-                <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Write the cloth constraint. Remove the decimals.</p>
-                            <solution component="lesson-plan"><p><m>1.5x + 3.5y \le 63</m>, and doubling gives <m>3x + 7y \le 126</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Write the machine-time constraint.</p>
-                            <solution component="lesson-plan"><p><m>x + 6y \le 64</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Write an expression for her weekly profit <m>P</m> in shillings.</p>
-                            <solution component="lesson-plan"><p><m>P = 300x + 800y</m>. There is no limit on profit, so this is not an inequality.</p></solution>
-                        </li>
-                        <li>
-                            <p>The tailor suggests making <m>30</m> shirts and <m>5</m> dresses. Can she do this, and what profit would it give? Can she make <m>20</m> shirts and <m>8</m> dresses instead?</p>
-                            <solution component="lesson-plan"><p>For <m>(30, 5)</m>, cloth gives <m>90 + 35 = 125 \le 126</m> and machine time gives <m>30 + 30 = 60 \le 64</m>, so yes, with <m>P = 9000 + 4000 = 13\,000</m>. For <m>(20, 8)</m>, machine time gives <m>20 + 48 = 68 \gt 64</m>, so no.</p></solution>
-                        </li>
-                        <li>
-                            <p>The adviser suggests <m>28</m> shirts and <m>6</m> dresses. Which plan earns more, the tailor's or the adviser's?</p>
-                            <solution component="lesson-plan"><p><m>(28, 6)</m> is possible (cloth <m>126</m>, machine <m>64</m>) and gives <m>P = 8400 + 4800 = 13\,200</m>, more than Ksh <m>13\,000</m>. <xref ref="sec-optimisation-of-linear-inequalities"/> shows how to find the best plan.</p></solution>
-                        </li>
-                    </ol>
-                </p>
-            </statement>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>Look at the cloth row. How much cloth do <m>x</m> shirts and <m>y</m> dresses use? Write the cloth constraint. Then multiply through by a suitable number to clear the decimals.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>They use <m>1.5x + 3.5y</m> metres, so <m>1.5x + 3.5y \le 63</m>. Doubling every term gives <m>3x + 7y \le 126</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Write the machine-time constraint in the same way.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>x + 6y \le 64</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Write an expression for her weekly profit <m>P</m> in shillings. Is there a limit on the profit? Does the profit row give an inequality?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>P = 300x + 800y</m>. There is no limit on profit, so this row does not give an inequality. It gives the quantity the tailor wants to make as large as possible.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>The tailor suggests making <m>30</m> shirts and <m>5</m> dresses. Can she do this, and what profit would it give? Can she make <m>20</m> shirts and <m>8</m> dresses instead?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>For <m>(30, 5)</m>, the cloth gives <m>90 + 35 = 125 \le 126</m> and the machine time gives <m>30 + 30 = 60 \le 64</m>, so yes, with <m>P = 9000 + 4000 = 13\,000</m>. For <m>(20, 8)</m>, the machine time gives <m>20 + 48 = 68 \gt 64</m>, so no.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>The adviser suggests <m>28</m> shirts and <m>6</m> dresses. Which plan earns more, the tailor's or the adviser's? How much cloth and machine time does the adviser's plan leave unused?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The plan <m>(28, 6)</m> gives <m>3(28) + 7(6) = 126</m> and <m>28 + 36 = 64</m>, so it is possible. It earns <m>P = 8400 + 4800 = 13\,200</m>, which is more than Ksh <m>13\,000</m>. It leaves nothing unused, since it needs all <m>63</m> metres of cloth and all <m>64</m> hours of machine time.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>With your partner, try to find a plan that earns more than Ksh <m>13\,200</m>. Write your best plan and its profit on the board. What do you notice about the best plans in the class?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>No pair will succeed, because <m>(28, 6)</m> is the most profitable plan. The best plans on the board use nearly all of both resources. <xref ref="sec-optimisation-of-linear-inequalities"/> shows how to find the best plan and how to be sure that nothing beats it.</p>
+                </solution>
+            </task>
         </activity>
 
         <axiom component="lesson-plan">
@@ -370,7 +465,7 @@
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> the cloth and machine rows of the table gave the two constraints in parts (a) and (b).</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> The cloth and machine rows of the table gave the two constraints in parts (a) and (b).</p></li>
                     <li><p>Each resource row gives one constraint, and the <q>Available</q> column is its right-hand side.</p></li>
                     <li><p>The profit row gives the objective function <m>P</m>, which is not a constraint.</p></li>
                     <li><p>A model is complete when it has the variables in words, every constraint (with <m>x \ge 0</m>, <m>y \ge 0</m> and whole numbers where needed) and the objective with <q>maximise</q> or <q>minimise</q>.</p></li>
@@ -381,10 +476,10 @@
         <insight xml:id="insight-linear-programming-model">
             <title>A Linear Programming Model</title>
             <p>
-                The unknowns <m>x</m> and <m>y</m> are the <term>decision variables</term>, the numbers we are free to choose. The quantity we want to make as large or as small as possible, written in terms of <m>x</m> and <m>y</m>, is the <term>objective function</term>. It is written <m>P = ax + by</m> for a profit and <m>C = ax + by</m> for a cost. A <term>linear programming model</term> is the decision variables, the constraints and the objective function, with the word <q>maximise</q> or <q>minimise</q>.
+                The unknowns <m>x</m> and <m>y</m> are the <term>decision variables</term>, the numbers we are free to choose. The quantity we want to make as large or as small as possible, written in terms of <m>x</m> and <m>y</m>, is the <term>objective function</term>. For a profit we write <m>P = ax + by</m>, and for a cost we write <m>C = ax + by</m>. A <term>linear programming model</term> is made of the decision variables, the constraints and the objective function, together with the word <q>maximise</q> or <q>minimise</q> to say what we want.
             </p>
             <p>
-                A resource table has one row for each resource, one column for each product and a column <q>Available</q>. Each resource row gives one constraint. The model is called <em>linear</em> because every expression in it has the form <m>ax + by</m>.
+                A resource table has one row for each resource, one column for each product and a column headed <q>Available</q>. Each resource row gives one constraint, and the profit or cost row gives the objective function. The model is called <em>linear</em> because every expression in it has the form <m>ax + by</m>.
             </p>
         </insight>
 
@@ -396,7 +491,7 @@
                 <p>A jua kali workshop in Kamukunji makes metal boxes and jikos. A box needs <m>6</m> hours of welding and a jiko needs <m>1</m> hour, and the welders have <m>96</m> hours a week. Each item needs <m>1</m> hour of painting, and the painter has <m>26</m> hours a week. The profit is Ksh <m>450</m> on a box and Ksh <m>250</m> on a jiko. Write a linear programming model for the week.</p>
             </statement>
             <solution>
-                <p>Let <m>x</m> be the number of metal boxes and <m>y</m> the number of jikos made in a week.</p>
+                <p>Let <m>x</m> be the number of metal boxes and <m>y</m> the number of jikos made in a week. It helps to put the facts in a table first, with one row for each resource.</p>
                 <table xml:id="table-metal-boxes-and-jikos">
                     <title>Resources for the Workshop</title>
                     <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
@@ -406,11 +501,13 @@
                         <row><cell>Profit (Ksh)</cell><cell>450</cell><cell>250</cell><cell></cell></row>
                     </tabular>
                 </table>
-                <p>Maximise <m>P = 450x + 250y</m> subject to
+                <p>Now each resource row gives one constraint. A box needs <m>6</m> hours of welding and a jiko needs <m>1</m> hour, so <m>x</m> boxes and <m>y</m> jikos need <m>6x + y</m> hours. The welders have only <m>96</m> hours, so <m>6x + y \le 96</m>. In the same way, the painting row gives <m>x + y \le 26</m>.</p>
+                <p>What about the profit row? It is not a limit, so it does not give an inequality. It gives the objective function <m>P = 450x + 250y</m>, which the workshop wants to make as large as possible. Boxes and jikos are counted, so <m>x</m> and <m>y</m> are whole numbers and are not negative.</p>
+                <p>The model is to maximise <m>P = 450x + 250y</m> subject to
                     <md>
                         <mrow>6x + y \amp \le 96</mrow>
                         <mrow>x + y \amp \le 26</mrow>
-                        <mrow>x \ge 0,\quad y \amp \ge 0</mrow>
+                        <mrow>x \amp \ge 0, \quad y \ge 0</mrow>
                     </md>
                 with <m>x</m> and <m>y</m> whole numbers.</p>
             </solution>
@@ -423,9 +520,10 @@
             </statement>
             <solution>
                 <p>Let <m>x</m> be the number of bandas and <m>y</m> the number of dormitory blocks booked.</p>
-                <p>Beds for at least <m>160</m> give <m>7x + 40y \ge 160</m>. At most <m>2</m> dormitory blocks gives <m>y \le 2</m>. One caretaker for each banda or block gives <m>x + y \le 14</m>. Also <m>x \ge 0</m> and <m>y \ge 0</m>, and both are whole numbers.</p>
-                <p>Minimise <m>C = 9000x + 30\,000y</m>.</p>
-                <p>In a cost problem the key constraint is usually an <q>at least</q> condition. The company must give everyone a bed, and it wants to spend as little as it can while doing so.</p>
+                <p>What must the booking do? It must give every tourist a bed. The bandas sleep <m>7x</m> and the blocks sleep <m>40y</m>, and together they must sleep at least <m>160</m>, so <m>7x + 40y \ge 160</m>. Notice the sign. This is an <q>at least</q> condition, because more beds than tourists is fine, but fewer is not.</p>
+                <p>Only <m>2</m> dormitory blocks are free, so <m>y \le 2</m>. There is one caretaker for each banda or block that is booked, and only <m>14</m> caretakers, so <m>x + y \le 14</m>. Also <m>x \ge 0</m> and <m>y \ge 0</m>, and both are whole numbers.</p>
+                <p>The company wants the cheapest booking, so the objective is to minimise the cost <m>C = 9000x + 30\,000y</m>.</p>
+                <p>In a cost problem the key constraint is usually an <q>at least</q> condition like the beds here. Without it, the cheapest booking would be to book nothing at all.</p>
             </solution>
         </example>
 
@@ -441,9 +539,10 @@
                 with <m>x \ge 0</m> and <m>y \ge 0</m> whole numbers. Say in words what each line means.</p>
             </statement>
             <solution>
-                <p><m>x + y \le 32</m> means the pickup carries at most <m>32</m> crates.</p>
-                <p><m>y \ge 3x</m> means she takes at least three times as many crates of oranges as crates of mangoes. With <m>4</m> crates of mangoes, she takes at least <m>12</m> of oranges.</p>
-                <p><m>P = 50x + 80y</m> is her profit in shillings, with Ksh <m>50</m> on a crate of mangoes and Ksh <m>80</m> on a crate of oranges. It is the objective function, which she wants to maximise.</p>
+                <p>Here we read the model backwards, from symbols to words. We take one line at a time and ask what it says about the crates.</p>
+                <p>The first line, <m>x + y \le 32</m>, says that the crates of both kinds together number at most <m>32</m>. So the pickup carries at most <m>32</m> crates.</p>
+                <p>The second line, <m>y \ge 3x</m>, says that she takes at least three times as many crates of oranges as crates of mangoes. A number makes this clear. With <m>4</m> crates of mangoes, she takes at least <m>12</m> crates of oranges.</p>
+                <p>The last line is not an inequality. <m>P = 50x + 80y</m> is her profit in shillings, with Ksh <m>50</m> on a crate of mangoes and Ksh <m>80</m> on a crate of oranges. It is the objective function, which she wants to maximise.</p>
             </solution>
         </example>
 
@@ -478,11 +577,11 @@
                 <answer><p><m>6</m> is the machine hours for one dress, <m>64</m> is the machine hours available in a week, and <m>800</m> is the profit in shillings on one dress.</p></answer>
             </exercise>
             <exercise xml:id="ex-model-with-three-resources">
-                <title>Challenge: A Third Resource</title>
-                <statement><p>The tailor of <xref ref="act-the-tailors-week"/> finds she has thread for at most <m>40</m> garments a week. Write the new constraint. Are the plans <m>(28, 6)</m> and <m>(30, 5)</m> still possible?</p></statement>
-                <hint><p>Check every constraint, old and new.</p></hint>
-                <answer><p><m>x + y \le 40</m>, and both plans are still possible.</p></answer>
-                <solution><p>The thread gives <m>x + y \le 40</m>. For <m>(28, 6)</m>, <m>34 \le 40</m>, and it already met the cloth and machine constraints, so it is still possible. For <m>(30, 5)</m>, <m>35 \le 40</m>, cloth gives <m>125 \le 126</m> and machine time gives <m>60 \le 64</m>, so it is still possible. The new constraint does not change the best plan here.</p></solution>
+                <title>A Third Resource (Challenge)</title>
+                <statement><p>The tailor of <xref ref="act-the-tailors-week"/> finds she has thread for at most <m>40</m> garments a week. Write the new constraint. Are the plans <m>(28, 6)</m> and <m>(30, 5)</m> still possible? Find a plan that the cloth and the machine allow but the thread does not.</p></statement>
+                <hint><p>Check every constraint, old and new. For the last part, try a plan with many shirts and no dresses.</p></hint>
+                <answer><p><m>x + y \le 40</m>. Both plans are still possible. One plan that the thread rules out is <m>(41, 0)</m>.</p></answer>
+                <solution><p>The thread gives <m>x + y \le 40</m>. For <m>(28, 6)</m>, <m>34 \le 40</m>, and it already met the cloth and machine constraints, so it is still possible. For <m>(30, 5)</m>, <m>35 \le 40</m>, the cloth gives <m>125 \le 126</m> and the machine time gives <m>60 \le 64</m>, so it is still possible. Now try <m>41</m> shirts and no dresses. The cloth gives <m>123 \le 126</m> and the machine time gives <m>41 \le 64</m>, so the old constraints allow it, but <m>41 \gt 40</m>, so the thread rules it out.</p></solution>
             </exercise>
         </exercises>
 
@@ -494,7 +593,7 @@
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
                     <row><cell>Struggling Learners (Support)</cell><cell>Give a blank resource table (rows for resources and profit, columns for the two products and <q>Available</q>). Work through <xref ref="example-metal-boxes-and-jikos"/> and <xref ref="example-tour-to-shimba-hills"/>. Assign <xref ref="ex-candle-maker-model"/> and <xref ref="ex-what-the-model-says"/>.</cell></row>
                     <row><cell>On-Level Learners (Core)</cell><cell>Full activity and all examples. Assign <xref ref="ex-candle-maker-model"/> to <xref ref="ex-what-the-model-says"/>.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-model-with-three-resources"/>. Extension: write a word problem whose model is <m>5x + 6y \le 60</m>, <m>y \ge 2</m>, maximise <m>P = 40x + 70y</m>. (One answer is a carpenter who makes <m>x</m> stools and <m>y</m> chairs a week. A stool uses <m>5</m> planks and a chair <m>6</m>, with <m>60</m> planks in stock. A customer has ordered at least <m>2</m> chairs, and the profit is Ksh <m>40</m> on a stool and Ksh <m>70</m> on a chair.)</cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-model-with-three-resources"/>. Extension. Write a word problem whose model is <m>5x + 6y \le 60</m>, <m>y \ge 2</m>, maximise <m>P = 40x + 70y</m>. (One answer is a carpenter who makes <m>x</m> stools and <m>y</m> chairs a week. A stool uses <m>5</m> planks and a chair <m>6</m>, with <m>60</m> planks in stock. A customer has ordered at least <m>2</m> chairs, and the profit is Ksh <m>40</m> on a stool and Ksh <m>70</m> on a chair.)</cell></row>
                 </tabular>
             </table>
         </axiom>

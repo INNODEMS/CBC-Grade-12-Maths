@@ -46,10 +46,10 @@
          Suggested activity: Learners write inequalities for real rules such as 'the speed limit is 50 km/h' or 'you must be at least 18 to vote' and solve simple and compound inequalities.
          Interactive (JSXGraph): Number line with sliders for the boundary values; the solution set of a compound inequality is shaded with open or closed circles. -->
 
-    <!-- Section notes (2026-11)
+    <!-- Section notes (2026-11, reviewed 2026-12)
          SLOs: Essential 1.3 (a), (b). Two lessons as subsections (1.1 forming and solving simple inequalities; 1.2 compound inequalities); Estimated Duration changed to 2 lessons
          Key inquiry question: kiq-linear-inequalities, in the section introduction
-         Activity: as planning notes (speed limit and voting age) in lesson 1.1 | added: lesson 1.2 activity on a vaccine cool box
+         Activity: as planning notes (speed limit and voting age) in lesson 1.1 | added: lesson 1.1 discovery activity on reversing the sign; lesson 1.2 activity on a vaccine cool box
          JSXGraph: fig-compound-number-line (assets/jsxgraph/compound-number-line.js), as planning notes, with buttons for open or filled ends and an integer count
          STACK: assets/stack/top/1-numbers-and-algebra/04-linear-inequalities/01-simple-and-compound-inequalities/ -->
 
@@ -58,10 +58,10 @@
             <p><em>How do we use inequalities in daily life?</em></p>
         </question>
         <p>
-            Limits are all around us. A road sign tells drivers the fastest they may go. You must reach a certain age before you can vote or drive. A lift shows the greatest load it can carry, and a shopper has a budget that the bill must not go over. Each of these is a rule that allows many values, not just one, and an <em>inequality</em> is the mathematical way to write it.
+            Limits are all around us. A road sign tells drivers the greatest speed they may drive at. You must reach a certain age before you can vote. A lift shows the greatest load it can carry, and a shopper cannot spend more than the money in their pocket. Each of these rules allows many values, not just one. An <em>inequality</em> is the mathematical way to write such a rule.
         </p>
         <p>
-            In this chapter you write inequalities for rules and limits, solve them, draw them as regions on a graph, and read inequalities back from a graph. At the end of the chapter we return to the question above.
+            In this chapter you will write inequalities for rules and limits, solve them, draw them as regions on a graph, and read inequalities back from a graph. At the end of the chapter we will come back to the question above.
         </p>
     </introduction>
 
@@ -71,8 +71,8 @@
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> the four inequality signs and the words that go with them; open and filled circles on a number line; the rules for solving, including turning the sign round.</p></li>
-                <li><p><alert>Do:</alert> write an inequality for a rule or a limit; solve a linear inequality with the unknown on one side or on both sides; show the solution on a number line.</p></li>
+                <li><p><alert>Know:</alert> the four inequality signs and the words that go with them, the meaning of open and filled circles on a number line, and the rules for solving, including when to reverse the sign.</p></li>
+                <li><p><alert>Do:</alert> write an inequality for a rule or a limit, solve a linear inequality with the unknown on one side or on both sides, and show the solution on a number line.</p></li>
                 <li><p><alert>Apply:</alert> find the largest or smallest whole number allowed by a limit.</p></li>
             </ol>
         </p>
@@ -81,22 +81,96 @@
             <title>Problem-Solving and Discovery</title>
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
-                <li><title>Objective</title><p>Learners turn everyday rules into symbols and see that one rule allows many values.</p></li>
-                <li><title>Teacher's Role</title><p>Draw a <m>50\,\text{km/h}</m> sign on the board. Before any symbol is named, ask <q>Is a speed of exactly <m>50</m> allowed? Is <m>49.9</m>? Is <m>50.1</m>?</q> Pairs then work through the activity on cards, and at the end each pair adds one rule of its own from the school or the community.</p></li>
+                <li><title>Objective</title><p>Learners turn everyday rules into symbols, see that one rule allows many values, and discover for themselves when the inequality sign must be reversed.</p></li>
+                <li><title>Teacher's Role</title><p>Draw a <m>50\,\text{km/h}</m> sign on the board. Before naming any symbol, ask whether a driver at exactly <m>50\,\text{km/h}</m> is breaking the law, and then ask about <m>49.9</m> and <m>50.1\,\text{km/h}</m>. Let pairs work through <xref ref="act-rules-on-the-road"/> and write their rules on the board. Then give pairs about five minutes for <xref ref="act-what-happens-to-the-sign"/>. Collect the patterns they notice before you state any rule.</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-rules-on-the-road">
             <title>Rules on the Road</title>
-            <statement>
-                <p>Work with a partner. Copy each rule into your exercise book, write it in symbols and draw it on a number line. At the end, write one more rule that you know from your school or community and swap it with another pair to turn into symbols.</p>
+            <introduction>
+                <p>
+                    <term>What you need</term>
+                </p>
+                <p>
+                    An exercise book, a ruler and a pencil.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <p>
+                    Work with a partner. For each rule, talk about which values it allows before you write anything in symbols.
+                </p>
                 <figure xml:id="fig-speed-limit-sign">
-                    <caption>A speed-limit sign and the speeds it allows.</caption>
-                    <image width="70%">
-                        <shortdescription>A round speed-limit sign showing 50 beside a number line from 40 to 60 with a filled circle at 50 and a thick line to the left.</shortdescription>
+                    <caption>A speed-limit sign in Nakuru town.</caption>
+                    <image width="22%">
+                        <shortdescription>A round road sign with a thick red ring and the number 50 in the middle.</shortdescription>
                         <latex-image>
+\begin{tikzpicture}
+\draw[line width=7pt, red!75!black, fill=white] (0,0) circle (1.3);
+\node[font=\Huge\bfseries] at (0,0) {50};
+\end{tikzpicture}
+                        </latex-image>
+                    </image>
+                </figure>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>The sign in <xref ref="fig-speed-limit-sign"/> shows a speed limit of <m>50\,\text{km/h}</m>. Is a driver at exactly <m>50\,\text{km/h}</m> breaking the law? What about a driver at <m>49.9\,\text{km/h}</m>, or at <m>50.1\,\text{km/h}</m>?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>A driver at <m>50</m> or at <m>49.9\,\text{km/h}</m> is within the limit. A driver at <m>50.1\,\text{km/h}</m> is over it. Make sure learners notice that the boundary value, <m>50</m>, is allowed.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>List five speeds that are allowed. Could you list every allowed speed? Using the letter <m>s</m> for a driver's speed in <m>\text{km/h}</m>, write one short statement that describes all the allowed speeds at once.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Any speed up to and including <m>50</m> is allowed, for example <m>0</m>, <m>20</m>, <m>35.5</m>, <m>48</m> and <m>50</m>. There are far too many to list, because every decimal between <m>0</m> and <m>50</m> is allowed. The statement <m>s \le 50</m> describes them all at once.</p>
+                    <p>A speed cannot be negative, so a complete answer is <m>0 \le s \le 50</m>. Accept <m>s \le 50</m> at this stage, and return to the idea in the next lesson.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Write each of these rules in the same way. Say what your letter stands for.</p>
+                    <p>
+                        <ol marker="(i)">
+                            <li><p>You must be at least <m>18</m> years old to vote.</p></li>
+                            <li><p>Milk in a dairy fridge must be kept below <m>5\,^{\circ}\text{C}</m>.</p></li>
+                            <li><p>More than <m>40\,000</m> fans watched a match at Kasarani.</p></li>
+                        </ol>
+                    </p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>(i) <m>a \ge 18</m>, where <m>a</m> is a voter's age in years. (ii) <m>t \lt 5</m>, where <m>t</m> is the temperature in <m>^{\circ}\text{C}</m>. (iii) <m>n \gt 40\,000</m>, where <m>n</m> is the number of fans.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Compare the speed limit with the rule for the fridge. In which rule is the boundary number itself allowed? How did you show this difference in your symbols?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>A speed of exactly <m>50\,\text{km/h}</m> is allowed, so we use <m>\le</m>. A temperature of exactly <m>5\,^{\circ}\text{C}</m> is not below <m>5</m>, so it is not allowed, and we use <m>\lt</m>. The extra line under <m>\le</m> and <m>\ge</m> shows that the boundary value is included.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Draw one number line for the speed limit and another for the fridge. How can you show on a number line that <m>50</m> is allowed but <m>5</m> is not? Agree on a way with your partner, and then compare it with another pair.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Learners may invent their own marks at first. Guide them to the usual convention. A filled circle at <m>50</m> shows that <m>50</m> is included, and an open circle at <m>5</m> shows that <m>5</m> is not. In both cases a thick line goes to the left of the circle.</p>
+                    <figure xml:id="fig-speed-limit-number-line">
+                        <caption>The speeds allowed by the sign, <m>s \le 50</m>.</caption>
+                        <image width="65%">
+                            <shortdescription>A number line from 40 to 60 with a filled circle at 50 and a thick line going to the left.</shortdescription>
+                            <latex-image>
 \begin{tikzpicture}[scale=0.5]
-\draw[line width=4pt] (-4,1) circle (1.6); \node[font=\Large] at (-4,1) {50};
 \draw[stealth-stealth] (0.5,1) -- (21.5,1);
 \draw (1,0.9) -- (1,1.1) node[below=6pt, font=\scriptsize] {$40$};
 \draw (3,0.9) -- (3,1.1) node[below=6pt, font=\scriptsize] {$42$};
@@ -111,44 +185,85 @@
 \draw (21,0.9) -- (21,1.1) node[below=6pt, font=\scriptsize] {$60$};
 \draw[line width=2.5pt, -stealth] (11,1) -- (0.6,1);
 \filldraw[fill=black, thick] (11,1) circle (5pt);
-\node[below, font=\small] at (11,-0.6) {speed $s$ km/h, $s \le 50$};
 \end{tikzpicture}
-                        </latex-image>
-                    </image>
-                </figure>
+                            </latex-image>
+                        </image>
+                    </figure>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Think of one rule from your school or your community that sets a limit. Write it in words and give it to another pair. They write it in symbols and draw it on a number line, and you check their answer.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Possible rules include <q>a football team can have at most <m>11</m> players on the pitch</q> (<m>n \le 11</m>) and <q>a child must be at least <m>6</m> years old to join Grade 1</q> (<m>a \ge 6</m>). For each answer, ask the pair whether the boundary value is allowed, and whether their sign agrees.</p>
+                    <p>Some limits, such as a pass mark or the number of learners in a class, are different in different schools. Accept them as rules of the learner's own school, and point out that the number may not be the same elsewhere.</p>
+                </solution>
+            </task>
+        </activity>
+
+        <activity xml:id="act-what-happens-to-the-sign">
+            <title>What Happens to the Sign?</title>
+            <introduction>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>A sign in Nakuru town shows a speed limit of <m>50\,\text{km/h}</m>. Write the rule for a driver's speed, <m>s\,\text{km/h}</m>.</p>
-                            <solution component="lesson-plan"><p><m>s \le 50</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>You must be at least <m>18</m> years old to vote. Write the rule for a voter's age, <m>a</m> years.</p>
-                            <solution component="lesson-plan"><p><m>a \ge 18</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Milk in a dairy fridge must be kept below <m>5\,^{\circ}\text{C}</m>. Write the rule for the temperature, <m>t\,^{\circ}\text{C}</m>.</p>
-                            <solution component="lesson-plan"><p><m>t \lt 5</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>More than <m>40\,000</m> fans watched a match at Kasarani. Write this for the number of fans, <m>n</m>.</p>
-                            <solution component="lesson-plan"><p><m>n \gt 40\,000</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Draw each rule on a number line.</p>
-                            <solution component="lesson-plan"><p>Filled circles at <m>50</m> and at <m>18</m>, because these values are allowed, and open circles at <m>5</m> and at <m>40\,000</m>, because they are not. The thick line goes left from <m>50</m> and from <m>5</m>, and right from <m>18</m> and from <m>40\,000</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Which of the speeds <m>49</m>, <m>50</m> and <m>50.5\,\text{km/h}</m> obey rule (a)?</p>
-                            <solution component="lesson-plan"><p><m>49</m> and <m>50</m>. A driver at exactly <m>50\,\text{km/h}</m> is within the limit, but <m>50.5\,\text{km/h}</m> is over it.</p></solution>
-                        </li>
-                        <li>
-                            <p>Discuss with your partner why rules (a) and (c) use different signs.</p>
-                            <solution component="lesson-plan"><p>The speed limit allows <m>50</m> itself (<q>at most <m>50</m></q>), so the sign is <m>\le</m>. <q>Below <m>5</m></q> does not allow <m>5</m> itself, so the sign is <m>\lt</m>.</p></solution>
-                        </li>
-                    </ol>
+                    <term>What you need</term>
                 </p>
-            </statement>
+                <p>
+                    An exercise book and a number line marked from <m>-10</m> to <m>10</m>.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <p>
+                    Work with your partner. Each time, start from a true statement and do the same thing to both sides. Then decide whether the new statement is still true.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>Start with <m>2 \lt 6</m>, which is true. Add <m>3</m> to both sides. Is the new statement true? Now go back to <m>2 \lt 6</m> and subtract <m>8</m> from both sides instead. Is it still true?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Adding <m>3</m> gives <m>5 \lt 9</m>, which is true. Subtracting <m>8</m> gives <m>-6 \lt -2</m>, which is also true. Adding or subtracting moves both numbers the same distance along the number line, so their order stays the same.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Multiply both sides of <m>2 \lt 6</m> by <m>3</m>. Then, starting again, divide both sides by <m>2</m>. Is each new statement true?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>6 \lt 18</m> and <m>1 \lt 3</m> are both true. Multiplying or dividing by a positive number keeps the order.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Now multiply both sides of <m>2 \lt 6</m> by <m>-1</m>. Mark <m>-2</m> and <m>-6</m> on your number line. Which of the two numbers is smaller now? Is <m>-2 \lt -6</m> true?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>-6</m> is to the left of <m>-2</m>, so <m>-6</m> is the smaller number. The statement <m>-2 \lt -6</m> is false. The true statement is <m>-2 \gt -6</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Make up two true inequalities of your own. Multiply both sides of the first by <m>-2</m>, and divide both sides of the second by <m>-5</m>. What do you notice each time?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>For example, multiplying both sides of <m>3 \gt -1</m> by <m>-2</m> gives <m>-6</m> and <m>2</m>, and <m>-6 \lt 2</m>. Dividing both sides of <m>10 \lt 15</m> by <m>-5</m> gives <m>-2</m> and <m>-3</m>, and <m>-2 \gt -3</m>. Each time the sign has to be reversed to keep the statement true.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Complete this sentence in your own words. <q>When I multiply or divide both sides of an inequality by a negative number, &#x2026;</q> Use the number line to explain why this happens.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><q>&#x2026; I must reverse the sign.</q> Multiplying by <m>-1</m> reflects every number in <m>0</m>. A number that was further to the right ends up further to the left, so the order of the two numbers is reversed.</p>
+                </solution>
+            </task>
         </activity>
 
         <axiom component="lesson-plan">
@@ -162,46 +277,65 @@
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> learners' answers to part (g) give the difference between <m>\le</m> and <m>\lt</m>, which is whether the rule allows the boundary value itself.</p></li>
-                    <li><p>In the word table, <q>at most</q> gives <m>\le</m>, <q>at least</q> gives <m>\ge</m>, <q>less than</q> and <q>below</q> give <m>\lt</m>, <q>more than</q> and <q>over</q> give <m>\gt</m>.</p></li>
-                    <li><p>A filled circle means the number is included, and an open circle means it is not.</p></li>
-                    <li><p>Solving is like solving an equation, except that multiplying or dividing by a negative number turns the sign round. Check the answer with one value.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> In part (d) of <xref ref="act-rules-on-the-road"/>, learners found that the boundary value decides the sign. If the boundary value is allowed, we use <m>\le</m> or <m>\ge</m>. If it is not allowed, we use <m>\lt</m> or <m>\gt</m>.</p></li>
+                    <li><p>The words in a problem point to the sign. <q>At most</q> gives <m>\le</m> and <q>at least</q> gives <m>\ge</m>. <q>Less than</q> and <q>below</q> give <m>\lt</m>, and <q>more than</q> and <q>over</q> give <m>\gt</m>.</p></li>
+                    <li><p>A filled circle on a number line means that the number is included, and an open circle means that it is not.</p></li>
+                    <li><p><xref ref="act-what-happens-to-the-sign"/> shows that solving an inequality is like solving an equation, with one difference. Multiplying or dividing both sides by a negative number reverses the sign. Ask learners to check every answer with one value.</p></li>
                 </ol>
             </paragraphs>
         </axiom>
 
         <insight xml:id="insight-inequality-symbols">
             <title>Inequalities and Their Symbols</title>
-            <p>An <term>inequality</term> is a statement that one quantity is bigger or smaller than another, often a rule or a limit. There are four signs.</p>
+            <p>An <term>inequality</term> is a statement that compares two quantities using one of the signs <m>\lt</m>, <m>\le</m>, <m>\gt</m> or <m>\ge</m>. In real life an inequality often describes a rule or a limit. <xref ref="table-inequality-words"/> shows how each sign is read, and the words that point to it in a problem.</p>
             <table xml:id="table-inequality-words">
                 <title>Inequality Signs and the Words That Go with Them</title>
                 <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
                     <row header="yes" bottom="medium"><cell>Sign</cell><cell>Read as</cell><cell>Words in a problem</cell></row>
                     <row><cell><m>\lt</m></cell><cell>is less than</cell><cell>less than, fewer than, under, below</cell></row>
                     <row><cell><m>\le</m></cell><cell>is less than or equal to</cell><cell>at most, not more than, no more than, a maximum of, cannot exceed</cell></row>
-                    <row><cell><m>\gt</m></cell><cell>is greater than</cell><cell>more than, over, above</cell></row>
+                    <row><cell><m>\gt</m></cell><cell>is greater than</cell><cell>more than, over, above, exceeds</cell></row>
                     <row><cell><m>\ge</m></cell><cell>is greater than or equal to</cell><cell>at least, no less than, not fewer than, a minimum of</cell></row>
                 </tabular>
             </table>
-            <p>On a number line, an <em>open</em> (empty) circle shows that a number is not included (<m>\lt</m> or <m>\gt</m>), and a <em>filled</em> circle shows that it is included (<m>\le</m> or <m>\ge</m>). A thick line or an arrow covers the numbers that satisfy the inequality.</p>
+            <p>On a number line, a <em>filled</em> circle shows that the boundary number is included, as for <m>\le</m> and <m>\ge</m>. An <em>open</em> circle shows that it is not included, as for <m>\lt</m> and <m>\gt</m>. A thick line from the circle covers all the other numbers that satisfy the inequality, and an arrow on the end shows that the line goes on without end.</p>
+            <image width="60%">
+                <shortdescription>Two number lines from -4 to 4. The first shows x less than 2, with an open circle at 2 and a thick arrow going left. The second shows x greater than or equal to -1, with a filled circle at -1 and a thick arrow going right.</shortdescription>
+                <latex-image>
+\begin{tikzpicture}[scale=0.6]
+\draw[stealth-stealth] (-4.5,1.8) -- (4.5,1.8);
+\foreach \x in {-4,...,4} \draw (\x,1.7) -- (\x,1.9) node[below=6pt, font=\small] {$\x$};
+\draw[line width=2.5pt, -stealth] (2,1.8) -- (-4.4,1.8);
+\filldraw[fill=white, thick] (2,1.8) circle (5pt);
+\node[right] at (4.8,1.8) {$x &lt; 2$};
+\draw[stealth-stealth] (-4.5,0) -- (4.5,0);
+\foreach \x in {-4,...,4} \draw (\x,-0.1) -- (\x,0.1) node[below=6pt, font=\small] {$\x$};
+\draw[line width=2.5pt, -stealth] (-1,0) -- (4.4,0);
+\filldraw[fill=black, thick] (-1,0) circle (5pt);
+\node[right] at (4.8,0) {$x \ge -1$};
+\end{tikzpicture}
+                </latex-image>
+            </image>
         </insight>
 
         <insight xml:id="insight-solving-inequalities">
             <title>Solving Inequalities</title>
-            <p>To <term>solve</term> an inequality means to find all the values of the unknown that make it true. These values are the <term>solution</term>, for example <q>the solution is <m>x \ge 3</m></q>.</p>
+            <p>To <term>solve</term> an inequality means to find all the values of the unknown that make it true. Together these values are called the <term>solution</term>. For example, the solution of <m>x + 2 \gt 5</m> is <m>x \gt 3</m>.</p>
+            <p>You solve an inequality in the same way as an equation, by doing the same thing to both sides. Most of these operations leave the sign as it is.</p>
             <p>
                 <ul>
-                    <li><p>You may add or subtract the same number on both sides.</p></li>
-                    <li><p>You may multiply or divide both sides by the same <em>positive</em> number.</p></li>
-                    <li><p>If you multiply or divide both sides by a <em>negative</em> number, you must turn the sign round, so <m>\lt</m> becomes <m>\gt</m> and <m>\le</m> becomes <m>\ge</m>. Multiplying by a negative number turns the order round, as <m>2 \lt 3</m> but <m>-2 \gt -3</m> shows.</p></li>
+                    <li><p>Adding or subtracting the same number on both sides keeps the sign.</p></li>
+                    <li><p>Multiplying or dividing both sides by the same <em>positive</em> number keeps the sign.</p></li>
+                    <li><p>Multiplying or dividing both sides by the same <em>negative</em> number reverses the sign. The sign <m>\lt</m> becomes <m>\gt</m>, and <m>\le</m> becomes <m>\ge</m>. For example, <m>2 \lt 6</m>, but <m>-2 \gt -6</m>.</p></li>
                 </ul>
             </p>
-            <p>You can avoid turning the sign round by collecting the unknown on the side where its number stays positive. We usually write the answer with the unknown on the left (<m>x \lt 5</m> rather than <m>5 \gt x</m>), and both mean the same. Check your answer by putting one value from the solution back into the inequality.</p>
+            <p>You can often avoid dividing by a negative number. Collect the unknown on the side where its coefficient is positive. We usually write the answer with the unknown on the left, so we write <m>x \lt 5</m> rather than <m>5 \gt x</m>. Both statements mean the same thing.</p>
+            <p>Always check your answer by substituting one value from the solution into the original inequality.</p>
         </insight>
 
         <warning xml:id="warning-turning-the-sign-round">
-            <title>Turning the Sign Round</title>
-            <p>Only multiplying or dividing by a negative number turns the sign round. Adding or subtracting a negative number does not. From <m>x - 3 \gt -5</m>, adding <m>3</m> gives <m>x \gt -2</m>, with the sign unchanged.</p>
+            <title>When to Reverse the Sign</title>
+            <p>Reverse the sign only when you multiply or divide both sides by a negative number. A negative number somewhere else in the working does not reverse the sign. For example, subtracting <m>5</m> from both sides of <m>x + 5 \gt 3</m> gives <m>x \gt -2</m>. The answer is negative, but the sign has not changed. In the same way, dividing both sides of <m>4x \lt -12</m> by the positive number <m>4</m> gives <m>x \lt -3</m>, and the sign stays the same.</p>
         </warning>
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
@@ -209,16 +343,37 @@
         <example xml:id="example-loading-a-pick-up">
             <title>Loading a Pick-up</title>
             <statement>
-                <p>A pick-up can carry at most <m>1200\,\text{kg}</m>. It already carries <m>380\,\text{kg}</m> of timber. Bags of cement weigh <m>50\,\text{kg}</m> each. Write an inequality for the number of bags, <m>n</m>, and find the greatest number of bags it can carry.</p>
+                <p>A pick-up can carry at most <m>1200\,\text{kg}</m>. It already carries <m>380\,\text{kg}</m> of timber. Bags of cement weigh <m>50\,\text{kg}</m> each.</p>
+                <p>
+                    <ol marker="(a)">
+                        <li><p>Write an inequality for the number of bags of cement, <m>n</m>, that the pick-up can carry.</p></li>
+                        <li><p>Solve the inequality, and find the greatest number of bags the pick-up can carry.</p></li>
+                    </ol>
+                </p>
             </statement>
             <solution>
-                <p>The total load is <m>380 + 50n\,\text{kg}</m>, and <q>at most</q> gives <m>\le</m>.</p>
-                <p><md>
-                    <mrow>380 + 50n \amp\le 1200</mrow>
-                    <mrow>50n \amp\le 820 \amp\amp \text{(subtract 380)}</mrow>
-                    <mrow>n \amp\le 16.4 \amp\amp \text{(divide by 50)}</mrow>
-                </md></p>
-                <p><m>n</m> must be a whole number, so the pick-up can carry at most <m>16</m> bags. As a check, <m>17</m> bags would make <m>380 + 850 = 1230\,\text{kg}</m>, which is over the limit.</p>
+                <p>
+                    <ol marker="(a)">
+                        <li>
+                            <p>Start with the total load. The timber weighs <m>380\,\text{kg}</m>, and each bag adds <m>50\,\text{kg}</m>, so <m>n</m> bags add <m>50n\,\text{kg}</m>. The total load is therefore <m>(380 + 50n)\,\text{kg}</m>.</p>
+                            <p>The words <q>at most <m>1200\,\text{kg}</m></q> mean that the load may be equal to <m>1200\,\text{kg}</m> but must not go over it. So the sign is <m>\le</m>, and the inequality is
+                                <md>380 + 50n \le 1200</md>.
+                            </p>
+                        </li>
+                        <li>
+                            <p>We want <m>n</m> on its own. First remove the <m>380</m> by subtracting it from both sides, and then divide both sides by <m>50</m>.
+                                <md>
+                                    <mrow>380 + 50n \amp\le 1200</mrow>
+                                    <mrow>50n \amp\le 820 \amp\amp \text{(subtract 380 from both sides)}</mrow>
+                                    <mrow>n \amp\le 16.4 \amp\amp \text{(divide both sides by 50)}</mrow>
+                                </md>
+                            </p>
+                            <p>Notice that we divided by a positive number, so the sign did not change.</p>
+                            <p>Can the pick-up carry <m>16.4</m> bags? A bag cannot be split, so <m>n</m> must be a whole number. The largest whole number that is not more than <m>16.4</m> is <m>16</m>. The pick-up can carry at most <m>16</m> bags.</p>
+                            <p>It is worth checking the answer on both sides of the limit. With <m>16</m> bags the load is <m>380 + 800 = 1180\,\text{kg}</m>, which is within the limit. With <m>17</m> bags it is <m>380 + 850 = 1230\,\text{kg}</m>, which is too heavy.</p>
+                        </li>
+                    </ol>
+                </p>
             </solution>
         </example>
 
@@ -228,26 +383,57 @@
                 <p>Solve <m>6x - 5 \gt 2x + 11</m> and show the solution on a number line.</p>
             </statement>
             <solution>
-                <p><md>
-                    <mrow>6x - 5 \amp\gt 2x + 11</mrow>
-                    <mrow>4x - 5 \amp\gt 11 \amp\amp \text{(subtract } 2x\text{)}</mrow>
-                    <mrow>4x \amp\gt 16 \amp\amp \text{(add 5)}</mrow>
-                    <mrow>x \amp\gt 4 \amp\amp \text{(divide by 4)}</mrow>
-                </md></p>
-                <p>On a number line, draw an open circle at <m>4</m>, because <m>4</m> is not included, and a thick line going right.</p>
-                <p>To check, take <m>x = 5</m>. Then <m>6(5) - 5 = 25</m> and <m>2(5) + 11 = 21</m>, and <m>25 \gt 21</m> is true.</p>
+                <p>The unknown appears on both sides. As with an equation, we first collect the <m>x</m> terms on one side. Subtracting <m>2x</m> from both sides leaves <m>4x</m> on the left, with a positive coefficient. Then we add <m>5</m> and divide by <m>4</m>.
+                    <md>
+                        <mrow>6x - 5 \amp\gt 2x + 11</mrow>
+                        <mrow>4x - 5 \amp\gt 11 \amp\amp \text{(subtract } 2x \text{ from both sides)}</mrow>
+                        <mrow>4x \amp\gt 16 \amp\amp \text{(add 5 to both sides)}</mrow>
+                        <mrow>x \amp\gt 4 \amp\amp \text{(divide both sides by 4)}</mrow>
+                    </md>
+                </p>
+                <p>Is <m>4</m> itself part of the solution? When <m>x = 4</m>, the left side is <m>6(4) - 5 = 19</m> and the right side is <m>2(4) + 11 = 19</m>. The statement <m>19 \gt 19</m> is false, so <m>4</m> is not included. We show this with an open circle at <m>4</m> and a thick line going to the right.</p>
+                <figure xml:id="fig-unknown-on-both-sides">
+                    <caption>The solution <m>x \gt 4</m>.</caption>
+                    <image width="55%">
+                        <shortdescription>A number line from -1 to 8 with an open circle at 4 and a thick arrow going to the right.</shortdescription>
+                        <latex-image>
+\begin{tikzpicture}[scale=0.6]
+\draw[stealth-stealth] (-1.5,0) -- (8.5,0);
+\foreach \x in {-1,...,8} \draw (\x,-0.1) -- (\x,0.1) node[below=6pt, font=\small] {$\x$};
+\draw[line width=2.5pt, -stealth] (4,0) -- (8.4,0);
+\filldraw[fill=white, thick] (4,0) circle (5pt);
+\end{tikzpicture}
+                        </latex-image>
+                    </image>
+                </figure>
+                <p>To check a value inside the solution, take <m>x = 5</m>. The left side is <m>6(5) - 5 = 25</m> and the right side is <m>2(5) + 11 = 21</m>. Since <m>25 \gt 21</m> is true, the answer <m>x \gt 4</m> makes sense.</p>
             </solution>
         </example>
 
         <example xml:id="example-dividing-by-a-negative-number">
             <title>Dividing by a Negative Number</title>
             <statement>
-                <p>Solve <m>13 - 3x \le 4</m> in two ways.</p>
+                <p>Solve <m>13 - 3x \le 4</m> in two different ways, and show that both ways give the same answer.</p>
             </statement>
             <solution>
-                <p>In the first method, subtract <m>13</m> from both sides to get <m>-3x \le -9</m>. Then divide both sides by <m>-3</m> and turn the sign round, which gives <m>x \ge 3</m>.</p>
-                <p>In the second method, add <m>3x</m> to both sides so that the <m>x</m> term stays positive, giving <m>13 \le 4 + 3x</m>. Subtracting <m>4</m> gives <m>9 \le 3x</m>, and dividing by <m>3</m> gives <m>3 \le x</m>, that is <m>x \ge 3</m>.</p>
-                <p>Both methods give <m>x \ge 3</m>. To check, take <m>x = 4</m>. Then <m>13 - 12 = 1</m>, and <m>1 \le 4</m> is true.</p>
+                <p>First, let us solve it directly. Subtracting <m>13</m> from both sides gives <m>-3x \le -9</m>. To find <m>x</m> we must divide both sides by <m>-3</m>. Dividing by a negative number reverses the sign, so <m>\le</m> becomes <m>\ge</m>.
+                    <md>
+                        <mrow>13 - 3x \amp\le 4</mrow>
+                        <mrow>-3x \amp\le -9 \amp\amp \text{(subtract 13 from both sides)}</mrow>
+                        <mrow>x \amp\ge 3 \amp\amp \text{(divide both sides by } -3 \text{ and reverse the sign)}</mrow>
+                    </md>
+                </p>
+                <p>Can we avoid dividing by a negative number? Yes. This time we add <m>3x</m> to both sides, so that the <m>x</m> term becomes positive and moves to the right side.
+                    <md>
+                        <mrow>13 - 3x \amp\le 4</mrow>
+                        <mrow>13 \amp\le 4 + 3x \amp\amp \text{(add } 3x \text{ to both sides)}</mrow>
+                        <mrow>9 \amp\le 3x \amp\amp \text{(subtract 4 from both sides)}</mrow>
+                        <mrow>3 \amp\le x \amp\amp \text{(divide both sides by 3)}</mrow>
+                    </md>
+                </p>
+                <p>The statement <m>3 \le x</m> says that <m>x</m> is at least <m>3</m>, which is the same as <m>x \ge 3</m>. Both methods give the same answer, as they should.</p>
+                <p>To check, take <m>x = 4</m>, a value in the solution. Then <m>13 - 3(4) = 1</m>, and <m>1 \le 4</m> is true.</p>
+                <p>What would happen if we forgot to reverse the sign in the first method? We would get <m>x \le 3</m>, and then <m>x = 0</m> would be a solution. But <m>13 - 3(0) = 13</m>, and <m>13 \le 4</m> is false. A quick check catches the mistake.</p>
             </solution>
         </example>
 
@@ -273,47 +459,47 @@
 
         <exercises xml:id="exercises-forming-and-solving-simple-inequalities">
             <exercise xml:id="ex-write-four-rules">
-                <statement><p>Write an inequality for each rule, saying what your letter stands for.
+                <statement><p>Write an inequality for each rule, and say what your letter stands for.
                     <ol marker="(a)">
-                        <li><p>A classroom holds at most <m>45</m> learners.</p></li>
+                        <li><p>A netball team can have at most <m>7</m> players on the court.</p></li>
                         <li><p>Learners shorter than <m>140\,\text{cm}</m> sit in the front row of a school photo.</p></li>
                         <li><p>A borehole must be at least <m>60\,\text{m}</m> deep.</p></li>
                         <li><p>The fare is more than Ksh <m>100</m>.</p></li>
                     </ol>
                 </p></statement>
-                <answer><p>(a) <m>n \le 45</m>, for <m>n</m> learners (b) <m>h \lt 140</m>, for a height of <m>h\,\text{cm}</m> (c) <m>d \ge 60</m>, for a depth of <m>d\,\text{m}</m> (d) <m>f \gt 100</m>, for a fare of Ksh <m>f</m></p></answer>
+                <answer><p>(a) <m>n \le 7</m>, for <m>n</m> players (b) <m>h \lt 140</m>, for a height of <m>h\,\text{cm}</m> (c) <m>d \ge 60</m>, for a depth of <m>d\,\text{m}</m> (d) <m>f \gt 100</m>, for a fare of Ksh <m>f</m></p></answer>
             </exercise>
             <exercise xml:id="ex-solve-two-simple">
                 <statement><p>Solve (a) <m>x + 11 \lt 4</m> and (b) <m>6x \ge -21</m>.</p></statement>
                 <answer><p>(a) <m>x \lt -7</m> (b) <m>x \ge -3.5</m></p></answer>
-                <solution><p>(a) Subtracting <m>11</m> gives <m>x \lt -7</m>. (b) Divide by the positive number <m>6</m>, so the sign stays the same and <m>x \ge -3.5</m>.</p></solution>
+                <solution><p>(a) Subtracting <m>11</m> from both sides gives <m>x \lt -7</m>. (b) Dividing both sides by the positive number <m>6</m> keeps the sign, so <m>x \ge -3.5</m>. The negative number on the right does not reverse the sign.</p></solution>
             </exercise>
             <exercise xml:id="ex-solve-and-draw">
                 <statement><p>Solve <m>7x - 4 \ge 3x + 10</m> and show the solution on a number line.</p></statement>
-                <answer><p><m>x \ge 3.5</m>, shown by a filled circle at <m>3.5</m> and a thick line to the right</p></answer>
-                <solution><p>Subtracting <m>3x</m> gives <m>4x - 4 \ge 10</m>. Adding <m>4</m> gives <m>4x \ge 14</m>, and dividing by <m>4</m> gives <m>x \ge 3.5</m>.</p></solution>
+                <answer><p><m>x \ge 3.5</m>, shown by a filled circle at <m>3.5</m> and a thick line going to the right</p></answer>
+                <solution><p>Subtracting <m>3x</m> from both sides gives <m>4x - 4 \ge 10</m>. Adding <m>4</m> gives <m>4x \ge 14</m>, and dividing by <m>4</m> gives <m>x \ge 3.5</m>. The sign is <m>\ge</m>, so the circle at <m>3.5</m> is filled.</p></solution>
             </exercise>
             <exercise xml:id="ex-solve-negative-term">
                 <statement><p>Solve <m>9 - 2x \gt x - 6</m>.</p></statement>
                 <answer><p><m>x \lt 5</m></p></answer>
-                <solution><p>Add <m>2x</m> to both sides so that the <m>x</m> term stays positive, giving <m>9 \gt 3x - 6</m>. Adding <m>6</m> gives <m>15 \gt 3x</m>, and dividing by <m>3</m> gives <m>5 \gt x</m>, that is <m>x \lt 5</m>.</p></solution>
+                <solution><p>Add <m>2x</m> to both sides so that the <m>x</m> term stays positive. This gives <m>9 \gt 3x - 6</m>. Adding <m>6</m> gives <m>15 \gt 3x</m>, and dividing by <m>3</m> gives <m>5 \gt x</m>, which is the same as <m>x \lt 5</m>.</p></solution>
             </exercise>
             <exercise xml:id="ex-nairobi-to-nakuru">
                 <statement><p>A matatu travels about <m>160\,\text{km}</m> from Nairobi to Nakuru and must not go faster than <m>80\,\text{km/h}</m>.
                     <ol marker="(a)">
                         <li><p>Write an inequality for the journey time, <m>t</m> hours, and solve it.</p></li>
-                        <li><p>The matatu leaves at 7:00 am. Can it arrive legally before 8:45 am?</p></li>
+                        <li><p>The matatu leaves at 7.00 a.m. Can it arrive legally before 8.45 a.m.?</p></li>
                     </ol>
                 </p></statement>
-                <answer><p>(a) <m>80t \ge 160</m>, so <m>t \ge 2</m>. (b) No. The earliest legal arrival is 9:00 am.</p></answer>
-                <solution><p>(a) In <m>t</m> hours at most <m>80\,\text{km/h}</m>, the matatu covers at most <m>80t\,\text{km}</m>, and it must cover <m>160\,\text{km}</m>, so <m>80t \ge 160</m> and <m>t \ge 2</m>. (b) The journey takes at least <m>2</m> hours, so it cannot arrive before 9:00 am. Arriving at 8:45 am would need an average speed above <m>80\,\text{km/h}</m>, which breaks the limit and puts passengers at risk.</p></solution>
+                <answer><p>(a) <m>80t \ge 160</m>, so <m>t \ge 2</m>. (b) No. The earliest legal arrival time is 9.00 a.m.</p></answer>
+                <solution><p>(a) In <m>t</m> hours, at no more than <m>80\,\text{km/h}</m>, the matatu covers at most <m>80t\,\text{km}</m>. It must cover <m>160\,\text{km}</m>, so <m>80t \ge 160</m> and <m>t \ge 2</m>. (b) The journey takes at least <m>2</m> hours, so the matatu cannot arrive before 9.00 a.m. Arriving at 8.45 a.m. would need an average speed above <m>80\,\text{km/h}</m>, which breaks the limit and puts passengers at risk.</p></solution>
             </exercise>
             <exercise xml:id="ex-largest-whole-number">
-                <title>Challenge: The Largest Whole Number</title>
-                <statement><p>Find the largest whole number <m>n</m> with <m>3(n + 4) \lt 50 - n</m>.</p></statement>
+                <title>The Largest Whole Number (Challenge)</title>
+                <statement><p>Find the largest whole number <m>n</m> for which <m>3(n + 4) \lt 50 - n</m>.</p></statement>
                 <hint><p>Expand the bracket first.</p></hint>
                 <answer><p><m>n = 9</m></p></answer>
-                <solution><p>Expanding gives <m>3n + 12 \lt 50 - n</m>. Adding <m>n</m> gives <m>4n + 12 \lt 50</m>, subtracting <m>12</m> gives <m>4n \lt 38</m>, and dividing by <m>4</m> gives <m>n \lt 9.5</m>. The largest whole number less than <m>9.5</m> is <m>9</m>. As a check, <m>3(13) = 39 \lt 41</m>.</p></solution>
+                <solution><p>Expanding the bracket gives <m>3n + 12 \lt 50 - n</m>. Adding <m>n</m> to both sides gives <m>4n + 12 \lt 50</m>, subtracting <m>12</m> gives <m>4n \lt 38</m>, and dividing by <m>4</m> gives <m>n \lt 9.5</m>. The largest whole number less than <m>9.5</m> is <m>9</m>. As a check, when <m>n = 9</m> the left side is <m>3(13) = 39</m> and the right side is <m>41</m>, and <m>39 \lt 41</m> is true.</p></solution>
             </exercise>
         </exercises>
 
@@ -323,9 +509,9 @@
                 <title>Differentiation Strategies</title>
                 <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
-                    <row><cell>Struggling Learners (Support)</cell><cell>Give a card with the word table. Work parts (a) to (e) of the activity and <xref ref="example-loading-a-pick-up"/>. Assign <xref ref="ex-write-four-rules"/> and <xref ref="ex-solve-two-simple"/>.</cell></row>
-                    <row><cell>On-Level Learners (Core)</cell><cell>Full activity and all examples. Assign <xref ref="ex-write-four-rules"/> to <xref ref="ex-nairobi-to-nakuru"/>.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-largest-whole-number"/>. Extension: write an inequality that has exactly three whole-number solutions, the largest being <m>7</m>. (One answer is <m>4 \lt n \le 7</m>, and another is <m>5 \le n \lt 8</m>.)</cell></row>
+                    <row><cell>Struggling Learners (Support)</cell><cell>Give a card with the word table. Work through <xref ref="act-rules-on-the-road"/> and <xref ref="example-loading-a-pick-up"/>. Assign <xref ref="ex-write-four-rules"/> and <xref ref="ex-solve-two-simple"/>.</cell></row>
+                    <row><cell>On-Level Learners (Core)</cell><cell>Both activities and all examples. Assign <xref ref="ex-write-four-rules"/> to <xref ref="ex-nairobi-to-nakuru"/>.</cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-largest-whole-number"/>. Extension. Write an inequality that has exactly three whole-number solutions, the largest being <m>7</m>. (One answer is <m>4 \lt n \le 7</m>, and another is <m>5 \le n \lt 8</m>.)</cell></row>
                 </tabular>
             </table>
         </axiom>
@@ -340,8 +526,8 @@
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> that a compound inequality describes the numbers between two values; open and filled ends on a number line.</p></li>
-                <li><p><alert>Do:</alert> combine two conditions into one statement; solve <m>p \lt ax + b \le q</m> by doing the same to all three parts; list or count the integers in a range.</p></li>
+                <li><p><alert>Know:</alert> that a compound inequality describes the numbers between two values, and how open and filled ends are shown on a number line.</p></li>
+                <li><p><alert>Do:</alert> combine two conditions into one statement, solve <m>p \lt ax + b \le q</m> by doing the same thing to all three parts, and list or count the integers in a range.</p></li>
                 <li><p><alert>Apply:</alert> find safe ranges, such as a temperature range or a cost range.</p></li>
             </ol>
         </p>
@@ -350,44 +536,91 @@
             <title>Problem-Solving and Discovery</title>
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
-                <li><title>Objective</title><p>Learners see that two conditions together give a range, and that doing the same thing to every part keeps the range true.</p></li>
-                <li><title>Teacher's Role</title><p>Pairs work through the activity. If the school has a thermometer, let pairs read the temperature of a cool box or a basin of cold water and decide whether it is in the safe range. Before part (f), ask <q>If every box were <m>4\,^{\circ}\text{C}</m> warmer, what happens to both limits?</q></p></li>
+                <li><title>Objective</title><p>Learners see that two conditions together give a range, and discover that doing the same thing to every part of a range keeps it true.</p></li>
+                <li><title>Teacher's Role</title><p>Let pairs work through the activity. If the school has a thermometer, let pairs read the temperature of a cool box or a basin of cold water and decide whether vaccines would be safe there. Before part (f), ask what would happen to both limits if every box were <m>4\,^{\circ}\text{C}</m> warmer.</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-keeping-vaccines-cold">
             <title>Keeping Vaccines Cold</title>
-            <statement>
-                <p>Health workers keep many vaccines between <m>2\,^{\circ}\text{C}</m> and <m>8\,^{\circ}\text{C}</m>, including both of these temperatures. Work with a partner. If your teacher has a thermometer and a cool box or a basin of cold water, read its temperature and decide whether vaccines stored there would be safe.</p>
+            <introduction>
+                <p>Health workers keep many vaccines at a temperature from <m>2\,^{\circ}\text{C}</m> to <m>8\,^{\circ}\text{C}</m>, including both of these temperatures. A vaccine that gets colder or warmer than this can be spoiled.</p>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Write two inequalities for a safe temperature, <m>t\,^{\circ}\text{C}</m>.</p>
-                            <solution component="lesson-plan"><p><m>t \ge 2</m> and <m>t \le 8</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Write them as one statement.</p>
-                            <solution component="lesson-plan"><p><m>2 \le t \le 8</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Show the safe temperatures on a number line.</p>
-                            <solution component="lesson-plan"><p>Filled circles at <m>2</m> and at <m>8</m>, joined by a thick line.</p></solution>
-                        </li>
-                        <li>
-                            <p>Which of the readings <m>1.5</m>, <m>2</m>, <m>5.6</m>, <m>8</m> and <m>8.4\,^{\circ}\text{C}</m> are safe?</p>
-                            <solution component="lesson-plan"><p><m>2</m>, <m>5.6</m> and <m>8</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>A thermometer shows whole degrees only. How many different safe readings can it show?</p>
-                            <solution component="lesson-plan"><p><m>7</m>, which are the whole numbers <m>2</m> to <m>8</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>A second box is always <m>4\,^{\circ}\text{C}</m> warmer than the first, so its temperature is <m>T = t + 4</m>. Write the range for <m>T</m> when the first box is safe.</p>
-                            <solution component="lesson-plan"><p>Adding <m>4</m> to every part gives <m>6 \le T \le 12</m>.</p></solution>
-                        </li>
-                    </ol>
+                    <term>What you need</term>
                 </p>
-            </statement>
+                <p>
+                    An exercise book and a ruler. If your school has them, a thermometer and a cool box or a basin of cold water.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <p>
+                    Work with a partner. If you have a thermometer, first read the temperature of the cool box or the water, and decide whether vaccines stored there would be safe. Then work through the questions.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>A health worker reads the temperatures of five cool boxes as <m>1.5\,^{\circ}\text{C}</m>, <m>2\,^{\circ}\text{C}</m>, <m>5.6\,^{\circ}\text{C}</m>, <m>8\,^{\circ}\text{C}</m> and <m>8.4\,^{\circ}\text{C}</m>. Which boxes are safe? For each box that is not safe, say what is wrong with it.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The boxes at <m>2</m>, <m>5.6</m> and <m>8\,^{\circ}\text{C}</m> are safe. The box at <m>1.5\,^{\circ}\text{C}</m> is too cold, and the box at <m>8.4\,^{\circ}\text{C}</m> is too warm.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>The rule has two parts, one that stops a box being too cold and one that stops it being too warm. Write each part as an inequality for the temperature, <m>t\,^{\circ}\text{C}</m>.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>t \ge 2</m> and <m>t \le 8</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Both parts must be true at the same time, so <m>t</m> lies between <m>2</m> and <m>8</m>. Try to write this as a single statement with <m>t</m> in the middle.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>2 \le t \le 8</m>, read as <q><m>t</m> is at least <m>2</m> and at most <m>8</m></q>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Show the safe temperatures on a number line. How is your picture different from the number lines in the last lesson?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Filled circles at <m>2</m> and at <m>8</m>, joined by a thick line. Unlike the number lines in the last lesson, the thick line stops at both ends, because there is a limit on each side.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>A thermometer shows whole degrees only. How many different safe readings can it show? Check your count by listing them.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>7</m> readings, which are <m>2</m>, <m>3</m>, <m>4</m>, <m>5</m>, <m>6</m>, <m>7</m> and <m>8</m>. A common slip is to work out <m>8 - 2 = 6</m>. Both ends are included, so there is one more reading than that.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>A second box always stays <m>4\,^{\circ}\text{C}</m> warmer than the first, so its temperature is <m>T = t + 4</m>. When the first box is safe, what is the coldest the second box can be? What is the warmest? Write the range for <m>T</m> as one statement.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The coldest is <m>2 + 4 = 6</m> and the warmest is <m>8 + 4 = 12</m>, so <m>6 \le T \le 12</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Look back at part (f). What did you do to each part of <m>2 \le t \le 8</m>? Would the same idea work for a box whose temperature is <m>T = 2t</m>? Try it, and check your range with one value of <m>t</m>.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Learners added <m>4</m> to every part. For <m>T = 2t</m>, they multiply every part by <m>2</m> to get <m>4 \le T \le 16</m>. As a check, <m>t = 5</m> gives <m>T = 10</m>, which is inside the range. This leads to the method of doing the same thing to all three parts.</p>
+                </solution>
+            </task>
         </activity>
 
         <axiom component="lesson-plan">
@@ -401,30 +634,30 @@
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> part (f) added <m>4</m> to both limits at once, and this is <q>do the same to all three parts</q>.</p></li>
-                    <li><p>A compound inequality is a <q>between</q> statement, written with the smaller number first.</p></li>
-                    <li><p>Dividing every part by a negative number turns both signs round, and then we rewrite it with the smaller number first.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> In parts (f) and (g), learners added <m>4</m> to every part and then multiplied every part by <m>2</m>. This is the method for solving a compound inequality. We do the same thing to all three parts.</p></li>
+                    <li><p>A compound inequality is a <q>between</q> statement. We write it with the smaller number on the left.</p></li>
+                    <li><p>Dividing every part by a negative number reverses both signs. Afterwards, we rewrite the statement with the smaller number on the left.</p></li>
                 </ol>
             </paragraphs>
         </axiom>
 
         <insight xml:id="insight-compound-inequalities">
             <title>Compound Inequalities</title>
-            <p>A <term>compound inequality</term> such as <m>p \lt x \le q</m> says that <m>x</m> lies between <m>p</m> and <m>q</m>. It means <m>x \gt p</m> and <m>x \le q</m> at the same time. We write the smaller number first. On a number line it is a thick line from <m>p</m> to <m>q</m>, with an open circle at <m>p</m> and a filled circle at <m>q</m>.</p>
-            <p>To solve a compound inequality, do the same thing to all three parts. If you multiply or divide by a negative number, turn <em>both</em> signs round, then rewrite the statement with the smaller number first.</p>
-            <p>When two separate conditions on <m>x</m> overlap, combine them into one compound statement. To list the <term>integers</term> in a range, check each end, because an open end leaves that number out.</p>
+            <p>A <term>compound inequality</term> joins two conditions on the same unknown into one statement. For example, <m>p \lt x \le q</m> means that <m>x \gt p</m> and <m>x \le q</m> are both true. In other words, <m>x</m> lies between <m>p</m> and <m>q</m>. We always write the smaller number on the left. On a number line the solution is a thick line from <m>p</m> to <m>q</m>, with an open circle at <m>p</m> and a filled circle at <m>q</m>.</p>
+            <p>To solve a compound inequality, do the same thing to all three parts. If you multiply or divide by a negative number, reverse <em>both</em> signs, and then rewrite the statement so that the smaller number is on the left.</p>
+            <p>When you list the <term>integers</term> in a range, look carefully at each end. A number at a filled end is included in the list, but a number at an open end is not.</p>
         </insight>
 
         <figure xml:id="fig-compound-number-line">
-            <caption>Move the sliders to set the two ends and press the buttons to include or exclude each end. Tick the box to count the integers.</caption>
+            <caption>Move the sliders to set the two ends, and press the buttons to include or leave out each end. Tick the box to count the integers.</caption>
             <interactive xml:id="interactive-compound-number-line" platform="jsxgraph" width="90%" aspect="11:4" source="jsxgraph/compound-number-line.js">
                 <slate xml:id="jsxgraph-compound-number-line" surface="jsxboard" aspect="11:4"/>
                 <instructions>
                 <p>
                     <ul>
                         <li><p>Move the <alert>a</alert> and <alert>b</alert> sliders to set the two ends of the range.</p></li>
-                        <li><p>Press <alert>Left end</alert> and <alert>Right end</alert> to switch each end between an open circle (not included) and a filled circle (included). Watch the signs in the statement change.</p></li>
-                        <li><p>Tick <alert>Show integers</alert> to mark and count the integers in the range. Which ends change the count when you press their buttons?</p></li>
+                        <li><p>Press <alert>Left end</alert> and <alert>Right end</alert> to switch each end between an open circle (not included) and a filled circle (included). Watch how the signs in the statement change.</p></li>
+                        <li><p>Tick <alert>Show integers</alert> to mark and count the integers in the range. Which ends change the count when you press their buttons? Can you explain why?</p></li>
                         <li><p>Make <alert>a</alert> bigger than <alert>b</alert>. What happens, and why?</p></li>
                     </ul>
                 </p>
@@ -440,12 +673,16 @@
                 <p>Solve <m>7 \le 2x + 3 \lt 15</m> and list the integers that satisfy it.</p>
             </statement>
             <solution>
-                <p><md>
-                    <mrow>7 \amp\le 2x + 3 \lt 15</mrow>
-                    <mrow>4 \amp\le 2x \lt 12 \amp\amp \text{(subtract 3 from every part)}</mrow>
-                    <mrow>2 \amp\le x \lt 6 \amp\amp \text{(divide every part by 2)}</mrow>
-                </md></p>
-                <p>The integers are <m>2</m>, <m>3</m>, <m>4</m> and <m>5</m>, since <m>2</m> is included and <m>6</m> is not.</p>
+                <p>Here the unknown is in the middle part, and our aim is to get <m>x</m> on its own there. Whatever we do to the middle, we must also do to the left and right parts, so that the statement stays true. First subtract <m>3</m> from every part, and then divide every part by <m>2</m>.
+                    <md>
+                        <mrow>7 \amp\le 2x + 3 \lt 15</mrow>
+                        <mrow>4 \amp\le 2x \lt 12 \amp\amp \text{(subtract 3 from every part)}</mrow>
+                        <mrow>2 \amp\le x \lt 6 \amp\amp \text{(divide every part by 2)}</mrow>
+                    </md>
+                </p>
+                <p>We divided by a positive number, so both signs stay the same. The solution is <m>2 \le x \lt 6</m>.</p>
+                <p>Which integers does this include? The left end has the sign <m>\le</m>, so <m>2</m> is included. The right end has the sign <m>\lt</m>, so <m>6</m> is not included. The integers are <m>2</m>, <m>3</m>, <m>4</m> and <m>5</m>.</p>
+                <p>As a check, take the end value <m>x = 2</m>. The middle part is <m>2(2) + 3 = 7</m>, and <m>7 \le 7 \lt 15</m> is true.</p>
             </solution>
         </example>
 
@@ -455,8 +692,49 @@
                 <p>Find the values of <m>x</m> for which <m>4x - 5 \ge 3</m> and <m>12 - x \gt 5</m> are both true. Show them on a number line.</p>
             </statement>
             <solution>
-                <p>The first inequality gives <m>4x \ge 8</m>, so <m>x \ge 2</m>. In the second, add <m>x</m> to both sides to get <m>12 \gt 5 + x</m>, so <m>7 \gt x</m>, that is <m>x \lt 7</m>.</p>
-                <p>Together they give <m>2 \le x \lt 7</m>. On a number line, draw a filled circle at <m>2</m> and an open circle at <m>7</m>, joined by a thick line.</p>
+                <p>Solve each inequality on its own first, and then look for the values that satisfy both.</p>
+                <p>For the first inequality, add <m>5</m> to both sides and then divide by <m>4</m>.
+                    <md>
+                        <mrow>4x - 5 \amp\ge 3</mrow>
+                        <mrow>4x \amp\ge 8</mrow>
+                        <mrow>x \amp\ge 2</mrow>
+                    </md>
+                </p>
+                <p>In the second inequality the <m>x</m> term is negative. Rather than divide by <m>-1</m>, add <m>x</m> to both sides so that it becomes positive, and then subtract <m>5</m>.
+                    <md>
+                        <mrow>12 - x \amp\gt 5</mrow>
+                        <mrow>12 \amp\gt 5 + x</mrow>
+                        <mrow>7 \amp\gt x</mrow>
+                    </md>
+                    So the second inequality gives <m>x \lt 7</m>.
+                </p>
+                <p>Which values satisfy both? The value of <m>x</m> must be at least <m>2</m> and also less than <m>7</m>. <xref ref="fig-two-conditions-together"/> shows the two solutions, one above the other, and the part where they overlap. Together they give <m>2 \le x \lt 7</m>.</p>
+                <figure xml:id="fig-two-conditions-together">
+                    <caption>The solutions <m>x \ge 2</m> and <m>x \lt 7</m>, and the values that satisfy both.</caption>
+                    <image width="70%">
+                        <shortdescription>Three number lines from 0 to 9. The top one shows x greater than or equal to 2, with a filled circle at 2 and an arrow going right. The middle one shows x less than 7, with an open circle at 7 and an arrow going left. The bottom one shows 2 less than or equal to x less than 7, with a filled circle at 2 and an open circle at 7 joined by a thick line.</shortdescription>
+                        <latex-image>
+\begin{tikzpicture}[scale=0.6]
+\draw[stealth-stealth] (-0.5,3.6) -- (9.5,3.6);
+\foreach \x in {0,...,9} \draw (\x,3.5) -- (\x,3.7) node[below=6pt, font=\small] {$\x$};
+\draw[line width=2.5pt, -stealth] (2,3.6) -- (9.4,3.6);
+\filldraw[fill=black, thick] (2,3.6) circle (5pt);
+\node[right] at (9.8,3.6) {$x \ge 2$};
+\draw[stealth-stealth] (-0.5,1.8) -- (9.5,1.8);
+\foreach \x in {0,...,9} \draw (\x,1.7) -- (\x,1.9) node[below=6pt, font=\small] {$\x$};
+\draw[line width=2.5pt, -stealth] (7,1.8) -- (-0.4,1.8);
+\filldraw[fill=white, thick] (7,1.8) circle (5pt);
+\node[right] at (9.8,1.8) {$x &lt; 7$};
+\draw[stealth-stealth] (-0.5,0) -- (9.5,0);
+\foreach \x in {0,...,9} \draw (\x,-0.1) -- (\x,0.1) node[below=6pt, font=\small] {$\x$};
+\draw[line width=2.5pt] (2,0) -- (7,0);
+\filldraw[fill=black, thick] (2,0) circle (5pt);
+\filldraw[fill=white, thick] (7,0) circle (5pt);
+\node[right] at (9.8,0) {$2 \le x &lt; 7$};
+\end{tikzpicture}
+                        </latex-image>
+                    </image>
+                </figure>
             </solution>
         </example>
 
@@ -466,10 +744,17 @@
                 <p>Solve <m>-4 \lt 5 - 3x \le 11</m>.</p>
             </statement>
             <solution>
-                <p>Subtracting <m>5</m> from every part gives <m>-9 \lt -3x \le 6</m>.</p>
-                <p>Dividing every part by <m>-3</m> and turning both signs round gives <m>3 \gt x \ge -2</m>.</p>
-                <p>With the smaller number first, this is <m>-2 \le x \lt 3</m>.</p>
-                <p>Notice that the strict end and the inclusive end have changed places. To check, take <m>x = 0</m>. Then <m>5 - 0 = 5</m>, and <m>-4 \lt 5 \le 11</m> is true.</p>
+                <p>Our aim is to get <m>x</m> on its own in the middle. First subtract <m>5</m> from every part.
+                    <md>-9 \lt -3x \le 6</md>
+                </p>
+                <p>Next we must divide every part by <m>-3</m>. Dividing by a negative number reverses both signs, so <m>\lt</m> becomes <m>\gt</m> and <m>\le</m> becomes <m>\ge</m>.
+                    <md>3 \gt x \ge -2</md>
+                </p>
+                <p>This statement is correct, but it is hard to read because the larger number is on the left. Read it from right to left. It says that <m>x</m> is at least <m>-2</m> and less than <m>3</m>. With the smaller number on the left, the solution is
+                    <md>-2 \le x \lt 3</md>.
+                </p>
+                <p>Notice that the ends have changed places. At the start, the <m>\le</m> sign was next to the larger number, <m>11</m>. Now it is next to the smaller number, <m>-2</m>.</p>
+                <p>Let us check both ends to be sure. When <m>x = -2</m>, the middle part is <m>5 - 3(-2) = 11</m>, and <m>-4 \lt 11 \le 11</m> is true, so <m>-2</m> is included. When <m>x = 3</m>, the middle part is <m>5 - 9 = -4</m>, and <m>-4 \lt -4</m> is false, so <m>3</m> is not included. Both ends agree with our answer.</p>
             </solution>
         </example>
 
@@ -549,25 +834,25 @@
             </exercise>
             <exercise xml:id="ex-solve-compound-and-list">
                 <statement><p>Solve <m>-6 \le 4x + 2 \lt 18</m> and list the integers that satisfy it.</p></statement>
-                <answer><p><m>-2 \le x \lt 4</m>, and the integers are <m>-2, -1, 0, 1, 2, 3</m> (six integers).</p></answer>
-                <solution><p>Subtracting <m>2</m> gives <m>-8 \le 4x \lt 16</m>, and dividing by <m>4</m> gives <m>-2 \le x \lt 4</m>. <m>-2</m> is included and <m>4</m> is not.</p></solution>
+                <answer><p><m>-2 \le x \lt 4</m>. The integers are <m>-2, -1, 0, 1, 2</m> and <m>3</m>, six integers in all.</p></answer>
+                <solution><p>Subtracting <m>2</m> from every part gives <m>-8 \le 4x \lt 16</m>, and dividing every part by <m>4</m> gives <m>-2 \le x \lt 4</m>. The left end is filled, so <m>-2</m> is included. The right end is open, so <m>4</m> is not.</p></solution>
             </exercise>
             <exercise xml:id="ex-solve-compound-negative">
                 <statement><p>Solve <m>1 \le 7 - 2x \lt 9</m>.</p></statement>
                 <answer><p><m>-1 \lt x \le 3</m></p></answer>
-                <solution><p>Subtracting <m>7</m> gives <m>-6 \le -2x \lt 2</m>. Dividing by <m>-2</m> and turning both signs gives <m>3 \ge x \gt -1</m>. With the smaller number first, this is <m>-1 \lt x \le 3</m>.</p></solution>
+                <solution><p>Subtracting <m>7</m> from every part gives <m>-6 \le -2x \lt 2</m>. Dividing every part by <m>-2</m> and reversing both signs gives <m>3 \ge x \gt -1</m>. With the smaller number on the left, this is <m>-1 \lt x \le 3</m>.</p></solution>
             </exercise>
             <exercise xml:id="ex-bus-hire">
-                <statement><p>Hiring a bus for a school trip costs Ksh <m>4000</m> plus Ksh <m>150</m> for each learner. The class wants the total cost to be between Ksh <m>7000</m> and Ksh <m>9000</m>, including both amounts. How many learners can go?</p></statement>
+                <statement><p>Hiring a bus for a school trip costs Ksh <m>4000</m> plus Ksh <m>150</m> for each learner. The class wants the total cost to be from Ksh <m>7000</m> to Ksh <m>9000</m>, including both amounts. How many learners can go?</p></statement>
                 <answer><p>From <m>20</m> to <m>33</m> learners.</p></answer>
-                <solution><p>The condition is <m>7000 \le 4000 + 150n \le 9000</m>. Subtracting <m>4000</m> gives <m>3000 \le 150n \le 5000</m>, and dividing by <m>150</m> gives <m>20 \le n \le 33\tfrac{1}{3}</m>. <m>n</m> is a whole number, so <m>20 \le n \le 33</m>.</p></solution>
+                <solution><p>For <m>n</m> learners the cost is <m>4000 + 150n</m> shillings, so <m>7000 \le 4000 + 150n \le 9000</m>. Subtracting <m>4000</m> from every part gives <m>3000 \le 150n \le 5000</m>, and dividing every part by <m>150</m> gives <m>20 \le n \le 33\tfrac{1}{3}</m>. The number of learners is a whole number, so <m>20 \le n \le 33</m>.</p></solution>
             </exercise>
             <exercise xml:id="ex-integers-satisfying-both">
-                <title>Challenge: Integers Satisfying Both</title>
-                <statement><p>Find every integer <m>x</m> with <m>5x - 4 \lt 26</m> and <m>1 - x \le 4</m>.</p></statement>
-                <hint><p>Solve each inequality first.</p></hint>
-                <answer><p><m>-3, -2, -1, 0, 1, 2, 3, 4, 5</m> (nine integers)</p></answer>
-                <solution><p>The first gives <m>5x \lt 30</m>, so <m>x \lt 6</m>. The second gives <m>1 \le 4 + x</m>, so <m>x \ge -3</m>. Together they give <m>-3 \le x \lt 6</m>, which contains the integers from <m>-3</m> to <m>5</m>.</p></solution>
+                <title>Integers Satisfying Both (Challenge)</title>
+                <statement><p>Find every integer <m>x</m> for which <m>5x - 4 \lt 26</m> and <m>1 - x \le 4</m>.</p></statement>
+                <hint><p>Solve each inequality on its own first.</p></hint>
+                <answer><p><m>-3, -2, -1, 0, 1, 2, 3, 4</m> and <m>5</m>, nine integers in all</p></answer>
+                <solution><p>The first inequality gives <m>5x \lt 30</m>, so <m>x \lt 6</m>. In the second, adding <m>x</m> to both sides gives <m>1 \le 4 + x</m>, so <m>x \ge -3</m>. Together they give <m>-3 \le x \lt 6</m>, which contains the integers from <m>-3</m> to <m>5</m>.</p></solution>
             </exercise>
         </exercises>
 
@@ -577,9 +862,9 @@
                 <title>Differentiation Strategies</title>
                 <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
-                    <row><cell>Struggling Learners (Support)</cell><cell>Give a three-column card, <q>left part, middle, right part</q>, so that every step is done to all three. Work <xref ref="example-solving-a-compound-inequality"/>. Assign <xref ref="ex-read-two-number-lines"/> to <xref ref="ex-solve-compound-and-list"/>.</cell></row>
+                    <row><cell>Struggling Learners (Support)</cell><cell>Give a card with three columns headed <q>left part</q>, <q>middle</q> and <q>right part</q>, so that every operation is done to all three. Work <xref ref="example-solving-a-compound-inequality"/>. Assign <xref ref="ex-read-two-number-lines"/> to <xref ref="ex-solve-compound-and-list"/>.</cell></row>
                     <row><cell>On-Level Learners (Core)</cell><cell>Full activity and all examples. Assign <xref ref="ex-read-two-number-lines"/> to <xref ref="ex-bus-hire"/>.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-integers-satisfying-both"/>. Extension: find <m>p</m> and <m>q</m> if <m>p \lt 3x - 1 \le q</m> has the solution <m>2 \lt x \le 5</m>. (The answer is <m>p = 5</m> and <m>q = 14</m>.)</cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-integers-satisfying-both"/>. Extension. Find <m>p</m> and <m>q</m> if <m>p \lt 3x - 1 \le q</m> has the solution <m>2 \lt x \le 5</m>. (The answer is <m>p = 5</m> and <m>q = 14</m>.)</cell></row>
                 </tabular>
             </table>
         </axiom>
