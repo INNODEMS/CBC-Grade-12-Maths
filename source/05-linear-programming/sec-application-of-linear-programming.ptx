@@ -57,9 +57,9 @@
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> a linear programming problem is solved in five stages, from the words to a decision that is checked against every constraint.</p></li>
-                <li><p><alert>Do:</alert> model a profit problem, graph it, find the vertices, test them and, when whole numbers are needed, sample the whole-number points near the best vertex.</p></li>
-                <li><p><alert>Apply:</alert> advise a farmer, a workshop and a school funds day on the most profitable plan.</p></li>
+                <li><p><alert>Know:</alert> A linear programming problem is solved in five stages, from the words to a decision that is checked against every constraint.</p></li>
+                <li><p><alert>Do:</alert> Model a profit problem, graph it, find the vertices, test them and, when whole numbers are needed, sample the whole-number points near the best vertex.</p></li>
+                <li><p><alert>Apply:</alert> Advise a farmer, a workshop and a school funds day on the most profitable plan.</p></li>
             </ol>
         </p>
 
@@ -67,27 +67,61 @@
             <title>Problem-Solving and Discovery</title>
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
-                <li><title>Objective</title><p>Groups carry a whole problem from words to a decision about how much maize and how many beans to plant.</p></li>
-                <li><title>Teacher's Role</title><p>Give each group graph paper and one part of the work to lead. At the end, each group presents its plan and one check that the plan keeps every limit.</p></li>
+                <li><title>Objective</title><p>Groups carry a whole problem from words to a decision about how many hectares of maize and of beans to plant.</p></li>
+                <li><title>Teacher's Role</title><p>Give each group graph paper and one part of the work to lead. Let groups argue about part (a) before any symbols are written. At the end, each group presents its plan and one check that the plan keeps every limit, and then its answer to part (g).</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-maize-or-beans">
             <title>Maize or Beans?</title>
-            <statement>
-                <p>Work in groups of four. Your group acts as farm advisers to a farmer in Trans Nzoia, and each member leads one or two parts below. The farmer has <m>10</m> hectares of land for maize and beans this season. A hectare of maize needs <m>7</m> person-days of labour and a hectare of beans <m>12</m> person-days, and she can hire <m>100</m> person-days in all. She has promised a buyer the beans from at least <m>2</m> hectares. She expects a profit of Ksh <m>40\,000</m> a hectare on maize and Ksh <m>50\,000</m> a hectare on beans. Let <m>x</m> be the number of hectares of maize and <m>y</m> the number of hectares of beans.</p>
+            <introduction>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Write the constraints and the profit <m>P</m>.</p>
-                            <solution component="lesson-plan"><p>The land gives <m>x + y \le 10</m>, the labour gives <m>7x + 12y \le 100</m> and the beans give <m>y \ge 2</m>. Also <m>x \ge 0</m>. The profit is <m>P = 40\,000x + 50\,000y</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Graph the constraints, shading the unwanted side of each line.</p>
-                            <solution component="lesson-plan"><p>The graph is as in <xref ref="fig-maize-beans-region"/>, with four solid boundaries and the unwanted side of each shaded.</p></solution>
-                        </li>
-                        <li>
-                            <p>Check your graph against <xref ref="fig-maize-beans-region"/>. Find the vertices of R exactly.</p>
+                    <term>What you need</term>
+                </p>
+                <p>
+                    Graph paper, a ruler, a pencil and a calculator.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <p>
+                    Work in groups of four. Your group acts as farm advisers to a farmer in Trans Nzoia, and each member leads one or two of the parts below.
+                </p>
+                <p>
+                    The farmer has <m>10</m> hectares of land for maize and beans this season. A hectare of maize needs <m>7</m> person-days of labour and a hectare of beans <m>12</m> person-days, and she can hire <m>100</m> person-days in all. She has promised a buyer the beans from at least <m>2</m> hectares. She expects a profit of Ksh <m>40\,000</m> a hectare on maize and Ksh <m>50\,000</m> a hectare on beans. Let <m>x</m> be the number of hectares of maize and <m>y</m> the number of hectares of beans.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>Beans earn more for each hectare than maize. Should the farmer simply plant beans on all <m>10</m> hectares? Talk about it in your group before you write anything.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>No. Ten hectares of beans need <m>10 \times 12 = 120</m> person-days, but she can hire only <m>100</m>. The labour limit stops her, so the best plan must mix the two crops in some way.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Write the constraints and the profit <m>P</m>.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The land gives <m>x + y \le 10</m>, the labour gives <m>7x + 12y \le 100</m> and the promise gives <m>y \ge 2</m>. Also <m>x \ge 0</m>. The profit is <m>P = 40\,000x + 50\,000y</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Graph the constraints, shading the unwanted side of each line, and label R.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The graph is as in <xref ref="fig-maize-beans-region"/>, with four solid boundaries and the unwanted side of each shaded.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Check your graph against <xref ref="fig-maize-beans-region"/>. Then find the vertices of R exactly.</p>
                             <figure xml:id="fig-maize-beans-region">
                                 <caption>The farmer's region R. All boundaries are solid.</caption>
                                 <image width="80%">
@@ -124,23 +158,38 @@
                                     </latex-image>
                                 </image>
                             </figure>
-                            <solution component="lesson-plan"><p>Solving <m>x + y = 10</m> and <m>7x + 12y = 100</m> gives <m>7(10 - y) + 12y = 100</m>, so <m>5y = 30</m>, <m>y = 6</m>, <m>x = 4</m>. The others are <m>(0, 2)</m>, <m>(8, 2)</m> (where <m>y = 2</m> meets <m>x + y = 10</m>) and <m>\left(0, \tfrac{25}{3}\right) \approx (0, 8.33)</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Work out <m>P</m> at each vertex.</p>
-                            <solution component="lesson-plan"><p>The profit is Ksh <m>100\,000</m> at <m>(0, 2)</m>, Ksh <m>420\,000</m> at <m>(8, 2)</m>, Ksh <m>460\,000</m> at <m>(4, 6)</m> and about Ksh <m>416\,667</m> at <m>(0, 8.33)</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>What should the farmer plant? Check that your plan keeps every limit, then present your advice to the class.</p>
-                            <solution component="lesson-plan"><p><m>4</m> hectares of maize and <m>6</m> hectares of beans, for a profit of Ksh <m>460\,000</m>. As a check, this uses <m>10</m> hectares and <m>28 + 72 = 100</m> person-days, and <m>6 \ge 2</m> hectares of beans.</p></solution>
-                        </li>
-                        <li>
-                            <p>Must <m>x</m> and <m>y</m> be whole numbers here?</p>
-                            <solution component="lesson-plan"><p>No. Land can be divided, so a plan such as <m>4.5</m> hectares is possible. Here the best vertex happens to be a whole-number point anyway.</p></solution>
-                        </li>
-                    </ol>
-                </p>
-            </statement>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Solving <m>x + y = 10</m> and <m>7x + 12y = 100</m> gives <m>7(10 - y) + 12y = 100</m>, so <m>5y = 30</m>, <m>y = 6</m> and <m>x = 4</m>. The other vertices are <m>(0, 2)</m>, <m>(8, 2)</m>, where <m>y = 2</m> meets <m>x + y = 10</m>, and <m>\left(0, \tfrac{25}{3}\right) \approx (0, 8.33)</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Work out <m>P</m> at each vertex. What should the farmer plant? Check that your plan keeps every limit.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The profit is Ksh <m>100\,000</m> at <m>(0, 2)</m>, Ksh <m>420\,000</m> at <m>(8, 2)</m>, Ksh <m>460\,000</m> at <m>(4, 6)</m> and about Ksh <m>416\,667</m> at <m>(0, 8.33)</m>. She should plant <m>4</m> hectares of maize and <m>6</m> hectares of beans, for a profit of Ksh <m>460\,000</m>. As a check, this uses <m>10</m> hectares, <m>28 + 72 = 100</m> person-days, and <m>6 \ge 2</m> hectares of beans.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Must <m>x</m> and <m>y</m> be whole numbers here? Why or why not?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>No. Land can be divided, so a plan such as <m>4.5</m> hectares is possible. Here the best vertex happens to be a whole-number point anyway.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>The farmer could hire <m>20</m> more person-days of labour. How would the best plan change, and how much more profit would it make? Is it worth hiring the extra labour? Present your advice to the class.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The labour constraint becomes <m>7x + 12y \le 120</m>. It now meets <m>x + y = 10</m> at <m>(0, 10)</m>, so R becomes the triangle with vertices <m>(0, 2)</m>, <m>(8, 2)</m> and <m>(0, 10)</m>. The profits there are Ksh <m>100\,000</m>, <m>420\,000</m> and <m>500\,000</m>, so the best plan becomes <m>10</m> hectares of beans, for Ksh <m>40\,000</m> more than before. Hiring the extra labour is worth it only if the <m>20</m> person-days cost less than Ksh <m>40\,000</m>.</p>
+                </solution>
+            </task>
         </activity>
 
         <axiom component="lesson-plan">
@@ -154,7 +203,7 @@
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> parts (a) to (e) of the activity were the five stages of solving the problem.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> Parts (b) to (e) of the activity followed the five stages of solving the problem. Part (a) showed why we need them, since the obvious answer broke a limit.</p></li>
                     <li><p>Model, graph, find the vertices, test them, then answer in words and check.</p></li>
                     <li><p>Decide early whether the unknowns must be whole numbers.</p></li>
                     <li><p>The answer is a plan in the words of the question, not a pair of coordinates.</p></li>
@@ -164,16 +213,11 @@
 
         <insight xml:id="insight-solving-a-problem">
             <title>Solving a Linear Programming Problem</title>
-            <p>
-                <ol marker="1.">
-                    <li><p><alert>Model.</alert> Define <m>x</m> and <m>y</m> in words, write every constraint and the objective function, and say whether <m>x</m> and <m>y</m> must be whole numbers.</p></li>
-                    <li><p><alert>Graph.</alert> Draw each boundary, shade its unwanted side, and label R.</p></li>
-                    <li><p><alert>Vertices.</alert> Solve the equations of the two boundaries that meet at each corner of R.</p></li>
-                    <li><p><alert>Test.</alert> Work out the objective at each vertex. If whole numbers are needed and the best vertex is not a whole-number point, sample the whole-number points of R near it, then check that no whole-number point further away does better.</p></li>
-                    <li><p><alert>Answer and check.</alert> State the plan in the words of the question, with its profit or cost, and check it against every constraint. Ask whether the answer makes sense in the real situation.</p></li>
-                </ol>
-            </p>
-            <p>These are the stages of any mathematical model. We describe the situation in symbols, work with the symbols, turn the result back into words, and check it.</p>
+            <p>We solve a linear programming problem in five stages.</p>
+            <p>First we <em>model</em> the problem. We define <m>x</m> and <m>y</m> in words, write every constraint and the objective function, and say whether <m>x</m> and <m>y</m> must be whole numbers. Then we <em>graph</em> the constraints, shading the unwanted side of each boundary, and label R. Next we find the <em>vertices</em> of R, by solving the equations of the two boundaries that meet at each corner.</p>
+            <p>After that we <em>test</em> the vertices, by working out the objective function at each one. If whole numbers are needed and the best vertex is not a whole-number point, we sample the whole-number points of R near it, and check that no whole-number point further away does better.</p>
+            <p>Finally we <em>answer and check</em>. We state the plan in the words of the question, with its profit or cost, and check it against every constraint. We also ask whether the answer makes sense in the real situation.</p>
+            <p>Notice that these are the stages of any mathematical model. We describe a situation in symbols, work with the symbols, turn the result back into words, and check it.</p>
         </insight>
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
@@ -184,10 +228,11 @@
                 <p>A workshop in Eldoret makes tables and benches. A table uses <m>5</m> planks and a bench <m>7</m> planks, and there are <m>37</m> planks in stock this week. A table needs <m>1</m> hour of finishing and a bench <m>7</m> hours, and the finisher has <m>27</m> hours. The profit is Ksh <m>500</m> on a table and Ksh <m>800</m> on a bench. How many of each should the workshop make?</p>
             </statement>
             <solution>
-                <p><alert>Model.</alert> Let <m>x</m> be the number of tables and <m>y</m> the number of benches made this week. The planks give <m>5x + 7y \le 37</m> and the finishing gives <m>x + 7y \le 27</m>. Also <m>x \ge 0</m> and <m>y \ge 0</m>, and both are whole numbers. Maximise <m>P = 500x + 800y</m>.</p>
-                <p><alert>Vertices.</alert> Subtracting <m>x + 7y = 27</m> from <m>5x + 7y = 37</m> gives <m>4x = 10</m>, so <m>x = 2.5</m> and <m>y = 3.5</m>. The other vertices are <m>(0, 0)</m>, <m>(7.4, 0)</m> and <m>\left(0, \tfrac{27}{7}\right) \approx (0, 3.86)</m>.</p>
-                <p><alert>Test.</alert> <m>P = 0</m>, <m>3700</m>, <m>4050</m> and about <m>3086</m>. The best vertex is <m>(2.5, 3.5)</m>, which is not a whole-number point. Rounding up to <m>(3, 4)</m> needs <m>15 + 28 = 43</m> planks, so it is outside R. Sampling the whole-number points near the vertex gives <m>P = 3400</m> at <m>(2, 3)</m>, <m>3900</m> at <m>(3, 3)</m>, <m>3600</m> at <m>(4, 2)</m> and <m>2800</m> at <m>(4, 1)</m>. The point <m>(2, 4)</m> needs <m>38</m> planks and <m>(5, 2)</m> needs <m>39</m>, so they are outside R.</p>
-                <p><alert>Answer and check.</alert> The workshop should make <m>3</m> tables and <m>3</m> benches, for a profit of Ksh <m>3900</m>. As a check, this uses <m>15 + 21 = 36 \le 37</m> planks and <m>3 + 21 = 24 \le 27</m> hours.</p>
+                <p>We start with the model. Let <m>x</m> be the number of tables and <m>y</m> the number of benches made this week. The planks give <m>5x + 7y \le 37</m> and the finishing gives <m>x + 7y \le 27</m>. Also <m>x \ge 0</m> and <m>y \ge 0</m>, and both are whole numbers, since tables and benches are counted. We want to maximise <m>P = 500x + 800y</m>.</p>
+                <p>Next we find the vertices. The two sloping boundaries have the same <m>y</m>-term, <m>7y</m>, so subtracting <m>x + 7y = 27</m> from <m>5x + 7y = 37</m> removes <m>y</m> and gives <m>4x = 10</m>. So <m>x = 2.5</m> and <m>y = 3.5</m>. The other vertices are <m>(0, 0)</m>, <m>(7.4, 0)</m> and <m>\left(0, \tfrac{27}{7}\right) \approx (0, 3.86)</m>.</p>
+                <p>Now we test the vertices. The profit is <m>P = 0</m>, <m>3700</m>, <m>4050</m> and about <m>3086</m>, so the best vertex is <m>(2.5, 3.5)</m>. But the workshop cannot make half a table. Should we simply round to <m>(3, 4)</m>? That plan needs <m>15 + 28 = 43</m> planks, and there are only <m>37</m>, so <m>(3, 4)</m> is outside R.</p>
+                <p>Instead we sample the whole-number points near the vertex. The profit is <m>3400</m> at <m>(2, 3)</m>, <m>3900</m> at <m>(3, 3)</m>, <m>3600</m> at <m>(4, 2)</m> and <m>2800</m> at <m>(4, 1)</m>. The points <m>(2, 4)</m> and <m>(5, 2)</m> need <m>38</m> and <m>39</m> planks, so they are outside R. Is there a better plan further away? The next best vertex is <m>(7.4, 0)</m>, and the plans near it, <m>(7, 0)</m> and <m>(6, 1)</m>, give only <m>3500</m> and <m>3800</m>.</p>
+                <p>Finally we answer and check. The workshop should make <m>3</m> tables and <m>3</m> benches, for a profit of Ksh <m>3900</m>. This uses <m>15 + 21 = 36 \le 37</m> planks and <m>3 + 21 = 24 \le 27</m> hours of finishing, so both limits are kept.</p>
                 <p component="core">To check with a search line, note that the lines <m>500x + 800y = k</m> have gradient <m>-\tfrac{5}{8}</m>, which lies between the gradients <m>-\tfrac{5}{7}</m> and <m>-\tfrac{1}{7}</m> of the two edges at <m>(2.5, 3.5)</m>, so that vertex is the best point of R. Sliding the line back from it, the first whole-number point of R it meets is <m>(3, 3)</m>.</p>
             </solution>
         </example>
@@ -200,8 +245,8 @@
             <solution>
                 <p>Let <m>x</m> be the number of crates of soda and <m>y</m> the number of cartons of juice. The money gives <m>700x + 900y \le 6300</m>, that is <m>7x + 9y \le 63</m>, and the space gives <m>x + y \le 8</m>. Also <m>x \ge 0</m> and <m>y \ge 0</m>, and both are whole numbers. Maximise <m>P = 400x + 450y</m>.</p>
                 <p>The sloping boundaries meet where <m>7x + 9(8 - x) = 63</m>, so <m>2x = 9</m>, which gives <m>(4.5, 3.5)</m>. The vertices are <m>(0, 0)</m>, <m>(8, 0)</m>, <m>(4.5, 3.5)</m> and <m>(0, 7)</m>, with <m>P = 0</m>, <m>3200</m>, <m>3375</m> and <m>3150</m>.</p>
-                <p>The best vertex is not a whole-number point. <m>(4, 4)</m> costs Ksh <m>6400</m>, more than the money available. Near the vertex, the profit is <m>2950</m> at <m>(4, 3)</m>, <m>3350</m> at <m>(5, 3)</m>, <m>3000</m> at <m>(3, 4)</m> and <m>2900</m> at <m>(5, 2)</m>.</p>
-                <p>The council should buy <m>5</m> crates of soda and <m>3</m> cartons of juice, for a profit of Ksh <m>3350</m>. As a check, they cost <m>3500 + 2700 = 6200 \le 6300</m> shillings and <m>8</m> items.</p>
+                <p>The best vertex is not a whole-number point, since the council cannot buy half a crate. What about rounding to <m>(4, 4)</m>? It costs Ksh <m>2800 + 3600 = 6400</m>, more than the money available, so it is outside R. Near the vertex, the profit is <m>2950</m> at <m>(4, 3)</m>, <m>3350</m> at <m>(5, 3)</m>, <m>3000</m> at <m>(3, 4)</m> and <m>2900</m> at <m>(5, 2)</m>. Further away, <m>(6, 2)</m> gives <m>3300</m> and <m>(8, 0)</m> gives <m>3200</m>, so nothing beats <m>(5, 3)</m>.</p>
+                <p>The council should buy <m>5</m> crates of soda and <m>3</m> cartons of juice, for a profit of Ksh <m>3350</m>. As a check, they cost <m>3500 + 2700 = 6200 \le 6300</m> shillings and take up <m>8</m> places in the store.</p>
                 <p component="core">To check with a search line, note that the gradient of <m>400x + 450y = k</m> is <m>-\tfrac{8}{9}</m>, between <m>-1</m> (space) and <m>-\tfrac{7}{9}</m> (money), so <m>(4.5, 3.5)</m> is the best vertex, and <m>(5, 3)</m> is the first whole-number point of R the line meets as it slides back.</p>
             </solution>
         </example>
@@ -235,7 +280,7 @@
             <exercise xml:id="ex-solve-tailor">
                 <statement><p>Use the five stages to solve the tailor's problem of <xref ref="act-the-tailors-week"/> from the start. Set out your working in full.</p></statement>
                 <answer><p><m>28</m> shirts and <m>6</m> dresses, Ksh <m>13\,200</m></p></answer>
-                <solution><p>The model is <m>3x + 7y \le 126</m>, <m>x + 6y \le 64</m> and <m>x, y \ge 0</m>, with whole numbers and <m>P = 300x + 800y</m>. The vertices, from <xref ref="example-tailor-vertices"/>, are <m>(0, 0)</m>, <m>(42, 0)</m>, <m>(28, 6)</m> and <m>(0, 10.67)</m>, where <m>P = 0</m>, <m>12\,600</m>, <m>13\,200</m> and <m>8533.33</m>. The tailor should make <m>28</m> shirts and <m>6</m> dresses a week, earning Ksh <m>13\,200</m>. As a check, the cloth used is <m>84 + 42 = 126</m> m and the machine time is <m>28 + 36 = 64</m> hours.</p></solution>
+                <solution><p>The model is <m>3x + 7y \le 126</m>, <m>x + 6y \le 64</m> and <m>x, y \ge 0</m>, with whole numbers and <m>P = 300x + 800y</m>. The vertices, from <xref ref="example-tailor-vertices"/>, are <m>(0, 0)</m>, <m>(42, 0)</m>, <m>(28, 6)</m> and <m>(0, 10.67)</m>, where <m>P = 0</m>, <m>12\,600</m>, <m>13\,200</m> and <m>8533.33</m>. The tailor should make <m>28</m> shirts and <m>6</m> dresses a week, earning Ksh <m>13\,200</m>. As a check, the cloth used is <m>1.5 \times 28 + 3.5 \times 6 = 42 + 21 = 63</m> m and the machine time is <m>28 + 36 = 64</m> hours, so both are within what she has.</p></solution>
             </exercise>
             <exercise xml:id="ex-maize-beans-price-change">
                 <statement><p>In <xref ref="act-maize-or-beans"/>, the price of beans falls, so the profit on beans is only Ksh <m>35\,000</m> a hectare. What is the best plan now?</p></statement>
@@ -243,7 +288,7 @@
                 <solution><p>With <m>P = 40\,000x + 35\,000y</m>, the profit is <m>70\,000</m> at <m>(0, 2)</m>, <m>390\,000</m> at <m>(8, 2)</m>, <m>370\,000</m> at <m>(4, 6)</m> and about <m>291\,667</m> at <m>(0, 8.33)</m>. The best plan is now <m>8</m> hectares of maize and <m>2</m> of beans, the least beans her promise allows.</p></solution>
             </exercise>
             <exercise xml:id="ex-design-your-own">
-                <title>Challenge: Design Your Own Problem</title>
+                <title>Design Your Own Problem (Challenge)</title>
                 <statement><p>Write a linear programming problem about two products of a business in your area, with two resource constraints and a profit. Solve it and check your answer.</p></statement>
                 <hint><p>Choose the answer first. Pick a vertex such as <m>(5, 4)</m>, then choose two lines through it.</p></hint>
                 <answer><p>Answers vary.</p></answer>
@@ -274,9 +319,9 @@
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> a minimum cost is found at a vertex of R, as a maximum profit is. With an <q>at least</q> condition a whole-number answer is found by rounding up and checking. Waste is what is made beyond what is needed.</p></li>
-                <li><p><alert>Do:</alert> model and solve problems of least cost and least waste.</p></li>
-                <li><p><alert>Apply:</alert> store a harvest, feed a school and mix a dairy ration at least cost or with least waste, and recognise linear programming in Kenyan life.</p></li>
+                <li><p><alert>Know:</alert> A minimum cost is found at a vertex of R, just as a maximum profit is. With an <q>at least</q> condition, rounding a vertex down can break the condition, so whole-number answers are found by sampling and checking. Waste is what is made beyond what is needed.</p></li>
+                <li><p><alert>Do:</alert> Model and solve problems of least cost and least waste.</p></li>
+                <li><p><alert>Apply:</alert> Store a harvest, feed a school and mix a dairy ration at least cost or with least waste, and recognise linear programming in Kenyan life.</p></li>
             </ol>
         </p>
 
@@ -285,28 +330,60 @@
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
                 <li><title>Objective</title><p>Learners solve a cost problem and see why the store that is cheapest for each tonne cannot simply be used for everything.</p></li>
-                <li><title>Teacher's Role</title><p>Before any graphing, ask <q>Large stores hold more for each shilling. Why can't the cooperative use large stores only?</q> Let groups decide the plan together and agree on one answer.</p></li>
+                <li><title>Teacher's Role</title><p>Let groups answer part (a) before any graphing. Then let each committee decide its plan together and agree on one answer. Part (f) surprises most groups, so leave time to discuss it.</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-moving-the-harvest">
             <title>Storing the Harvest</title>
-            <statement>
-                <p>Work in groups of three or four. Your group is the committee of a farmers' cooperative in Bungoma that must store at least <m>60</m> tonnes of maize after the harvest. A small store holds <m>3</m> tonnes and costs Ksh <m>6000</m> for the season, and a large store holds <m>7</m> tonnes and costs Ksh <m>13\,000</m>. The cooperative has <m>14</m> watchmen, one for each store, and only <m>6</m> large stores can be hired. Let <m>x</m> be the number of small stores and <m>y</m> the number of large stores hired.</p>
+            <introduction>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Write the constraints and the cost <m>C</m>.</p>
-                            <solution component="lesson-plan"><p>The tonnage gives <m>3x + 7y \ge 60</m>, the watchmen give <m>x + y \le 14</m> and the large stores give <m>y \le 6</m>. Also <m>x \ge 0</m>, and both are whole numbers. The cost is <m>C = 6000x + 13\,000y</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Graph the constraints and find the vertices of R.</p>
-                            <solution component="lesson-plan">
-                                <p>R is a small triangle. <m>y = 6</m> meets <m>3x + 7y = 60</m> at <m>(6, 6)</m> and <m>x + y = 14</m> at <m>(8, 6)</m>. The line <m>x + y = 14</m> meets <m>3x + 7y = 60</m> where <m>3x + 7(14 - x) = 60</m>, so <m>x = 9.5</m>, giving <m>(9.5, 4.5)</m>.</p>
-                            </solution>
-                        </li>
-                        <li>
-                            <p>Check your graph against <xref ref="fig-harvest-region"/>. Work out <m>C</m> at each vertex. What should the cooperative hire? Agree on one plan as a committee.</p>
+                    <term>What you need</term>
+                </p>
+                <p>
+                    Graph paper, a ruler, a pencil and a calculator.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <p>
+                    Work in groups of three or four. Your group is the committee of a farmers' cooperative in Bungoma that must store at least <m>60</m> tonnes of maize after the harvest.
+                </p>
+                <p>
+                    A small store holds <m>3</m> tonnes and costs Ksh <m>6000</m> for the season, and a large store holds <m>7</m> tonnes and costs Ksh <m>13\,000</m>. The cooperative has <m>14</m> watchmen, one for each store, and only <m>6</m> large stores can be hired. Let <m>x</m> be the number of small stores and <m>y</m> the number of large stores hired.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>Work out the cost of storing one tonne in a small store and in a large store. Which kind is cheaper for each tonne? Why can't the cooperative simply hire large stores only?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>A small store costs <m>6000 \div 3 = 2000</m> shillings a tonne, and a large store costs <m>13\,000 \div 7 \approx 1857</m> shillings a tonne, so large stores are cheaper for each tonne. But only <m>6</m> large stores can be hired, and they hold only <m>42</m> tonnes, so some small stores are needed too.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Write the constraints and the cost <m>C</m>.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The tonnage gives <m>3x + 7y \ge 60</m>, the watchmen give <m>x + y \le 14</m> and the large stores give <m>y \le 6</m>. Also <m>x \ge 0</m>, and both are whole numbers. The cost is <m>C = 6000x + 13\,000y</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Graph the constraints and find the vertices of R.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>R is a small triangle. <m>y = 6</m> meets <m>3x + 7y = 60</m> at <m>(6, 6)</m> and meets <m>x + y = 14</m> at <m>(8, 6)</m>. The line <m>x + y = 14</m> meets <m>3x + 7y = 60</m> where <m>3x + 7(14 - x) = 60</m>, so <m>x = 9.5</m>, giving <m>(9.5, 4.5)</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Check your graph against <xref ref="fig-harvest-region"/>. Work out <m>C</m> at each vertex. What should the cooperative hire? Agree on one plan as a committee.</p>
                             <figure xml:id="fig-harvest-region">
                                 <caption>The cooperative's region R, a small triangle.</caption>
                                 <image width="70%">
@@ -341,15 +418,29 @@
                                     </latex-image>
                                 </image>
                             </figure>
-                            <solution component="lesson-plan"><p>The cost is Ksh <m>114\,000</m> at <m>(6, 6)</m>, Ksh <m>126\,000</m> at <m>(8, 6)</m> and Ksh <m>115\,500</m> at <m>(9.5, 4.5)</m>. The cooperative should hire <m>6</m> small and <m>6</m> large stores for Ksh <m>114\,000</m>, and they hold exactly <m>60</m> tonnes.</p></solution>
-                        </li>
-                        <li>
-                            <p>Why does the answer use every large store?</p>
-                            <solution component="lesson-plan"><p>A large store costs Ksh <m>13\,000 \div 7 \approx 1857</m> a tonne and a small store Ksh <m>2000</m> a tonne, so large stores are cheaper for each tonne. The cooperative hires as many as it can, <m>6</m>, and small stores hold the rest.</p></solution>
-                        </li>
-                    </ol>
-                </p>
-            </statement>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The cost is Ksh <m>114\,000</m> at <m>(6, 6)</m>, Ksh <m>126\,000</m> at <m>(8, 6)</m> and Ksh <m>115\,500</m> at <m>(9.5, 4.5)</m>. The cooperative should hire <m>6</m> small and <m>6</m> large stores for Ksh <m>114\,000</m>. It uses every large store, as part (a) suggested, and small stores hold the rest.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>How much maize do the stores in your plan hold? Is any space wasted?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>They hold <m>6 \times 3 + 6 \times 7 = 18 + 42 = 60</m> tonnes, exactly what is needed, so no space is wasted.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Suppose a seventh large store becomes available, so that <m>y \le 7</m>. Find the new vertex where <m>y = 7</m> meets <m>3x + 7y = 60</m>, and work out its cost. Then round its <m>x</m> up to a whole number and work out the cost again. Is the rounded plan cheaper than your plan in part (d)? What does this tell you about rounding?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>With <m>y = 7</m>, <m>3x + 49 = 60</m>, so <m>x = \tfrac{11}{3} \approx 3.67</m>. This vertex costs <m>22\,000 + 91\,000 = 113\,000</m> shillings, the cheapest vertex now, but it is not a whole-number point. Rounding up gives <m>(4, 7)</m>, which holds <m>61</m> tonnes and costs <m>24\,000 + 91\,000 = 115\,000</m> shillings. That is more than the Ksh <m>114\,000</m> of <m>(6, 6)</m>, which is still allowed. So the cooperative should still hire <m>6</m> small and <m>6</m> large stores. Rounding the best vertex does not always give the best whole-number plan, so nearby whole-number points must be compared.</p>
+                </solution>
+            </task>
         </activity>
 
         <axiom component="lesson-plan">
@@ -363,9 +454,9 @@
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> the cheapest plan was a vertex of R, just as the most profitable plans were.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> The cheapest plan was a vertex of R, just as the most profitable plans were. Part (f) showed that rounding up the best vertex can still miss the cheapest whole-number plan.</p></li>
                     <li><p>For a cost, choose the vertex with the smallest value.</p></li>
-                    <li><p>With an <q>at least</q> condition, a vertex that is not whole must be rounded up, not down, and the plan checked against every constraint.</p></li>
+                    <li><p>With an <q>at least</q> condition, rounding a vertex down can leave too little. Compare the nearby whole-number points instead, and check the chosen plan against every constraint.</p></li>
                     <li><p>Waste is what is made beyond what is needed, so least waste is another objective to minimise.</p></li>
                 </ol>
             </paragraphs>
@@ -373,9 +464,9 @@
 
         <insight xml:id="insight-minimum-cost-and-least-waste">
             <title>Minimum Cost and Least Waste</title>
-            <p>To minimise a cost <m>C = ax + by</m>, follow the same five stages and choose the vertex of R with the smallest value of <m>C</m>. In a cost problem R often has no far edge, because buying more is always possible, but the smallest cost is still at a vertex.</p>
-            <p>When the unknowns must be whole numbers, an <q>at least</q> condition cannot be met by rounding down, because rounding a vertex down can leave too little. Round up, or sample the whole-number points of R near the vertex, and check every constraint.</p>
-            <p>Sometimes the aim is to waste as little as possible, for example food left over, offcuts of timber or empty seats. The <term>waste</term> is the amount made beyond what is needed, and it is an objective function too. Making the most of what you have is the same as making the least waste.</p>
+            <p>To minimise a cost <m>C = ax + by</m>, we follow the same five stages and choose the vertex of R with the smallest value of <m>C</m>. In a cost problem R often has no far edge, because it is always possible to buy more, but the smallest cost is still at a vertex.</p>
+            <p>When the unknowns must be whole numbers, we take care with <q>at least</q> conditions. Rounding a vertex down can leave too little, so it may break such a condition. Rounding up keeps the condition, but it may not give the cheapest plan. So we sample the whole-number points of R near the vertex, compare their costs, and check every constraint.</p>
+            <p>Sometimes the aim is to waste as little as possible, for example food left over, offcuts of timber or empty seats. The <term>waste</term> is the amount made beyond what is needed. It is an objective function too, and we minimise it.</p>
         </insight>
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
@@ -387,7 +478,7 @@
             </statement>
             <solution>
                 <p>Let <m>x</m> be the number of pots of githeri and <m>y</m> the number of pots of rice. Enough food gives <m>70x + 45y \ge 620</m> and the firewood gives <m>7x + 2y \le 50</m>. Also <m>x \ge 0</m> and <m>y \ge 0</m>, and both are whole numbers. The servings left over are <m>W = 70x + 45y - 620</m>, and we minimise <m>W</m>.</p>
-                <p>Every plan on the line <m>70x + 45y = 620</m> wastes nothing, so look for a whole-number point on it. Dividing by <m>5</m>, <m>14x + 9y = 124</m>. Try <m>x = 0, 1, 2, \ldots</m> in turn, since <m>124 - 14x</m> must be a multiple of <m>9</m>. Only <m>x = 5</m> works (<m>124 - 70 = 54</m>), giving <m>y = 6</m>. The firewood used is <m>35 + 12 = 47 \le 50</m>, so <m>(5, 6)</m> is in R.</p>
+                <p>Can the cooks waste nothing at all? Notice that every plan on the line <m>70x + 45y = 620</m> gives exactly <m>620</m> servings, so it wastes nothing. So we look for a whole-number point on that line. Dividing by <m>5</m> gives <m>14x + 9y = 124</m>. We try <m>x = 0, 1, 2, \ldots</m> in turn, since <m>124 - 14x</m> must be a multiple of <m>9</m>. Only <m>x = 5</m> works, because <m>124 - 70 = 54 = 9 \times 6</m>, and it gives <m>y = 6</m>. The firewood used is <m>35 + 12 = 47 \le 50</m>, so <m>(5, 6)</m> is in R.</p>
                 <p>The cooks should prepare <m>5</m> pots of githeri and <m>6</m> pots of rice, which give exactly <m>350 + 270 = 620</m> servings, with nothing wasted. By comparison, rice alone needs <m>14</m> pots (<m>630</m> servings, <m>10</m> wasted), and <m>(2, 11)</m> wastes <m>15</m>.</p>
                 <p component="core">To check with a search line, note that the lines <m>70x + 45y = k</m> are parallel to the boundary <m>70x + 45y = 620</m>. Sliding one towards that boundary, the waste falls to <m>0</m> on the boundary itself, and <m>(5, 6)</m> is the whole-number point of R on it.</p>
             </solution>
@@ -408,7 +499,7 @@
 
         <paragraphs xml:id="paragraphs-linear-programming-around-us">
             <title>Linear Programming Around Us</title>
-            <p>Linear programming helps people across Kenya decide how to use what they have. County agriculture offices plan how to share fertiliser among wards so that the most land is covered for the money. School feeding programmes plan meals that meet learners' needs within a budget. Matatu and lorry owners choose how many of each vehicle to run so that every passenger and every load is carried at least cost. Jua kali artisans plan how to cut steel sheets and timber so that fewer offcuts are thrown away, and farmers sharing an irrigation scheme plan how much water each crop gets.</p>
+            <p>Many everyday decisions in Kenya are linear programming problems. A school that plans meals to meet its learners' needs within a budget is solving one. So is a transport company that decides how many small and large lorries to send, so that every load is carried at least cost. A jua kali artisan who plans how to cut steel sheets so that fewer offcuts are thrown away is solving one too, and so are farmers who share an irrigation scheme and decide how much water each crop gets.</p>
             <p>Real problems often have many unknowns and hundreds of constraints. They cannot be drawn on a graph, so they are solved by computer, but the ideas are the ones in this chapter. There are constraints from the limits, an objective to make best, and an optimum at a corner of the feasible region. Using resources carefully, and wasting less, is good for a business, a school and the environment. Linear programming answers the key question of this chapter, which asks how we can make the best use of money, time and materials that are limited.</p>
         </paragraphs>
 
@@ -459,7 +550,7 @@
                 <solution><p><m>7 \times 11 + 40 \times 2 = 77 + 80 = 157 \lt 160</m>, so three tourists would have no bed. With an <q>at least</q> condition, rounding down can leave too little.</p></solution>
             </exercise>
             <exercise xml:id="ex-kitchen-with-more-wood">
-                <title>Challenge: More Firewood</title>
+                <title>More Firewood (Challenge)</title>
                 <statement><p>The kitchen of <xref ref="example-feeding-learners-without-waste"/> now has <m>60</m> bundles of firewood. Is there still a plan with no food left over? Is there more than one?</p></statement>
                 <hint><p>Which whole numbers satisfy <m>70x + 45y = 620</m>?</p></hint>
                 <answer><p>Yes, <m>(5, 6)</m>, and it is the only one.</p></answer>
@@ -475,7 +566,7 @@
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
                     <row><cell>Struggling Learners (Support)</cell><cell>Work through the activity and <xref ref="example-feeding-learners-without-waste"/> with the five-stage card. Assign <xref ref="ex-solve-tour"/> and <xref ref="ex-why-round-up"/>.</cell></row>
                     <row><cell>On-Level Learners (Core)</cell><cell>Full activity and both examples. Assign <xref ref="ex-solve-tour"/> to <xref ref="ex-why-round-up"/>.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-kitchen-with-more-wood"/>. Extension: find a cutting or cooking plan in your home or school that wastes less, and write its model.</cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-kitchen-with-more-wood"/>. Extension. Find a cutting or cooking plan in your home or school that wastes less, and write its model.</cell></row>
                 </tabular>
             </table>
         </axiom>

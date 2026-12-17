@@ -60,9 +60,9 @@
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> the optimal solution of a linear programming problem is at a vertex of the feasible region; a vertex that is not a whole-number point is not an answer when the unknowns count things.</p></li>
-                <li><p><alert>Do:</alert> find the vertices of R, work out the objective function at each, and sample the whole-number points of R near the best vertex.</p></li>
-                <li><p><alert>Apply:</alert> choose the most profitable plan for a fundraiser, a tailor and a youth group, and the cheapest fertiliser for a shamba.</p></li>
+                <li><p><alert>Know:</alert> The optimal solution of a linear programming problem is found at a vertex of the feasible region. When the unknowns count things, a vertex that is not a whole-number point is not an answer.</p></li>
+                <li><p><alert>Do:</alert> Find the vertices of R, work out the objective function at each, and sample the whole-number points of R near the best vertex.</p></li>
+                <li><p><alert>Apply:</alert> Choose the most profitable plan for a fundraiser, a tailor and a youth group, and the cheapest fertiliser for a shamba.</p></li>
             </ol>
         </p>
 
@@ -71,37 +71,82 @@
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
                 <li><title>Objective</title><p>Learners test points of the fundraiser region in the profit function and notice that the best plans are at a corner.</p></li>
-                <li><title>Teacher's Role</title><p>Give each group two inside points and two corners to test, and collect every result in one table on the board. After part (c), ask <q>Could any plan inside R beat the best corner?</q></p></li>
+                <li><title>Teacher's Role</title><p>Insist on a written guess in part (a) before any working. Give each group two inside points and two corners to test, and collect every result in one table on the board. After part (c), ask <q>Could any plan inside R beat the best corner?</q> Return to the guesses in part (d). Many groups guess the plan with the most samosas, and it is not the best.</p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-which-plan-earns-most">
             <title>Which Plan Earns Most?</title>
-            <statement>
-                <p>Work in groups of three or four. Your group is the fundraiser committee of the Grade 12 class in Machakos (<xref ref="act-planning-the-fundraiser"/>), and you must advise the class on the plan that earns the most. They make <m>x</m> mandazi and <m>y</m> samosas, with
-                    <md>x + y \le 100, \quad 15x + 35y \le 2520, \quad y \ge 30, \quad x \ge 0</md>.
-                    The profit is Ksh <m>15</m> on a mandazi and Ksh <m>25</m> on a samosa, so the profit in shillings is <m>P = 15x + 25y</m>. The corners of the region R are <m>(0, 30)</m>, <m>(70, 30)</m>, <m>(49, 51)</m> and <m>(0, 72)</m> (<xref ref="act-corners-of-the-fundraiser-region"/>).</p>
+            <introduction>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Check that the plans <m>(20, 40)</m>, <m>(50, 40)</m> and <m>(30, 50)</m> are inside R, and work out the profit for each. Add your results to the class table on the board.</p>
-                            <solution component="lesson-plan"><p>All three satisfy every constraint. <m>P = 1300</m>, <m>1750</m> and <m>1700</m> shillings.</p></solution>
-                        </li>
-                        <li>
-                            <p>Work out the profit at each corner of R.</p>
-                            <solution component="lesson-plan"><p>The profit is Ksh <m>750</m> at <m>(0, 30)</m>, Ksh <m>1800</m> at <m>(70, 30)</m>, Ksh <m>2010</m> at <m>(49, 51)</m> and Ksh <m>1800</m> at <m>(0, 72)</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Which plan earns most? How much is the profit? Agree as a group on the plan you will recommend to the class.</p>
-                            <solution component="lesson-plan"><p><m>49</m> mandazi and <m>51</m> samosas, a profit of Ksh <m>2010</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Start at the plan <m>(50, 40)</m>. What happens to the profit if the class makes one more samosa? Can they keep doing this? Use your answer to explain why the best plan is on the edge of R, and then at a corner.</p>
-                            <solution component="lesson-plan"><p>One more samosa adds Ksh <m>25</m>. From any point inside R you can keep adding samosas (or mandazi) and the profit keeps rising until you reach a boundary. Along that boundary you can still move in a direction that raises the profit until you reach a corner, where two limits stop you at once.</p></solution>
-                        </li>
-                    </ol>
+                    <term>What you need</term>
                 </p>
-            </statement>
+                <p>
+                    Your graph of the fundraiser region R, a pencil and a calculator.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <p>
+                    Work in groups of three or four. Your group is the fundraiser committee of the Grade 12 class in Machakos (<xref ref="act-planning-the-fundraiser"/>), and you must advise the class on the plan that earns the most. The class makes <m>x</m> mandazi and <m>y</m> samosas, with
+                    <md>x + y \le 100, \quad 15x + 35y \le 2520, \quad y \ge 30, \quad x \ge 0.</md>
+                    The profit is Ksh <m>15</m> on a mandazi and Ksh <m>25</m> on a samosa, so the profit in shillings is <m>P = 15x + 25y</m>. The corners of the region R are <m>(0, 30)</m>, <m>(70, 30)</m>, <m>(49, 51)</m> and <m>(0, 72)</m> (<xref ref="act-corners-of-the-fundraiser-region"/>).
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>Before you work anything out, look at your graph and guess which plan in R earns the most. Write your guess down, with a reason.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Answers vary. Many groups choose <m>(0, 72)</m>, the plan with the most samosas, because a samosa earns more than a mandazi. Keep the guesses on the board for part (d).</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Check that the plans <m>(20, 40)</m>, <m>(50, 40)</m> and <m>(30, 50)</m> are in R, and work out the profit for each. Add your results to the class table on the board.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>All three satisfy every constraint. Their profits are <m>300 + 1000 = 1300</m>, <m>750 + 1000 = 1750</m> and <m>450 + 1250 = 1700</m> shillings.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Now work out the profit at each corner of R. Compare these profits with the profits in part (b). What do you notice?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The profit is Ksh <m>750</m> at <m>(0, 30)</m>, Ksh <m>1800</m> at <m>(70, 30)</m>, Ksh <m>2010</m> at <m>(49, 51)</m> and Ksh <m>1800</m> at <m>(0, 72)</m>. The best corner earns more than every inside plan in the class table.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Which plan earns the most? Was your guess right? Agree as a group on the plan you will recommend to the class.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>49</m> mandazi and <m>51</m> samosas, for a profit of Ksh <m>2010</m>. The plan <m>(0, 72)</m> earns only Ksh <m>1800</m>, because samosas cost so much to make that the budget allows only <m>72</m> items. Mixing in cheaper mandazi lets the class make <m>100</m> items.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Start at the plan <m>(50, 40)</m>. What happens to the profit if the class makes one more samosa? Can they keep doing this for ever? Use your answer to explain why the best plan must be on the edge of R, and then why it must be at a corner.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>One more samosa adds Ksh <m>25</m>. From any point inside R the class can keep adding samosas, or mandazi, and the profit keeps rising until a limit stops them at a boundary. Along that boundary they can still move in a direction that raises the profit, until they reach a corner, where two limits stop them at once.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Suppose the selling price of a samosa changes, so that the profit on a samosa changes but the profit on a mandazi stays Ksh <m>15</m>. The limits stay the same. Find a samosa profit that makes a different corner of R the best plan. Compare your answer with another group's.</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Answers vary. For example, a profit of Ksh <m>10</m> on a samosa gives <m>P = 15x + 10y</m>, which is <m>300</m>, <m>1350</m>, <m>1245</m> and <m>720</m> at the four corners, so <m>(70, 30)</m> becomes best. In fact any samosa profit below Ksh <m>15</m> makes <m>(70, 30)</m> best, and any samosa profit above Ksh <m>35</m> makes <m>(0, 72)</m> best.</p>
+                </solution>
+            </task>
         </activity>
 
         <axiom component="lesson-plan">
@@ -115,7 +160,7 @@
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> no inside plan in the board table beat the best corner. That is the key fact: the optimum is at a vertex of R.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> No inside plan in the board table beat the best corner. This is the key fact of the lesson. The optimum is at a vertex of R.</p></li>
                     <li><p>In sampling we find the vertices, work out the objective at each and choose the best.</p></li>
                     <li><p>When the answer must be whole numbers and the best vertex is not a whole-number point, test the whole-number points of R near it, check the one you choose against every constraint, and check that no whole-number point further away does better.</p></li>
                 </ol>
@@ -124,18 +169,11 @@
 
         <insight xml:id="insight-optimum-by-sampling">
             <title>Optimal Solution by Sampling</title>
-            <p>The point of R that gives the largest value of the objective function (or the smallest, for a cost) is the <term>optimal solution</term>. The value of the objective function there is the <term>optimum value</term>.</p>
-            <p>For a linear objective function such as <m>P = ax + by</m>, the optimum value is found at a vertex of R. The best value of a linear objective is always at a corner of the region. If the lines <m>ax + by = k</m> are parallel to an edge of R, every point of that edge may give the same optimum value.</p>
-            <p>To find the optimal solution by <term>sampling</term>, work through the list below.
-                <ol marker="1.">
-                    <li><p>Find the vertices of R.</p></li>
-                    <li><p>Work out the objective function at each vertex.</p></li>
-                    <li><p>Choose the vertex with the largest value (or the smallest, for a cost).</p></li>
-                    <li><p>If the answer must be whole numbers and the best vertex is not a whole-number point, list the whole-number points of R near that vertex (a good start is every whole-number point whose <m>x</m> and <m>y</m> are each within <m>2</m> of it) and work out the objective at each. Choose the best and check that it satisfies every constraint.</p></li>
-                    <li><p>Check that no whole-number point of R further from the vertex does better.</p></li>
-                </ol>
-            </p>
-            <p>Sampling near the best vertex is a practical method, not a rule that always works. The best whole-number point is usually near the best vertex, but in a long, thin region it can lie further away. That is why the final check in the list is needed. When R is small, as in every problem in this chapter, the nearby points are enough, and you can check by working out the objective at the other whole-number points of R. A vertex that is not a whole-number point is not an answer. Rounding a vertex can carry you outside R, so check every constraint.</p>
+            <p>The point of R that gives the largest value of the objective function, or the smallest value for a cost, is the <term>optimal solution</term>. The value of the objective function there is the <term>optimum value</term>.</p>
+            <p>For a linear objective function such as <m>P = ax + by</m>, the optimum value, when there is one, is always found at a vertex of R. Sometimes two vertices tie. This happens when the lines <m>ax + by = k</m> are parallel to the edge of R that joins them, and then every point of that edge gives the same optimum value.</p>
+            <p>This fact gives us a method called <term>sampling</term>. We find the vertices of R and work out the objective function at each of them. The vertex with the largest value, or the smallest for a cost, is the optimal solution.</p>
+            <p>What if the answer must be whole numbers and the best vertex is not a whole-number point? Then the vertex is not an answer, and rounding it can carry us outside R. Instead we list the whole-number points of R near the best vertex. A good start is every whole-number point whose <m>x</m> and <m>y</m> are each within <m>2</m> of the vertex. We work out the objective function at each of these points, choose the best, and check that it satisfies every constraint.</p>
+            <p>Sampling near the best vertex is a practical method, not a rule that always works. The best whole-number point is usually close to the best vertex, but in a long, thin region it can lie further away. So we finish by checking that no whole-number point of R further from the vertex does better. When R is small, as in every problem in this chapter, we can make this check by working out the objective function at the other whole-number points of R.</p>
             <p xml:id="p-search-line-ahead-core" component="core">In the next lesson you meet a second method, the search line, which also gives a quick way to make that final check.</p>
             <p xml:id="p-sampling-only-essential" component="essential">Sampling is the method you will use for every problem in this book.</p>
         </insight>
@@ -167,7 +205,7 @@
                     and profit <m>P = 300x + 800y</m> shillings (<xref ref="act-the-tailors-week"/>). The vertices of R are <m>(0, 0)</m>, <m>(42, 0)</m>, <m>(28, 6)</m> and <m>\left(0, \tfrac{32}{3}\right)</m> (<xref ref="example-tailor-vertices"/>). How many of each should the tailor make to earn the most?</p>
             </statement>
             <solution>
-                <p>Work out <m>P</m> at each vertex.</p>
+                <p>The best plan must be at a vertex, so we only need to work out <m>P</m> at the four vertices and compare.</p>
                 <table xml:id="table-tailor-vertex-profits">
                     <title>Profit at the Vertices of the Tailor's Region</title>
                     <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
@@ -178,7 +216,8 @@
                         <row><cell><m>\left(0, \tfrac{32}{3}\right)</m></cell><cell><m>8533.33</m></cell></row>
                     </tabular>
                 </table>
-                <p>The largest value is at <m>(28, 6)</m>, which is already a whole-number point. The tailor should make <m>28</m> shirts and <m>6</m> dresses a week, for a profit of Ksh <m>13\,200</m>.</p>
+                <p>The largest value is at <m>(28, 6)</m>. Shirts and dresses are counted, so we must ask whether this vertex is a whole-number point. It is, so it is the answer. The tailor should make <m>28</m> shirts and <m>6</m> dresses a week, for a profit of Ksh <m>13\,200</m>.</p>
+                <p>As a check, <m>(28, 6)</m> uses <m>3(28) + 7(6) = 126</m>, so all <m>63</m> metres of cloth, and <m>28 + 36 = 64</m>, so all <m>64</m> hours of machine time. Notice that the best plan uses up both resources exactly.</p>
             </solution>
         </example>
 
@@ -188,15 +227,16 @@
                 <p>Moraa buys fertiliser for her shamba in Kisii. A bag of fertiliser A costs Ksh <m>4000</m> and a bag of fertiliser B costs Ksh <m>7000</m>. She needs at least <m>7</m> bags altogether. A bag of A gives <m>1</m> unit of nitrogen and a bag of B gives <m>6</m> units, and the shamba needs at least <m>17</m> units. She buys <m>x</m> bags of A and <m>y</m> bags of B. Find the cheapest way to buy the fertiliser.</p>
             </statement>
             <solution>
-                <p>The constraints are <m>x + y \ge 7</m>, <m>x + 6y \ge 17</m>, <m>x \ge 0</m>, <m>y \ge 0</m>, and the cost is <m>C = 4000x + 7000y</m> shillings.</p>
-                <p>Solve <m>x + y = 7</m> and <m>x + 6y = 17</m> together. Subtracting gives <m>5y = 10</m>, so <m>y = 2</m> and <m>x = 5</m>. The other vertices are where the boundaries meet the axes. <m>x + 6y = 17</m> meets <m>y = 0</m> at <m>(17, 0)</m>, and <m>x + y = 7</m> meets <m>x = 0</m> at <m>(0, 7)</m>.</p>
+                <p>Moraa needs at least <m>7</m> bags and at least <m>17</m> units of nitrogen, so the constraints are <m>x + y \ge 7</m> and <m>x + 6y \ge 17</m>, with <m>x \ge 0</m> and <m>y \ge 0</m>. She wants to spend as little as possible, so we minimise the cost <m>C = 4000x + 7000y</m> shillings.</p>
+                <p>Where are the vertices? Both constraints are <q>at least</q> conditions, so R lies on the side of each line away from the origin. One vertex is where the two lines meet. Subtracting <m>x + y = 7</m> from <m>x + 6y = 17</m> gives <m>5y = 10</m>, so <m>y = 2</m> and <m>x = 5</m>.</p>
+                <p>The other vertices are on the axes. On the <m>x</m>-axis, the nitrogen line gives <m>(17, 0)</m>, and on the <m>y</m>-axis the bags line gives <m>(0, 7)</m>. Why not <m>(7, 0)</m> or <m>\left(0, \tfrac{17}{6}\right)</m>? The point <m>(7, 0)</m> gives only <m>7</m> units of nitrogen, and <m>\left(0, \tfrac{17}{6}\right)</m> gives fewer than <m>7</m> bags, so neither of them is in R.</p>
                 <p><md>
                     <mrow>\text{At } (17, 0), \quad C \amp = 68\,000</mrow>
                     <mrow>\text{At } (5, 2), \quad C \amp = 20\,000 + 14\,000 = 34\,000</mrow>
                     <mrow>\text{At } (0, 7), \quad C \amp = 49\,000</mrow>
                 </md>
-                    The cheapest plan is <m>5</m> bags of A and <m>2</m> bags of B, costing Ksh <m>34\,000</m>.</p>
-                <p>Here R has no far edge. It carries on away from the origin, and buying more bags only costs more. The minimum is still at a vertex.</p>
+                    The cheapest plan is <m>5</m> bags of A and <m>2</m> bags of B, costing Ksh <m>34\,000</m>. As a check, this is <m>5 + 2 = 7</m> bags, with <m>5 + 12 = 17</m> units of nitrogen, so both needs are met exactly.</p>
+                <p>Notice that here R has no far edge. It carries on away from the origin, because Moraa could always buy more bags, but more bags only cost more. The minimum is still at a vertex.</p>
             </solution>
         </example>
 
@@ -304,7 +344,7 @@
                 <solution><p>The vertices are <m>(0, 0)</m>, <m>(8, 0)</m>, <m>(7, 6)</m> and <m>(0, 8)</m>, with <m>P = 0</m>, <m>16</m>, <m>56</m> and <m>56</m>. Two vertices tie. The objective <m>2x + 7y</m> is the left-hand side of the boundary <m>2x + 7y = 56</m>, so every point of the edge joining <m>(7, 6)</m> and <m>(0, 8)</m> gives <m>P = 56</m>. On that edge <m>y = (56 - 2x) \div 7</m> is a whole number only when <m>x</m> is a multiple of <m>7</m>, so the whole-number optima are <m>(7, 6)</m> and <m>(0, 8)</m>.</p></solution>
             </exercise>
             <exercise xml:id="ex-which-profit-keeps-the-corner">
-                <title>Challenge: Which Profit Keeps the Corner?</title>
+                <title>Which Profit Keeps the Corner? (Challenge)</title>
                 <statement><p>On the region of <xref ref="ex-sample-tie"/>, the objective is changed to <m>P = kx + y</m>, where <m>k \gt 0</m>. For which values of <m>k</m> is <m>(7, 6)</m> an optimal solution?</p></statement>
                 <hint><p>Compare the values of <m>P</m> at <m>(8, 0)</m>, <m>(7, 6)</m> and <m>(0, 8)</m>, which are <m>8k</m>, <m>7k + 6</m> and <m>8</m>.</p></hint>
                 <answer><p><m>\tfrac{2}{7} \le k \le 6</m></p></answer>
@@ -317,10 +357,12 @@
             <table xml:id="table-differentiation-optimum-by-sampling">
                 <title>Differentiation Strategies</title>
                 <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
+                    <col width="30%"/>
+                    <col width="70%"/>
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
                     <row><cell>Struggling Learners (Support)</cell><cell>Give a sampling table template with columns <m>x</m>, <m>y</m>, one column per constraint (<q>holds?</q>) and <m>P</m>. Work through <xref ref="example-tailor-best-week"/> and <xref ref="example-cheapest-fertiliser"/>. Assign <xref ref="ex-sample-r4"/> and <xref ref="ex-sample-jua-kali"/>.</cell></row>
                     <row><cell>On-Level Learners (Core)</cell><cell>Full activity and all examples. Assign <xref ref="ex-sample-r4"/> to <xref ref="ex-sample-tie"/>.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell><p>All exercises including <xref ref="ex-which-profit-keeps-the-corner"/>.</p><p component="core">Extension: draw the line <m>2x + 5y = 20</m> on the region of <xref ref="ex-sample-r4"/> and slide a ruler parallel to it, away from the origin. Where does it leave R? (The answer is <m>(7, 8)</m>, the optimum found by sampling.)</p><p component="essential">Extension: on the region of <xref ref="ex-sample-r4"/>, test every whole-number point with <m>y = 8</m> in <m>P = 2x + 5y</m>. Which is best? (The points <m>(0, 8)</m> to <m>(7, 8)</m> are in R, and <m>(7, 8)</m> gives the largest value, <m>54</m>.)</p></cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell><p>All exercises including <xref ref="ex-which-profit-keeps-the-corner"/>.</p><p component="core">Extension. Draw the line <m>2x + 5y = 20</m> on the region of <xref ref="ex-sample-r4"/> and slide a ruler parallel to it, away from the origin. Where does it leave R? (The answer is <m>(7, 8)</m>, the optimum found by sampling.)</p><p component="essential">Extension. On the region of <xref ref="ex-sample-r4"/>, test every whole-number point with <m>y = 8</m> in <m>P = 2x + 5y</m>. Which is best? (The points <m>(0, 8)</m> to <m>(7, 8)</m> are in R, and <m>(7, 8)</m> gives the largest value, <m>54</m>.)</p></cell></row>
                 </tabular>
             </table>
         </axiom>
@@ -335,9 +377,9 @@
 
         <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
             <ol>
-                <li><p><alert>Know:</alert> all plans with the same value of <m>P = ax + by</m> lie on one line; these lines are parallel, with gradient <m>-\tfrac{a}{b}</m>.</p></li>
-                <li><p><alert>Do:</alert> draw a search line and slide it, away from the origin for a maximum and towards it for a minimum, to find the optimal vertex or whole-number point; confirm a vertex by comparing gradients.</p></li>
-                <li><p><alert>Apply:</alert> check the sampling answers for the tailor, the fertiliser and the youth group.</p></li>
+                <li><p><alert>Know:</alert> All plans with the same value of <m>P = ax + by</m> lie on one line. These lines are parallel, with gradient <m>-\tfrac{a}{b}</m>.</p></li>
+                <li><p><alert>Do:</alert> Draw a search line and slide it, away from the origin for a maximum and towards it for a minimum, to find the optimal vertex or whole-number point. Confirm a vertex by comparing gradients.</p></li>
+                <li><p><alert>Apply:</alert> Check the sampling answers for the tailor, the fertiliser and the youth group.</p></li>
             </ol>
         </p>
 
@@ -346,35 +388,80 @@
             <dl>
                 <li><title>Suggested Time</title><p>14 minutes</p></li>
                 <li><title>Objective</title><p>Learners see that plans with equal profit lie on parallel lines, and use a ruler to find the last point of R such a line touches.</p></li>
-                <li><title>Teacher's Role</title><p>Give each group a ruler and a set square and the graph of the fundraiser region from <xref ref="act-graphing-the-fundraiser"/>. After part (b), ask <q>What do all these lines have in common?</q></p></li>
+                <li><title>Teacher's Role</title><p>Give each group a ruler, a set square and the graph of the fundraiser region from <xref ref="act-graphing-the-fundraiser"/>. Show one group how to slide a set square along a ruler before part (d). After part (b), ask <q>What do all these lines have in common?</q></p></li>
             </dl>
         </axiom>
 
         <activity xml:id="act-lines-of-equal-profit">
             <title>Lines of Equal Profit</title>
-            <statement>
-                <p>Work in groups with a ruler and a set square. Use your graph of the fundraiser region R and the profit <m>P = 15x + 25y</m> shillings from <xref ref="act-which-plan-earns-most"/>.</p>
+            <introduction>
                 <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>Show that the plans <m>(100, 0)</m>, <m>(0, 60)</m> and <m>(50, 30)</m> each earn Ksh <m>1500</m>. Plot them. What do you notice?</p>
-                            <solution component="lesson-plan"><p><m>15 \times 100 = 1500</m>, <m>25 \times 60 = 1500</m>, <m>750 + 750 = 1500</m>. The three points lie on one straight line, <m>15x + 25y = 1500</m>.</p></solution>
-                        </li>
-                        <li>
-                            <p>Draw the lines of plans earning Ksh <m>1800</m> and Ksh <m>2100</m>. How are the three lines related?</p>
-                            <solution component="lesson-plan"><p><m>15x + 25y = 1800</m> passes through <m>(120, 0)</m> and <m>(0, 72)</m>, and <m>15x + 25y = 2100</m> through <m>(140, 0)</m> and <m>(0, 84)</m>. All three lines are parallel, with gradient <m>-\tfrac{15}{25} = -\tfrac{3}{5}</m>, and a bigger profit gives a line further from the origin.</p></solution>
-                        </li>
-                        <li>
-                            <p>Lay your ruler along the Ksh <m>1500</m> line and slide it parallel to itself, away from the origin. Which point of R does it touch last? What is the profit there?</p>
-                            <solution component="lesson-plan"><p>The corner <m>(49, 51)</m>, with <m>P = 735 + 1275 = 2010</m>, which is the same answer as sampling gave.</p></solution>
-                        </li>
-                        <li>
-                            <p>Does the Ksh <m>2100</m> line meet R? What does that tell the class?</p>
-                            <solution component="lesson-plan"><p>No. It lies beyond <m>(49, 51)</m>, so no plan in R earns Ksh <m>2100</m>.</p></solution>
-                        </li>
-                    </ol>
+                    <term>What you need</term>
                 </p>
-            </statement>
+                <p>
+                    Your graph of the fundraiser region R, a ruler, a set square and a pencil.
+                </p>
+                <p>
+                    <term>What to do</term>
+                </p>
+                <p>
+                    Work in groups of three or four. Use your graph of R and the profit <m>P = 15x + 25y</m> shillings from <xref ref="act-which-plan-earns-most"/>.
+                </p>
+            </introduction>
+
+            <task>
+                <statement>
+                    <p>Show that the plans <m>(100, 0)</m>, <m>(0, 60)</m> and <m>(50, 30)</m> each earn Ksh <m>1500</m>. Plot the three points on your graph. What do you notice?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p><m>15 \times 100 = 1500</m>, <m>25 \times 60 = 1500</m> and <m>750 + 750 = 1500</m>. The three points lie on one straight line, <m>15x + 25y = 1500</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Find two plans that each earn Ksh <m>1800</m>, and draw the line through them. Do the same for Ksh <m>2100</m>. How are your three lines related?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The easiest plans are on the axes. <m>15x + 25y = 1800</m> passes through <m>(120, 0)</m> and <m>(0, 72)</m>, and <m>15x + 25y = 2100</m> through <m>(140, 0)</m> and <m>(0, 84)</m>. All three lines are parallel, and a bigger profit gives a line further from the origin.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>What is the gradient of each of your lines? How could you have predicted it from <m>P = 15x + 25y</m>, without drawing anything?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Each line has gradient <m>-\tfrac{15}{25} = -\tfrac{3}{5}</m>. Rearranging <m>15x + 25y = k</m> gives <m>y = -\tfrac{15}{25}x + \tfrac{k}{25}</m>, so the gradient depends only on the two profits, not on <m>k</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Lay one edge of your set square along the Ksh <m>1500</m> line, and hold a ruler against another edge. Slide the set square along the ruler, away from the origin, so that its edge stays parallel to the line. Which point of R does the edge touch last? What is the profit there?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>The corner <m>(49, 51)</m>, with <m>P = 735 + 1275 = 2010</m>. This is the same answer that sampling gave.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Does the Ksh <m>2100</m> line meet R? What does that tell the class?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>No. It lies beyond <m>(49, 51)</m>, so no plan in R earns Ksh <m>2100</m>.</p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>Which way would you slide the set square to find the plan that earns the <em>least</em>? Which plan is it, and why would the class not choose it?</p>
+                </statement>
+                <solution component="lesson-plan">
+                    <p>Towards the origin. The last point of R it touches is <m>(0, 30)</m>, which earns only Ksh <m>750</m>. It is the least profitable plan, so the class would not choose it, but the same method finds the least value when the objective is a cost.</p>
+                </solution>
+            </task>
         </activity>
 
         <axiom component="lesson-plan">
@@ -388,7 +475,7 @@
             <paragraphs>
                 <title>Key Takeaways &amp; Teacher Connection</title>
                 <ol>
-                    <li><p><alert>Connecting to Learner Work:</alert> the lines of part (b) are search lines: one profit, one line.</p></li>
+                    <li><p><alert>Connecting to Learner Work:</alert> The lines of part (b) are search lines. Each profit has its own line, and all the lines are parallel.</p></li>
                     <li><p>For <m>P = ax + by</m> every search line has gradient <m>-\tfrac{a}{b}</m>.</p></li>
                     <li><p>Slide away from the origin for a maximum, towards it for a minimum. For whole numbers, stop at the last whole-number point of R.</p></li>
                     <li><p>The gradient check confirms the vertex without drawing.</p></li>
@@ -398,16 +485,9 @@
 
         <insight xml:id="insight-search-line">
             <title>The Search Line</title>
-            <p>For the objective function <m>P = ax + by</m>, all the plans with <m>P = k</m> lie on the line <m>ax + by = k</m>. This line is called a <term>search line</term>, or a line of equal profit (a line of equal cost when the objective is a cost). Changing <m>k</m> moves the line without turning it, so all search lines are parallel, with gradient <m>-\tfrac{a}{b}</m>. Every point on one search line gives the same value, so slide it until it is about to leave R.</p>
-            <p>To find the optimal solution with a search line, when <m>a</m> and <m>b</m> are positive, work through the list below.
-                <ol marker="1.">
-                    <li><p>Draw one search line <m>ax + by = k</m> for a convenient <m>k</m> (a multiple of both <m>a</m> and <m>b</m> gives whole-number intercepts).</p></li>
-                    <li><p>Slide a ruler parallel to it, away from the origin for a maximum and towards the origin for a minimum.</p></li>
-                    <li><p>The last point of R that the ruler touches is the optimal solution. Find its exact coordinates by solving the equations of the two boundaries that meet there.</p></li>
-                    <li><p>If the answer must be whole numbers, the optimal solution is the last whole-number point of R that the ruler touches.</p></li>
-                </ol>
-            </p>
-            <p>As a gradient check, a vertex is optimal when the gradient of the search line lies between the gradients of the two edges of R that meet at that vertex.</p>
+            <p>For the objective function <m>P = ax + by</m>, all the plans with <m>P = k</m> lie on the line <m>ax + by = k</m>. This line is called a <term>search line</term>, or a line of equal profit, or a line of equal cost when the objective is a cost. Changing <m>k</m> moves the line without turning it, so all the search lines are parallel, with gradient <m>-\tfrac{a}{b}</m>.</p>
+            <p>Suppose <m>a</m> and <m>b</m> are positive. To find the optimal solution, we draw one search line <m>ax + by = k</m> for a convenient value of <m>k</m>. A multiple of both <m>a</m> and <m>b</m> gives whole-number intercepts. Then we slide a ruler parallel to this line, away from the origin for a maximum, or towards the origin for a minimum. The last point of R that the ruler touches is the optimal solution, and we find its exact coordinates by solving the equations of the two boundaries that meet there. If the answer must be whole numbers, the optimal solution is instead the last whole-number point of R that the ruler touches.</p>
+            <p>We can also check a vertex without drawing. A vertex is optimal when the gradient of the search line lies between the gradients of the two edges of R that meet at that vertex.</p>
         </insight>
 
         <figure xml:id="fig-search-lines-fundraiser">
@@ -534,7 +614,7 @@
                 <solution><p>Every search line <m>2x + 7y = k</m> is parallel to the boundary <m>2x + 7y = 56</m>. Sliding away from the origin, the last search line that meets R is <m>2x + 7y = 56</m> itself, and it touches R along the whole edge from <m>(7, 6)</m> to <m>(0, 8)</m>, not at a single point.</p></solution>
             </exercise>
             <exercise xml:id="ex-profit-range-tailor">
-                <title>Challenge: How Far Can the Shirt Profit Move?</title>
+                <title>How Far Can the Shirt Profit Move? (Challenge)</title>
                 <statement><p>The tailor's profit is <m>P = kx + 800y</m> shillings on the region of <xref ref="example-search-line-tailor"/>. For which values of <m>k</m> is <m>(28, 6)</m> still an optimal solution?</p></statement>
                 <hint><p>Use the gradient check. <m>-\tfrac{k}{800}</m> must lie between the gradients of the two edges that meet at <m>(28, 6)</m>.</p></hint>
                 <answer><p><m>\tfrac{400}{3} \le k \le \tfrac{2400}{7}</m>, that is about <m>133.33 \le k \le 342.86</m></p></answer>
@@ -550,7 +630,7 @@
                     <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
                     <row><cell>Struggling Learners (Support)</cell><cell>Give a card showing how to slide a ruler along a set square, and pre-drawn regions. Work through <xref ref="example-search-line-tailor"/> and <xref ref="example-search-line-minimum"/>. Assign <xref ref="ex-search-line-r5"/> and <xref ref="ex-change-the-profit"/>.</cell></row>
                     <row><cell>On-Level Learners (Core)</cell><cell>Full activity and all examples. Assign <xref ref="ex-search-line-r5"/> to <xref ref="ex-search-line-along-an-edge"/>.</cell></row>
-                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-profit-range-tailor"/>. Extension: for <m>P = 300x + by</m> on the tailor's region, which values of <m>b</m> keep <m>(28, 6)</m> optimal? (The answer is <m>700 \le b \le 1800</m>, since <m>\tfrac{300}{b}</m> must lie between <m>\tfrac{1}{6}</m> and <m>\tfrac{3}{7}</m>.)</cell></row>
+                    <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-profit-range-tailor"/>. Extension. For <m>P = 300x + by</m> on the tailor's region, which values of <m>b</m> keep <m>(28, 6)</m> optimal? (The answer is <m>700 \le b \le 1800</m>, since <m>\tfrac{300}{b}</m> must lie between <m>\tfrac{1}{6}</m> and <m>\tfrac{3}{7}</m>.)</cell></row>
                 </tabular>
             </table>
         </axiom>
