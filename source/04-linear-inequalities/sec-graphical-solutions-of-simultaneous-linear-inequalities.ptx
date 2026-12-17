@@ -19,7 +19,7 @@
                     </p>
                 </li>
                 <li>
-                    <title>Specific Learning Outcomes</title> 
+                    <title>Specific Learning Outcomes</title>
                     <p>
                         Represent linear inequalities in two unknowns graphically
                     </p>
@@ -46,15 +46,15 @@
          Suggested activity: Learners draw several inequalities on the same axes and identify the region that satisfies all of them.
          Interactive (JSXGraph): Two or three inequalities shown together; the region satisfying all of them is highlighted. -->
 
-    <!-- Section notes (2026-11)
+    <!-- Section notes (2026-11, reviewed 2026-12)
          SLOs: Essential 1.3 (d), as INNODEMS wrote it (repeats 4.3's outcome; 4.3 does one inequality, this section several at once)
-         Activity: as planning notes (several inequalities on one set of axes, find the region) | added: test points and count whole-number points
+         Activity: as planning notes (several inequalities on one set of axes, find the region) | added: layer-by-layer shading, predict then test points, count whole-number points
          JSXGraph: fig-three-inequalities (assets/jsxgraph/three-inequalities.js), as planning notes, with four preset systems and whole-number points
          STACK: assets/stack/top/1-numbers-and-algebra/04-linear-inequalities/04-graphical-solutions-of-simultaneous-linear-inequalities/ -->
 
     <p component="lesson-plan">Upon completion of this lesson, learners will be able to:
         <ol>
-            <li><p><alert>Know:</alert> that several inequalities can be drawn together; that the clear region <m>R</m> satisfies all of them; that solid edges belong to <m>R</m> and dashed edges do not.</p></li>
+            <li><p><alert>Know:</alert> that several inequalities can be drawn on the same axes, that the clear region <m>R</m> satisfies all of them, and that points on a solid edge belong to <m>R</m> while points on a dashed edge do not.</p></li>
             <li><p><alert>Do:</alert> draw two to four inequalities on one set of axes, find <m>R</m>, test points against every inequality, and list or count the whole-number points in <m>R</m>.</p></li>
             <li><p><alert>Apply:</alert> find the possible choices of vehicles for a school trip.</p></li>
         </ol>
@@ -64,26 +64,57 @@
         <title>Problem-Solving and Discovery</title>
         <dl>
             <li><title>Suggested Time</title><p>14 minutes</p></li>
-            <li><title>Objective</title><p>Learners see the required region appear as each unwanted side is shaded.</p></li>
-            <li><title>Teacher's Role</title><p>In groups, each learner shades one inequality on tracing paper laid over one grid (or uses one colour of pencil hatching each). After each layer, ask <q>Which part is still clear?</q></p></li>
+            <li><title>Objective</title><p>Learners watch the required region appear as each unwanted side is shaded, one layer at a time.</p></li>
+            <li><title>Teacher's Role</title><p>In groups of four, each learner shades one inequality on tracing paper laid over one grid, or uses a different colour of pencil hatching. After each new layer, ask which part of the grid is still clear. In part (d), insist on a prediction before any testing.</p></li>
         </dl>
     </axiom>
 
     <activity xml:id="act-three-rules-one-region">
-        <title>Three Rules, One Region</title>
-        <statement>
-            <p>Work in a group of four, on one grid with <m>x</m> and <m>y</m> from <m>0</m> to <m>8</m>. Each member takes one inequality and shades its unwanted side, on tracing paper laid over the grid or with their own colour of pencil hatching.</p>
+        <title>Four Rules, One Region</title>
+        <introduction>
             <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>Draw <m>x \ge 0</m>, <m>y \ge 0</m>, <m>x \lt 6</m> and <m>5x + 7y \le 35</m> on the grid, shading the unwanted side of each.</p>
-                        <solution component="lesson-plan">
-                            <p><m>x = 0</m>, <m>y = 0</m> and <m>5x + 7y = 35</m> (through <m>(7, 0)</m> and <m>(0, 5)</m>) are solid, and <m>x = 6</m> is dashed. Shade left of <m>x = 0</m>, below <m>y = 0</m>, right of <m>x = 6</m> and above the sloping line.</p>
-                            <figure xml:id="fig-three-rules-one-region">
-                                <caption>The region <m>x \ge 0</m>, <m>y \ge 0</m>, <m>x \lt 6</m>, <m>5x + 7y \le 35</m>.</caption>
-                                <image width="60%">
-                                    <shortdescription>x = 0, y = 0 and 5x + 7y = 35 solid, x = 6 dashed, with the unwanted sides shaded and R the clear quadrilateral with corners (0, 0), (6, 0), (6, 5/7), (0, 5). The key says that shaded means not wanted and unshaded (R) is the required region.</shortdescription>
-                                    <latex-image>
+                <term>What you need</term>
+            </p>
+            <p>
+                One grid on graph paper with <m>x</m> and <m>y</m> from <m>0</m> to <m>8</m>, a ruler, and either four sheets of tracing paper or four different coloured pencils.
+            </p>
+            <p>
+                <term>What to do</term>
+            </p>
+            <p>
+                Work in a group of four. Each member takes one of the inequalities <m>x \ge 0</m>, <m>y \ge 0</m>, <m>x \lt 6</m> and <m>5x + 7y \le 35</m>. Each member draws the boundary of their own inequality and shades its unwanted side, either on tracing paper laid over the grid or in their own colour.
+            </p>
+        </introduction>
+
+        <task>
+            <statement>
+                <p>The members with <m>x \ge 0</m> and <m>y \ge 0</m> go first. Which part of the grid is still clear after both have shaded?</p>
+            </statement>
+            <solution component="lesson-plan">
+                <p>They shade to the left of the <m>y</m>-axis and below the <m>x</m>-axis. Both boundaries are solid. The first quadrant, together with the positive parts of both axes, is still clear.</p>
+            </solution>
+        </task>
+
+        <task>
+            <statement>
+                <p>Next, the member with <m>x \lt 6</m> draws the boundary and shades. Is this boundary solid or dashed? What is clear now?</p>
+            </statement>
+            <solution component="lesson-plan">
+                <p>The line <m>x = 6</m> is dashed, because the sign is <m>\lt</m>. The member shades to the right of it. A strip from <m>x = 0</m> up to, but not including, <m>x = 6</m> is still clear.</p>
+            </solution>
+        </task>
+
+        <task>
+            <statement>
+                <p>Finally, the member with <m>5x + 7y \le 35</m> draws its boundary through <m>(7, 0)</m> and <m>(0, 5)</m>, and shades. Describe the shape that is left clear, and label it <m>R</m>.</p>
+            </statement>
+            <solution component="lesson-plan">
+                <p>The sloping line is solid. Testing the origin gives <m>0 \le 35</m>, which is true, so the side away from the origin is shaded. <m>R</m> is a four-sided region with corners <m>(0, 0)</m>, <m>(6, 0)</m>, <m>(6, \tfrac{5}{7})</m> and <m>(0, 5)</m>. The two corners on <m>x = 6</m> lie on a dashed edge, so they are not themselves in <m>R</m>.</p>
+                <figure xml:id="fig-three-rules-one-region">
+                    <caption>The region <m>x \ge 0</m>, <m>y \ge 0</m>, <m>x \lt 6</m>, <m>5x + 7y \le 35</m>.</caption>
+                    <image width="60%">
+                        <shortdescription>x = 0, y = 0 and 5x + 7y = 35 solid, x = 6 dashed, with the unwanted sides shaded and R the clear quadrilateral with corners (0, 0), (6, 0), (6, 5/7), (0, 5). The key says that shaded means not wanted and unshaded (R) is the required region.</shortdescription>
+                        <latex-image>
 \begin{tikzpicture}[scale=0.5]
 \draw[gray!40, very thin] (-1,-1) grid (8,6);
 \fill[gray!45, fill opacity=0.6] (-1,-1) -- (0,-1) -- (0,6) -- (-1,6) -- cycle;
@@ -117,30 +148,38 @@
 \fill[gray!45, fill opacity=0.6] (-1,-2.6) rectangle (-1+0.8,-2.6+0.6); \draw (-1,-2.6) rectangle (-1+0.8,-2.6+0.6);
 \node[right, font=\small] at (-1+0.8,-2.6+0.3) {Shaded, not wanted. Unshaded ($R$), the required region.};
 \end{tikzpicture}
-                                    </latex-image>
-                                </image>
-                            </figure>
-                        </solution>
-                    </li>
-                    <li>
-                        <p>Label the clear region <m>R</m>.</p>
-                        <solution component="lesson-plan"><p><m>R</m> is the four-sided region with corners <m>(0, 0)</m>, <m>(6, 0)</m>, <m>(6, \tfrac{5}{7})</m> and <m>(0, 5)</m>.</p></solution>
-                    </li>
-                    <li>
-                        <p>Test the points <m>(3, 2)</m>, <m>(6, 0)</m>, <m>(0, 5)</m> and <m>(4, 3)</m>. Which are in <m>R</m>?</p>
-                        <solution component="lesson-plan"><p><m>(3, 2)</m> is in <m>R</m>, since <m>5x + 7y = 29</m>. <m>(6, 0)</m> is not in <m>R</m>, because it is on the dashed line <m>x = 6</m>. <m>(0, 5)</m> is in <m>R</m>, on a solid edge, since <m>5x + 7y = 35</m>. <m>(4, 3)</m> is not in <m>R</m>, since <m>41 \gt 35</m>.</p></solution>
-                    </li>
-                    <li>
-                        <p>How many whole-number points are in <m>R</m>?</p>
-                        <solution component="lesson-plan"><p>There are <m>23</m>. For <m>x = 0</m>, <m>y</m> runs from <m>0</m> to <m>5</m> (<m>6</m> points), for <m>x = 1</m> from <m>0</m> to <m>4</m> (<m>5</m>), for <m>x = 2</m> from <m>0</m> to <m>3</m> (<m>4</m>), for <m>x = 3</m> from <m>0</m> to <m>2</m> (<m>3</m>), for <m>x = 4</m> from <m>0</m> to <m>2</m> (<m>3</m>) and for <m>x = 5</m> from <m>0</m> to <m>1</m> (<m>2</m>).</p></solution>
-                    </li>
-                    <li>
-                        <p>Explain to your partner why <m>(6, 0)</m> is not in <m>R</m>, although <m>5(6) + 7(0) \le 35</m>.</p>
-                        <solution component="lesson-plan"><p>A point must satisfy every inequality. <m>(6, 0)</m> satisfies <m>5x + 7y \le 35</m> but not <m>x \lt 6</m>.</p></solution>
-                    </li>
-                </ol>
-            </p>
-        </statement>
+                        </latex-image>
+                    </image>
+                </figure>
+            </solution>
+        </task>
+
+        <task>
+            <statement>
+                <p>Look at the points <m>(3, 2)</m>, <m>(6, 0)</m>, <m>(0, 5)</m> and <m>(4, 3)</m>. First predict from your drawing which of them are in <m>R</m>. Then test each point in all four inequalities. Were your predictions right?</p>
+            </statement>
+            <solution component="lesson-plan">
+                <p><m>(3, 2)</m> is in <m>R</m>, since it passes every test and <m>5x + 7y = 29</m>. <m>(6, 0)</m> is not in <m>R</m>, because it lies on the dashed line <m>x = 6</m>. <m>(0, 5)</m> is in <m>R</m>, on a solid edge, since <m>5x + 7y = 35</m>. <m>(4, 3)</m> is not in <m>R</m>, since <m>5x + 7y = 41</m>, which is more than <m>35</m>. Many learners predict wrongly for <m>(6, 0)</m>, which leads into part (e).</p>
+            </solution>
+        </task>
+
+        <task>
+            <statement>
+                <p>The point <m>(6, 0)</m> makes <m>5x + 7y \le 35</m> true, since <m>5(6) + 7(0) = 30</m>. Explain to your group why it is still not in <m>R</m>.</p>
+            </statement>
+            <solution component="lesson-plan">
+                <p>A point must satisfy every inequality to be in <m>R</m>. The point <m>(6, 0)</m> satisfies <m>5x + 7y \le 35</m>, but it does not satisfy <m>x \lt 6</m>, because <m>6 \lt 6</m> is false.</p>
+            </solution>
+        </task>
+
+        <task>
+            <statement>
+                <p>How many points with whole-number coordinates are in <m>R</m>? Find a way to count them without missing any. Then compare your method with another group's method.</p>
+            </statement>
+            <solution component="lesson-plan">
+                <p>There are <m>23</m>. A good method is to count one column at a time. For <m>x = 0</m>, <m>y</m> runs from <m>0</m> to <m>5</m>, giving <m>6</m> points. For <m>x = 1</m> it runs from <m>0</m> to <m>4</m>, giving <m>5</m>. For <m>x = 2</m> it runs from <m>0</m> to <m>3</m>, giving <m>4</m>. For <m>x = 3</m> and for <m>x = 4</m> it runs from <m>0</m> to <m>2</m>, giving <m>3</m> each. For <m>x = 5</m> it runs from <m>0</m> to <m>1</m>, giving <m>2</m>. The total is <m>6 + 5 + 4 + 3 + 3 + 2 = 23</m>. There are no points with <m>x = 6</m>, because that line is dashed.</p>
+            </solution>
+        </task>
     </activity>
 
     <axiom component="lesson-plan">
@@ -154,18 +193,18 @@
         <paragraphs>
             <title>Key Takeaways &amp; Teacher Connection</title>
             <ol>
-                <li><p><alert>Connecting to Learner Work:</alert> the part of the grid still clear after every layer of shading is <m>R</m>.</p></li>
-                <li><p>A point is in <m>R</m> only if it passes every test. Points on solid edges are in <m>R</m>, but points on dashed edges are not.</p></li>
-                <li><p>Whole-number points in <m>R</m> are marked as dots.</p></li>
+                <li><p><alert>Connecting to Learner Work:</alert> The part of the grid that is still clear after every layer of shading is <m>R</m>.</p></li>
+                <li><p>A point is in <m>R</m> only if it satisfies every inequality. Points on a solid edge are in <m>R</m>, but points on a dashed edge are not.</p></li>
+                <li><p>When the unknowns count objects, we mark the whole-number points in <m>R</m> as dots and count them one column at a time.</p></li>
             </ol>
         </paragraphs>
     </axiom>
 
     <insight xml:id="insight-several-inequalities-together">
         <title>Several Inequalities Together</title>
-        <p>To show several inequalities at once, draw every boundary on one set of axes and shade the unwanted side of each. The region left clear is the <term>required region</term> <m>R</m>, which satisfies all the inequalities.</p>
-        <p>A point is in <m>R</m> only if it satisfies every inequality. Points on a solid edge of <m>R</m> belong to <m>R</m>, but points on a dashed edge do not.</p>
-        <p>When the unknowns count things, only points with whole-number coordinates make sense. We call them <term>whole-number points</term> and mark the ones in <m>R</m> as dots.</p>
+        <p>To show several inequalities at once, draw all their boundaries on one set of axes, and shade the unwanted side of each one. The region that is left clear is the <term>required region</term> <m>R</m>. Every point in <m>R</m> satisfies all of the inequalities.</p>
+        <p>A point that fails even one of the inequalities is not in <m>R</m>. A point on a solid edge of <m>R</m> belongs to <m>R</m>, but a point on a dashed edge does not.</p>
+        <p>When the unknowns count objects, only points with whole-number coordinates make sense. We call them <term>whole-number points</term> and mark the ones in <m>R</m> as dots. To count them, take one value of <m>x</m> at a time, or one value of <m>y</m> at a time, and count the points in that column or row.</p>
     </insight>
 
     <figure xml:id="fig-three-inequalities">
@@ -175,9 +214,9 @@
             <instructions>
                 <p>
                     <ul>
-                        <li><p>Untick every inequality, then tick them one at a time and watch the clear region shrink to <m>R</m>.</p></li>
-                        <li><p>Tick <alert>Whole-number points</alert> to mark the whole-number points in <m>R</m> and count them. Are points on the dashed edges counted?</p></li>
-                        <li><p>Press <alert>Next system</alert> to see another system. The fourth is the school trip, with <m>b</m> across and <m>m</m> up.</p></li>
+                        <li><p>Untick every inequality, then tick them one at a time and watch the clear region shrink to <m>R</m>. Which inequality removes the biggest part of the grid?</p></li>
+                        <li><p>Tick <alert>Whole-number points</alert> to mark the whole-number points in <m>R</m> and count them. Are points on the dashed edges counted? Why or why not?</p></li>
+                        <li><p>Press <alert>Next system</alert> to see another system. The fourth system is the school trip, with <m>b</m> on the horizontal axis and <m>m</m> on the vertical axis.</p></li>
                     </ul>
                 </p>
             </instructions>
@@ -186,7 +225,7 @@
 
     <note xml:id="note-graphing-software-for-inequalities">
         <title>Graphing Software</title>
-        <p>Free graphing software such as GeoGebra or Desmos can draw inequalities for you. Most of these programs shade the <em>wanted</em> side, so read the key or test a point before you trust the picture.</p>
+        <p>Free graphing software such as GeoGebra or Desmos can draw inequalities for you. Most of these programs shade the <em>wanted</em> side, which is the opposite of what we do in this book. Read the key, or test a point, before you trust the picture.</p>
     </note>
 
     <xi:include href="../lesson-plan-templates/example-intro.ptx" />
@@ -194,12 +233,19 @@
     <example xml:id="example-finding-the-required-region">
         <title>Finding the Required Region</title>
         <statement>
-            <p>Show the region <m>x \ge 1</m>, <m>y \gt 0</m>, <m>3x + 8y \le 24</m>, and list its whole-number points.</p>
+            <p>Show the region defined by <m>x \ge 1</m>, <m>y \gt 0</m> and <m>3x + 8y \le 24</m>, and list its whole-number points.</p>
         </statement>
         <solution>
-            <p><m>x = 1</m> is a solid vertical line, so shade to its left. <m>y = 0</m> is the <m>x</m>-axis, drawn dashed, so shade below it. <m>3x + 8y = 24</m> crosses the axes at <m>(8, 0)</m> and <m>(0, 3)</m>. It is solid, and <m>(0, 0)</m> gives <m>0 \le 24</m>, which is true, so shade the side away from the origin.</p>
-            <p><m>R</m> is the clear triangle with corners <m>(1, 0)</m>, <m>(8, 0)</m> and <m>(1, 2.625)</m>, and its bottom edge is dashed.</p>
-            <p>For the whole-number points, <m>y</m> must be at least <m>1</m>. For <m>y = 1</m>, <m>3x \le 16</m>, so <m>x = 1</m> to <m>5</m>. For <m>y = 2</m>, <m>3x \le 8</m>, so <m>x = 1</m> or <m>2</m>. That gives <m>7</m> points, namely <m>(1, 1)</m>, <m>(2, 1)</m>, <m>(3, 1)</m>, <m>(4, 1)</m>, <m>(5, 1)</m>, <m>(1, 2)</m> and <m>(2, 2)</m>.</p>
+            <p>We take the three inequalities one at a time and draw them all on the same axes.</p>
+            <p>The boundary of <m>x \ge 1</m> is the vertical line <m>x = 1</m>. The sign <m>\ge</m> includes <q>equal to</q>, so we draw it solid. The points we want are on or to the right of this line, so we shade to its left.</p>
+            <p>The boundary of <m>y \gt 0</m> is the line <m>y = 0</m>, which is the <m>x</m>-axis. The sign <m>\gt</m> does not include <q>equal to</q>, so we draw the <m>x</m>-axis dashed. The points we want are above it, so we shade below it.</p>
+            <p>The boundary of <m>3x + 8y \le 24</m> is the line <m>3x + 8y = 24</m>. Putting <m>x = 0</m> gives <m>y = 3</m>, and putting <m>y = 0</m> gives <m>x = 8</m>, so it passes through <m>(0, 3)</m> and <m>(8, 0)</m>. We draw it solid. At the origin, <m>3(0) + 8(0) = 0</m>, and <m>0 \le 24</m> is true, so the origin is on the wanted side. We shade the side away from the origin.</p>
+            <p>The clear region <m>R</m> is a triangle. Two of its corners are <m>(1, 0)</m> and <m>(8, 0)</m>. The third corner is where the line <m>x = 1</m> meets the sloping line. There <m>3(1) + 8y = 24</m>, so <m>8y = 21</m> and <m>y = 2.625</m>. Notice that the bottom edge of <m>R</m> is dashed, so the corners <m>(1, 0)</m> and <m>(8, 0)</m> are not themselves in <m>R</m>.</p>
+            <p>Now we find the whole-number points. Since <m>y \gt 0</m>, the smallest whole-number value of <m>y</m> is <m>1</m>. We take each value of <m>y</m> in turn.</p>
+            <p>When <m>y = 1</m>, the third inequality becomes <m>3x + 8 \le 24</m>, so <m>3x \le 16</m> and <m>x \le 5.33</m>. Together with <m>x \ge 1</m>, this allows <m>x = 1</m>, <m>2</m>, <m>3</m>, <m>4</m> or <m>5</m>.</p>
+            <p>When <m>y = 2</m>, it becomes <m>3x + 16 \le 24</m>, so <m>3x \le 8</m> and <m>x \le 2.67</m>. This allows <m>x = 1</m> or <m>2</m>.</p>
+            <p>When <m>y = 3</m>, it becomes <m>3x + 24 \le 24</m>, so <m>x \le 0</m>. This breaks <m>x \ge 1</m>, so there are no points in this row.</p>
+            <p>So <m>R</m> contains <m>7</m> whole-number points. They are <m>(1, 1)</m>, <m>(2, 1)</m>, <m>(3, 1)</m>, <m>(4, 1)</m>, <m>(5, 1)</m>, <m>(1, 2)</m> and <m>(2, 2)</m>.</p>
             <figure xml:id="fig-required-region-triangle">
                 <caption>The region <m>x \ge 1</m>, <m>y \gt 0</m>, <m>3x + 8y \le 24</m> and its whole-number points.</caption>
                 <image width="70%">
@@ -254,6 +300,7 @@
             <p>For the region in <xref ref="example-finding-the-required-region"/>, decide whether each of the points <m>(2, 2)</m>, <m>(4, 1.5)</m>, <m>(5, 0)</m> and <m>(0, 1)</m> is in <m>R</m>.</p>
         </statement>
         <solution>
+            <p>A point is in <m>R</m> only if it passes all three tests. So for each point we check every inequality in turn, as shown in <xref ref="table-testing-points"/>.</p>
             <table xml:id="table-testing-points">
                 <title>Testing Four Points</title>
                 <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
@@ -264,27 +311,33 @@
                     <row><cell><m>(0, 1)</m></cell><cell>no</cell><cell>yes</cell><cell><m>8</m>, yes</cell><cell>no, outside</cell></row>
                 </tabular>
             </table>
-            <p>A point that fails even one inequality is not in <m>R</m>.</p>
+            <p>Notice that <m>(5, 0)</m> and <m>(0, 1)</m> each pass two of the three tests, but neither of them is in <m>R</m>. A point that fails even one inequality is outside <m>R</m>.</p>
         </solution>
     </example>
 
     <example xml:id="example-vehicles-for-a-school-trip">
         <title>Vehicles for a School Trip</title>
         <statement>
-            <p>In <xref ref="example-seats-for-a-school-trip"/> the school needed <m>7b + 2m \ge 28</m> for <m>b</m> buses and <m>m</m> matatus. Only <m>3</m> buses and <m>10</m> matatus are available. Show the region and list the possible choices.</p>
+            <p>In <xref ref="example-seats-for-a-school-trip"/> the school needed <m>7b + 2m \ge 28</m> for <m>b</m> buses and <m>m</m> matatus. Only <m>3</m> buses and <m>10</m> matatus are available. Show the region, and list the possible choices of vehicles.</p>
         </statement>
         <solution>
-            <p>The inequalities are <m>7b + 2m \ge 28</m>, <m>b \le 3</m> and <m>m \le 10</m>, all with solid boundaries. <m>7b + 2m = 28</m> crosses the axes at <m>(4, 0)</m> and <m>(0, 14)</m>, and <m>(0, 0)</m> gives <m>0 \ge 28</m>, which is false, so shade the side containing the origin. Shade to the right of <m>b = 3</m> and above <m>m = 10</m>.</p>
-            <p>The whole-number points in <m>R</m> are <m>b = 2</m> with <m>m = 7, 8, 9, 10</m>, and <m>b = 3</m> with <m>m = 4, 5, \ldots, 10</m>, which makes <m>11</m> choices. For <m>b = 0</m> or <m>1</m> the school would need more than <m>10</m> matatus. <m>(2, 6)</m> is not a choice, because <m>7(2) + 2(6) = 26 \lt 28</m> gives too few seats.</p>
-            <p>Which of the <m>11</m> choices is cheapest is a question for linear programming.</p>
+            <p>The school's needs give three conditions. There must be enough seats, so <m>7b + 2m \ge 28</m>. There are only <m>3</m> buses, so <m>b \le 3</m>. There are only <m>10</m> matatus, so <m>m \le 10</m>. All three signs include <q>equal to</q>, so all three boundaries are solid. Also, <m>b</m> and <m>m</m> count vehicles, so they are whole numbers that cannot be negative.</p>
+            <p>The line <m>7b + 2m = 28</m> crosses the axes at <m>(4, 0)</m> and <m>(0, 14)</m>. At the origin, <m>7(0) + 2(0) = 0</m>, and <m>0 \ge 28</m> is false, so the origin is on the unwanted side. We shade the side that contains the origin. Then we shade to the right of <m>b = 3</m> and above <m>m = 10</m>.</p>
+            <p>To list the choices, we take each possible number of buses in turn and ask how many matatus are needed.</p>
+            <p>With <m>b = 0</m>, we need <m>2m \ge 28</m>, so <m>m \ge 14</m>. Only <m>10</m> matatus are available, so this is impossible.</p>
+            <p>With <m>b = 1</m>, we need <m>2m \ge 21</m>, so <m>m \ge 10.5</m>. This is also impossible.</p>
+            <p>With <m>b = 2</m>, we need <m>2m \ge 14</m>, so <m>m \ge 7</m>. The school can use <m>7</m>, <m>8</m>, <m>9</m> or <m>10</m> matatus.</p>
+            <p>With <m>b = 3</m>, we need <m>2m \ge 7</m>, so <m>m \ge 3.5</m>. The school can use any number of matatus from <m>4</m> to <m>10</m>.</p>
+            <p>That gives <m>4 + 7 = 11</m> possible choices, shown as dots in <xref ref="fig-school-trip-region"/>. Notice that <m>(2, 6)</m> is not a choice, because <m>7(2) + 2(6) = 26</m>, which is less than <m>28</m>. Those vehicles would carry only <m>98 + 84 = 182</m> people.</p>
+            <p>Which of the <m>11</m> choices is the cheapest? That is the kind of question you will answer in linear programming.</p>
             <figure xml:id="fig-school-trip-region">
-                <caption>The school trip region with <m>b</m> across and <m>m</m> up.</caption>
+                <caption>The school trip region, with <m>b</m> on the horizontal axis and <m>m</m> on the vertical axis.</caption>
                 <image width="55%">
                     <shortdescription>b across and m up, with the solid line through (4, 0) and (0, 14), and b = 3 and m = 10 solid. The side of the sloping line containing the origin is shaded, and so are the parts right of b = 3 and above m = 10. R is the clear triangle with corners (8/7, 10), (3, 3.5), (3, 10), with 11 whole-number points marked as dots. The key says that shaded means not wanted and unshaded (R) is the required region.</shortdescription>
                     <latex-image>
 \begin{tikzpicture}[scale=0.4]
 \draw[gray!40, very thin] (0,0) grid (5,14);
-\fill[gray!45, fill opacity=0.6] (0,0) -- (4,0) -- (0,14) -- (0,14) -- cycle;
+\fill[gray!45, fill opacity=0.6] (0,0) -- (4,0) -- (0,14) -- cycle;
 \fill[gray!45, fill opacity=0.6] (3,0) -- (5,0) -- (5,14) -- (3,14) -- cycle;
 \fill[gray!45, fill opacity=0.6] (5,10) -- (5,14) -- (0,14) -- (0,10) -- cycle;
 \draw[-stealth] (0,0) -- (5+0.6,0) node[right] {$b$};
@@ -346,34 +399,34 @@
 
     <exercises xml:id="exercises-simultaneous-inequalities">
         <exercise xml:id="ex-draw-four-inequalities">
-            <statement><p>Draw <m>x \ge 0</m>, <m>y \ge -1</m>, <m>x \lt 4</m> and <m>4x + 9y \le 36</m> on one set of axes, shading the unwanted sides, and label <m>R</m>.</p></statement>
-            <answer><p><m>R</m> has corners <m>(0, -1)</m>, <m>(4, -1)</m>, <m>(4, \tfrac{20}{9})</m> and <m>(0, 4)</m>. The edge on <m>x = 4</m> is dashed and the others are solid.</p></answer>
-            <solution><p>Draw <m>x = 0</m>, <m>y = -1</m> and <m>4x + 9y = 36</m> solid (the signs include equality) and <m>x = 4</m> dashed. For <m>4x + 9y = 36</m> use <m>(0, 4)</m> and <m>(9, 0)</m>. Testing <m>(0, 0)</m> gives <m>0 \le 36</m>, which is true, so shade the side away from the origin. Shade left of <m>x = 0</m>, below <m>y = -1</m> and right of <m>x = 4</m>. On <m>x = 4</m>, <m>16 + 9y = 36</m>, so <m>y = \tfrac{20}{9}</m>. On <m>y = -1</m> the sloping line is at <m>x = 11.25</m>, beyond <m>x = 4</m>, so the bottom corners are <m>(0, -1)</m> and <m>(4, -1)</m>.</p></solution>
+            <statement><p>Draw <m>x \ge 0</m>, <m>y \ge -1</m>, <m>x \lt 4</m> and <m>4x + 9y \le 36</m> on one set of axes. Shade the unwanted sides, and label <m>R</m>.</p></statement>
+            <answer><p><m>R</m> has corners <m>(0, -1)</m>, <m>(4, -1)</m>, <m>(4, \tfrac{20}{9})</m> and <m>(0, 4)</m>. The edge on <m>x = 4</m> is dashed, and the other edges are solid.</p></answer>
+            <solution><p>Draw <m>x = 0</m>, <m>y = -1</m> and <m>4x + 9y = 36</m> solid, because their signs include <q>equal to</q>, and draw <m>x = 4</m> dashed. The line <m>4x + 9y = 36</m> passes through <m>(0, 4)</m> and <m>(9, 0)</m>. Testing <m>(0, 0)</m> gives <m>0 \le 36</m>, which is true, so shade the side away from the origin. Then shade to the left of <m>x = 0</m>, below <m>y = -1</m> and to the right of <m>x = 4</m>. On <m>x = 4</m>, <m>16 + 9y = 36</m>, so <m>y = \tfrac{20}{9}</m>. On <m>y = -1</m>, the sloping line is at <m>x = 11.25</m>, which is beyond <m>x = 4</m>, so the bottom corners are <m>(0, -1)</m> and <m>(4, -1)</m>.</p></solution>
         </exercise>
         <exercise xml:id="ex-points-in-four-region">
             <statement><p>For the region in <xref ref="ex-draw-four-inequalities"/>, which of <m>(1, 1)</m>, <m>(4, 0)</m>, <m>(0, 4)</m> and <m>(2, 3)</m> are in <m>R</m>?</p></statement>
-            <answer><p><m>(1, 1)</m> is in <m>R</m>. <m>(4, 0)</m> is not, because it is on the dashed edge. <m>(0, 4)</m> is in <m>R</m>, on a solid edge (<m>36</m>). <m>(2, 3)</m> is in <m>R</m> (<m>35</m>).</p></answer>
+            <answer><p><m>(1, 1)</m> is in <m>R</m>. <m>(4, 0)</m> is not, because it is on the dashed edge. <m>(0, 4)</m> is in <m>R</m>, on a solid edge, since <m>4x + 9y = 36</m>. <m>(2, 3)</m> is in <m>R</m>, since <m>4x + 9y = 35</m>.</p></answer>
         </exercise>
         <exercise xml:id="ex-small-region-points">
             <statement><p>Draw the region <m>x \ge 1</m>, <m>y \ge 1</m>, <m>2x + 7y \lt 14</m> and list its whole-number points.</p></statement>
-            <answer><p><m>(1, 1)</m>, <m>(2, 1)</m> and <m>(3, 1)</m>.</p></answer>
-            <solution><p>With <m>y = 1</m>, <m>2x \lt 7</m>, so <m>x \lt 3.5</m> and <m>x = 1, 2, 3</m>. With <m>y = 2</m>, <m>2x \lt 0</m>, which is impossible with <m>x \ge 1</m>.</p></solution>
+            <answer><p><m>(1, 1)</m>, <m>(2, 1)</m> and <m>(3, 1)</m></p></answer>
+            <solution><p>When <m>y = 1</m>, the third inequality gives <m>2x \lt 7</m>, so <m>x \lt 3.5</m> and <m>x</m> can be <m>1</m>, <m>2</m> or <m>3</m>. When <m>y = 2</m>, it gives <m>2x \lt 0</m>, which is impossible with <m>x \ge 1</m>.</p></solution>
         </exercise>
         <exercise xml:id="ex-bakery">
-            <statement><p>A bakery makes <m>x</m> loaves and <m>y</m> cakes a day. It can bake at most <m>40</m> items, must make at least <m>8</m> cakes, and makes at least three times as many loaves as cakes. Write three inequalities, draw <m>R</m> with <m>x</m> across from <m>0</m> to <m>40</m>, and count the whole-number combinations.</p></statement>
-            <answer><p><m>x + y \le 40</m>, <m>y \ge 8</m>, <m>x \ge 3y</m>. <m>R</m> is the triangle with corners <m>(24, 8)</m>, <m>(32, 8)</m> and <m>(30, 10)</m>. There are <m>15</m> combinations.</p></answer>
-            <solution><p>When <m>y = 8</m>, <m>x</m> runs from <m>24</m> to <m>32</m> (<m>9</m> combinations). When <m>y = 9</m>, <m>x</m> runs from <m>27</m> to <m>31</m> (<m>5</m>). When <m>y = 10</m>, <m>x = 30</m> (<m>1</m>). The total is <m>15</m>.</p></solution>
+            <statement><p>A bakery makes <m>x</m> loaves and <m>y</m> cakes a day. It can bake at most <m>40</m> items, must make at least <m>8</m> cakes, and makes at least three times as many loaves as cakes. Write three inequalities, draw <m>R</m> with <m>x</m> from <m>0</m> to <m>40</m> on the horizontal axis, and count the whole-number combinations.</p></statement>
+            <answer><p><m>x + y \le 40</m>, <m>y \ge 8</m> and <m>x \ge 3y</m>. <m>R</m> is the triangle with corners <m>(24, 8)</m>, <m>(32, 8)</m> and <m>(30, 10)</m>. There are <m>15</m> combinations.</p></answer>
+            <solution><p>When <m>y = 8</m>, <m>x</m> runs from <m>24</m> to <m>32</m>, giving <m>9</m> combinations. When <m>y = 9</m>, <m>x</m> runs from <m>27</m> to <m>31</m>, giving <m>5</m>. When <m>y = 10</m>, <m>x = 30</m>, giving <m>1</m>. The total is <m>9 + 5 + 1 = 15</m>.</p></solution>
         </exercise>
         <exercise xml:id="ex-give-two-points">
-            <statement><p>Give two whole-number points in the region of <xref ref="ex-small-region-points"/> and one whole-number point that is not in it, with a reason.</p></statement>
-            <answer><p>For example, <m>(1, 1)</m> and <m>(2, 1)</m> are in it, but <m>(4, 1)</m> is not, because <m>2(4) + 7(1) = 15</m>, which is not less than <m>14</m>.</p></answer>
+            <statement><p>Give two whole-number points in the region of <xref ref="ex-small-region-points"/>, and one whole-number point that is not in it. Give a reason for each.</p></statement>
+            <answer><p>For example, <m>(1, 1)</m> and <m>(2, 1)</m> are in the region, since they give <m>9</m> and <m>11</m>, both less than <m>14</m>. The point <m>(4, 1)</m> is not, because <m>2(4) + 7(1) = 15</m>, which is not less than <m>14</m>.</p></answer>
         </exercise>
         <exercise xml:id="ex-no-region-left-clear">
-            <title>Challenge: An Empty Region</title>
-            <statement><p>Draw <m>x \gt 3</m>, <m>y \ge 0</m> and <m>2x + 7y \le 4</m>. What do you notice?</p></statement>
+            <title>An Empty Region (Challenge)</title>
+            <statement><p>Draw <m>x \gt 3</m>, <m>y \ge 0</m> and <m>2x + 7y \le 4</m> on one set of axes. What do you notice?</p></statement>
             <hint><p>Where does <m>2x + 7y = 4</m> cross the <m>x</m>-axis?</p></hint>
-            <answer><p>No region is left clear, because no point satisfies all three.</p></answer>
-            <solution><p><m>2x + 7y = 4</m> crosses the <m>x</m>-axis at <m>(2, 0)</m>. With <m>y \ge 0</m>, <m>2x + 7y \le 4</m> needs <m>2x \le 4</m>, so <m>x \le 2</m>, which contradicts <m>x \gt 3</m>.</p></solution>
+            <answer><p>No region is left clear, because no point satisfies all three inequalities.</p></answer>
+            <solution><p>The line <m>2x + 7y = 4</m> crosses the <m>x</m>-axis at <m>(2, 0)</m>. When <m>y \ge 0</m>, the term <m>7y</m> is never negative, so <m>2x + 7y \le 4</m> needs <m>2x \le 4</m>, that is <m>x \le 2</m>. This cannot be true at the same time as <m>x \gt 3</m>.</p></solution>
         </exercise>
     </exercises>
 
@@ -385,7 +438,7 @@
                 <row header="yes" bottom="medium"><cell>Learner Group</cell><cell>Strategy and Learning Experience</cell></row>
                 <row><cell>Struggling Learners (Support)</cell><cell>Use one colour of hatching for each inequality. Work <xref ref="example-finding-the-required-region"/>. Assign <xref ref="ex-draw-four-inequalities"/> to <xref ref="ex-small-region-points"/>.</cell></row>
                 <row><cell>On-Level Learners (Core)</cell><cell>Full activity and all examples. Assign <xref ref="ex-draw-four-inequalities"/> to <xref ref="ex-give-two-points"/>.</cell></row>
-                <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-no-region-left-clear"/>. Extension: in <xref ref="example-vehicles-for-a-school-trip"/>, replace <m>m \le 10</m> by a tighter limit on matatus so that exactly <m>5</m> choices remain. (The answer is <m>m \le 7</m>, which leaves <m>(2, 7)</m>, <m>(3, 4)</m>, <m>(3, 5)</m>, <m>(3, 6)</m> and <m>(3, 7)</m>.)</cell></row>
+                <row><cell>Advanced Learners (Challenge)</cell><cell>All exercises including <xref ref="ex-no-region-left-clear"/>. Extension. In <xref ref="example-vehicles-for-a-school-trip"/>, replace <m>m \le 10</m> by a tighter limit on matatus so that exactly <m>5</m> choices remain. (The answer is <m>m \le 7</m>, which leaves <m>(2, 7)</m>, <m>(3, 4)</m>, <m>(3, 5)</m>, <m>(3, 6)</m> and <m>(3, 7)</m>.)</cell></row>
                 <row><cell>Assessment levels</cell><cell>A learner who exceeds expectations forms the inequalities, draws them and tests points on the edges. A learner who meets expectations draws every inequality with the correct line style and shading and finds <m>R</m>. A learner approaching expectations draws the boundaries, but some shading or line styles are wrong. A learner below expectations draws a wrong boundary.</cell></row>
             </tabular>
         </table>
