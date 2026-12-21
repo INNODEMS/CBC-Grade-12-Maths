@@ -80,23 +80,23 @@
                     Work in a group of four with bottle tops (write a number on each with a marker) or number cards.
                     <ol marker="(a)">
                         <li>
-                            <p>Lay out the rows of coefficients for powers 0 to 4 from <xref ref="act-multiplying-out-on-manila-paper"/>, with a single 1 at the top for power 0, since <m>(a + b)^0 = 1</m>.</p>
+                            <p>Lay out the rows of coefficients for powers <m>1</m> to <m>4</m> from <xref ref="act-multiplying-out-on-manila-paper"/>, centred one under another, with a single <m>1</m> centred at the top for power <m>0</m> (since <m>(a + b)^0 = 1</m> for <m>a + b \ne 0</m>).</p>
                             <solution component="lesson-plan"><p>1; 1, 1; 1, 2, 1; 1, 3, 3, 1; 1, 4, 6, 4, 1, centred one under another.</p></solution>
                         </li>
                         <li>
-                            <p>Each new number is the sum of the two numbers above it, and each row starts and ends with 1. Build the triangle down to the row for power 10 (that is 11 rows in all).</p>
+                            <p>Each new number is the sum of the two numbers directly above it, and each row starts and ends with <m>1</m>. Place each new number halfway between the two numbers above it, and build the triangle down to the row for power <m>10</m> (that is <m>11</m> rows in all).</p>
                             <solution component="lesson-plan"><p>Power 5: 1, 5, 10, 10, 5, 1. Power 6: 1, 6, 15, 20, 15, 6, 1. Power 7: 1, 7, 21, 35, 35, 21, 7, 1. Power 8: 1, 8, 28, 56, 70, 56, 28, 8, 1. Power 9: 1, 9, 36, 84, 126, 126, 84, 36, 9, 1. Power 10: 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1.</p></solution>
                         </li>
                         <li>
-                            <p>Add the numbers in each row. What do you notice?</p>
+                            <p>Add the numbers in each row and list the sums in order from power <m>0</m> to power <m>10</m>. What pattern connects each power <m>n</m> to its row sum?</p>
                             <solution component="lesson-plan"><p>The sums are 1, 2, 4, 8, 16, ..., 1024: each sum is double the one before, so the row for power <m>n</m> adds up to <m>2^n</m>.</p></solution>
                         </li>
                         <li>
-                            <p>Write down the coefficients of <m>(a + b)^{10}</m>.</p>
+                            <p>Write down the coefficients of <m>(a + b)^{10}</m> in order.</p>
                             <solution component="lesson-plan"><p>1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1.</p></solution>
                         </li>
                         <li>
-                            <p>Find a slanting line of numbers that are the counting numbers 1, 2, 3, ..., and a slanting line that reads 1, 3, 6, 10, 15, 21.</p>
+                            <p>Find a slanting line of numbers that are the counting numbers <m>1, 2, 3, \ldots</m>, and a slanting line that starts <m>1, 3, 6, 10, 15, 21</m> (the triangular numbers). Continue both slanting lines down to the row for power <m>10</m>.</p>
                             <solution component="lesson-plan"><p>The second slanting line (just inside the edge of 1s) gives 1, 2, 3, 4, ...; the third gives 1, 3, 6, 10, 15, 21, ...</p></solution>
                         </li>
                     </ol>
@@ -125,10 +125,10 @@
         <insight xml:id="insight-pascals-triangle">
             <title>Pascal's Triangle</title>
             <p>
-                <term>Pascal's triangle</term> is built row by row: every row starts and ends with 1, and each number inside is the sum of the two numbers above it. We name each row by its power: the single 1 at the top is the row for power 0, and the row for power <m>n</m> gives the coefficients of <m>(a + b)^n</m>. The row for power 10 is the 11th row if you count the top 1 as the first.
+                <term>Pascal's triangle</term> is built row by row: every row starts and ends with <m>1</m>, and each number inside is the sum of the two numbers directly above it. We name each row by its power: the single <m>1</m> at the top is the row for power <m>0</m>, and the row for power <m>n</m> contains <m>n + 1</m> numbers giving the coefficients of <m>(a + b)^n</m>. The row for power <m>10</m> has <m>11</m> numbers and is the <m>11</m>th row when the top <m>1</m> is counted as the first.
             </p>
             <p>
-                Each row reads the same forwards and backwards, and the numbers in the row for power <m>n</m> add up to <m>2^n</m>.
+                For every power <m>n \ge 1</m>, the second number (and the second-to-last number) in the row is <m>n</m>. Each row is symmetric—it reads the same forwards and backwards—and the numbers in the row for power <m>n</m> add up to <m>2^n</m>.
             </p>
             <p>
                 The triangle is named after the French mathematician Blaise Pascal (1623 to 1662), but it was known centuries earlier to mathematicians in China, India and Persia.
@@ -136,7 +136,7 @@
         </insight>
 
         <figure xml:id="fig-pascals-triangle-to-row-10">
-            <caption>Pascal's triangle from the row for power 0 to the row for power 10.</caption>
+            <caption>Pascal's triangle from the row for power <m>0</m> to the row for power <m>10</m>.</caption>
             <image width="90%">
                 <shortdescription>Pascal's triangle from the single 1 for power 0 to the row 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1 for power 10. Each row is labelled n = 0 to n = 10 on the left.</shortdescription>
                 <description><p>Power 0: 1; power 1: 1, 1; power 2: 1, 2, 1; power 3: 1, 3, 3, 1; power 4: 1, 4, 6, 4, 1; power 5: 1, 5, 10, 10, 5, 1; power 6: 1, 6, 15, 20, 15, 6, 1; power 7: 1, 7, 21, 35, 35, 21, 7, 1; power 8: 1, 8, 28, 56, 70, 56, 28, 8, 1; power 9: 1, 9, 36, 84, 126, 126, 84, 36, 9, 1; power 10: 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1.</p></description>
@@ -231,8 +231,8 @@
                 <instructions>
                     <p>
                         <ul>
-                            <li><p>Drag <alert>n</alert> to 10 and read the coefficients of <m>(a + b)^{10}</m>.</p></li>
-                            <li><p>Click 252 to see which two numbers make it.</p></li>
+                            <li><p>Drag <alert>n</alert> to 10 and read the coefficients of <m>(a + b)^{10}</m>. Notice that the power matches the second number in the row.</p></li>
+                            <li><p>Click 252 (or any other inside number) to see the two numbers directly above it that add up to make it.</p></li>
                         </ul>
                     </p>
                 </instructions>
@@ -242,7 +242,7 @@
         <note xml:id="note-why-the-addition-rule-works">
             <title>Why the Rule Works</title>
             <p>
-                <m>(a + b)^{n+1} = (a + b)^n(a + b)</m>. Each term of the new expansion comes from two terms of the old one: one multiplied by <m>a</m> and one multiplied by <m>b</m>. For example, from <m>(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3</m>, the term in <m>a^2b^2</m> of <m>(a + b)^4</m> comes from <m>3ab^2 \times a</m> and <m>3a^2b \times b</m>, so its coefficient is <m>3 + 3 = 6</m>. That is why each number is the sum of its two neighbours above.
+                <m>(a + b)^{n+1} = (a + b)^n(a + b)</m>. Each inside term of the new expansion comes from two neighbouring terms of the old one: one multiplied by <m>a</m> and one multiplied by <m>b</m>. For example, from <m>(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3</m>, the term in <m>a^3b</m> of <m>(a + b)^4</m> comes from <m>3a^2b \times a</m> and <m>a^3 \times b</m>, so its coefficient is <m>1 + 3 = 4</m>; likewise, the term in <m>a^2b^2</m> comes from <m>3ab^2 \times a</m> and <m>3a^2b \times b</m>, so its coefficient is <m>3 + 3 = 6</m>. That is why each inside number is the sum of its two neighbours above.
             </p>
         </note>
 
@@ -250,9 +250,10 @@
 
         <example xml:id="example-the-next-row-of-pascals-triangle">
             <title>The Next Row</title>
-            <statement><p>The row for power 6 is 1, 6, 15, 20, 15, 6, 1. Find the row for power 7 and use it to expand <m>(a + b)^7</m>.</p></statement>
+            <statement><p>The row for power <m>6</m> is <m>1, 6, 15, 20, 15, 6, 1</m>. Find the row for power <m>7</m> and use it to expand <m>(a + b)^7</m>.</p></statement>
             <solution>
-                <p>Add neighbours: <m>1</m>, <m>1 + 6 = 7</m>, <m>6 + 15 = 21</m>, <m>15 + 20 = 35</m>, <m>20 + 15 = 35</m>, <m>15 + 6 = 21</m>, <m>6 + 1 = 7</m>, <m>1</m>. So the row for power 7 is 1, 7, 21, 35, 35, 21, 7, 1, and
+                <p>Start and end with <m>1</m>, and add each pair of neighbouring numbers from the row for power <m>6</m>: <m>1</m>, <m>1 + 6 = 7</m>, <m>6 + 15 = 21</m>, <m>15 + 20 = 35</m>, <m>20 + 15 = 35</m>, <m>15 + 6 = 21</m>, <m>6 + 1 = 7</m>, <m>1</m>.</p>
+                <p>So the row for power <m>7</m> is <m>1, 7, 21, 35, 35, 21, 7, 1</m> (<m>8</m> terms in all, with each term having total power <m>7</m>):
                     <md>(a + b)^7 = a^7 + 7a^6b + 21a^5b^2 + 35a^4b^3 + 35a^3b^4 + 21a^2b^5 + 7ab^6 + b^7</md></p>
             </solution>
         </example>
@@ -261,12 +262,13 @@
             <title>Expanding <m>(x - 2)^5</m></title>
             <statement><p>Expand <m>(x - 2)^5</m>.</p></statement>
             <solution>
-                <p>The row for power 5 is 1, 5, 10, 10, 5, 1. Put <m>a = x</m> and <m>b = -2</m>:
+                <p>The row for power <m>5</m> is <m>1, 5, 10, 10, 5, 1</m>. Put <m>a = x</m> and <m>b = -2</m>:
                     <md>
                         <mrow>(x - 2)^5 \amp = x^5 + 5x^4(-2) + 10x^3(-2)^2 + 10x^2(-2)^3 + 5x(-2)^4 + (-2)^5</mrow>
+                        <mrow>\amp = x^5 + 5x^4(-2) + 10x^3(4) + 10x^2(-8) + 5x(16) + (-32)</mrow>
                         <mrow>\amp = x^5 - 10x^4 + 40x^3 - 80x^2 + 80x - 32</mrow>
                     </md>
-                Check with <m>x = 1</m>: <m>(1 - 2)^5 = -1</m> and <m>1 - 10 + 40 - 80 + 80 - 32 = -1</m>.</p>
+                Check with <m>x = 3</m>: <m>(3 - 2)^5 = 1^5 = 1</m> and <m>243 - 810 + 1080 - 720 + 240 - 32 = 1</m>.</p>
             </solution>
         </example>
 
@@ -274,11 +276,13 @@
             <title>The First Four Terms</title>
             <statement><p>Find the first four terms of the expansion of <m>(1 + 2x)^8</m> in ascending powers of <m>x</m>.</p></statement>
             <solution>
-                <p>The row for power 8 starts 1, 8, 28, 56. Every power of 1 is 1, so
+                <p>The row for power <m>8</m> starts <m>1, 8, 28, 56</m>. Since every power of <m>1</m> is <m>1</m>, put <m>a = 1</m> and <m>b = 2x</m> into the first four terms:
                     <md>
                         <mrow>(1 + 2x)^8 \amp = 1 + 8(2x) + 28(2x)^2 + 56(2x)^3 + \cdots</mrow>
+                        <mrow>\amp = 1 + 8(2x) + 28(4x^2) + 56(8x^3) + \cdots</mrow>
                         <mrow>\amp = 1 + 16x + 112x^2 + 448x^3 + \cdots</mrow>
-                    </md></p>
+                    </md>
+                The first four terms are <m>1 + 16x + 112x^2 + 448x^3</m>. (The dots <m>\cdots</m> show that the full expansion continues to <m>9</m> terms.)</p>
             </solution>
         </example>
 
@@ -297,39 +301,106 @@
         </exercise>
         <exercises xml:id="exercises-pascals-triangle">
             <exercise xml:id="ex-rows-for-powers-8-and-9">
-                <statement><p>Write down the rows of Pascal's triangle for powers 8 and 9.</p></statement>
-                <answer><p>1, 8, 28, 56, 70, 56, 28, 8, 1 and 1, 9, 36, 84, 126, 126, 84, 36, 9, 1</p></answer>
+                <statement><p>Write down the rows of Pascal's triangle for powers <m>8</m> and <m>9</m>.</p></statement>
+                <answer><p>Power 8: <m>1, 8, 28, 56, 70, 56, 28, 8, 1</m>; Power 9: <m>1, 9, 36, 84, 126, 126, 84, 36, 9, 1</m></p></answer>
+                <solution>
+                    <p>Start from the row for power <m>7</m>, which is <m>1, 7, 21, 35, 35, 21, 7, 1</m>. Start and end each new row with <m>1</m>, and add neighbouring pairs.</p>
+                    <p>For power <m>8</m>:
+                        <md>
+                            <mrow>1 + 7 \amp = 8, \quad 7 + 21 = 28, \quad 21 + 35 = 56, \quad 35 + 35 = 70</mrow>
+                        </md>
+                    By symmetry, the row for power <m>8</m> is <m>1, 8, 28, 56, 70, 56, 28, 8, 1</m>.</p>
+                    <p>For power <m>9</m>, add neighbouring pairs from row <m>8</m>:
+                        <md>
+                            <mrow>1 + 8 \amp = 9, \quad 8 + 28 = 36, \quad 28 + 56 = 84, \quad 56 + 70 = 126</mrow>
+                        </md>
+                    By symmetry, the row for power <m>9</m> is <m>1, 9, 36, 84, 126, 126, 84, 36, 9, 1</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-expand-1-plus-x-to-the-sixth">
-                <statement><p>Expand <m>(1 + x)^6</m>.</p></statement>
-                <answer><p><m>1 + 6x + 15x^2 + 20x^3 + 15x^4 + 6x^5 + x^6</m></p></answer>
+                <statement><p>Expand <m>(1 + p)^6</m>.</p></statement>
+                <answer><p><m>1 + 6p + 15p^2 + 20p^3 + 15p^4 + 6p^5 + p^6</m></p></answer>
+                <solution>
+                    <p>The row for power <m>6</m> is <m>1, 6, 15, 20, 15, 6, 1</m>. Put <m>a = 1</m> and <m>b = p</m> (every power of <m>1</m> is <m>1</m>):
+                        <md>
+                            <mrow>(1 + p)^6 \amp = 1(1)^6 + 6(1)^5p + 15(1)^4p^2 + 20(1)^3p^3 + 15(1)^2p^4 + 6(1)p^5 + 1p^6</mrow>
+                            <mrow>\amp = 1 + 6p + 15p^2 + 20p^3 + 15p^4 + 6p^5 + p^6</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-expand-2-minus-x-to-the-fifth">
                 <statement><p>Expand <m>(2 - x)^5</m> in ascending powers of <m>x</m>.</p></statement>
                 <answer><p><m>32 - 80x + 80x^2 - 40x^3 + 10x^4 - x^5</m></p></answer>
-                <solution><p>Row 1, 5, 10, 10, 5, 1 with <m>a = 2</m>, <m>b = -x</m>: <m>32 + 5(16)(-x) + 10(8)(-x)^2 + 10(4)(-x)^3 + 5(2)(-x)^4 + (-x)^5 = 32 - 80x + 80x^2 - 40x^3 + 10x^4 - x^5</m>.</p></solution>
+                <solution>
+                    <p>The row for power <m>5</m> is <m>1, 5, 10, 10, 5, 1</m>. Put <m>a = 2</m> and <m>b = -x</m>:
+                        <md>
+                            <mrow>(2 - x)^5 \amp = 2^5 + 5(2)^4(-x) + 10(2)^3(-x)^2 + 10(2)^2(-x)^3 + 5(2)(-x)^4 + (-x)^5</mrow>
+                            <mrow>\amp = 32 + 5(16)(-x) + 10(8)(x^2) + 10(4)(-x^3) + 5(2)(x^4) - x^5</mrow>
+                            <mrow>\amp = 32 - 80x + 80x^2 - 40x^3 + 10x^4 - x^5</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-first-four-terms-of-1-minus-3x-to-the-seventh">
-                <statement><p>Find the first four terms of <m>(1 - 3x)^7</m> in ascending powers of <m>x</m>.</p></statement>
-                <answer><p><m>1 - 21x + 189x^2 - 945x^3</m></p></answer>
-                <solution><p>The row for power 7 starts 1, 7, 21, 35: <m>1 + 7(-3x) + 21(-3x)^2 + 35(-3x)^3 = 1 - 21x + 189x^2 - 945x^3</m>.</p></solution>
+                <statement><p>Find the first four terms of <m>(1 - 3y)^7</m> in ascending powers of <m>y</m>.</p></statement>
+                <answer><p><m>1 - 21y + 189y^2 - 945y^3</m></p></answer>
+                <solution>
+                    <p>The row for power <m>7</m> starts <m>1, 7, 21, 35</m>. Put <m>a = 1</m> and <m>b = -3y</m>:
+                        <md>
+                            <mrow>(1 - 3y)^7 \amp = 1 + 7(-3y) + 21(-3y)^2 + 35(-3y)^3 + \cdots</mrow>
+                            <mrow>\amp = 1 + 7(-3y) + 21(9y^2) + 35(-27y^3) + \cdots</mrow>
+                            <mrow>\amp = 1 - 21y + 189y^2 - 945y^3 + \cdots</mrow>
+                        </md>
+                    </p>
+                    <p>The first four terms are <m>1 - 21y + 189y^2 - 945y^3</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-sum-of-row-10">
-                <statement><p>Add the numbers in the row for power 10. Explain your answer by putting <m>a = b = 1</m> in <m>(a + b)^{10}</m>.</p></statement>
+                <statement><p>Add the numbers in the row for power <m>10</m>. Explain your answer by putting <m>a = b = 1</m> in <m>(a + b)^{10}</m>.</p></statement>
                 <answer><p><m>1024 = 2^{10}</m></p></answer>
-                <solution><p><m>1 + 10 + 45 + 120 + 210 + 252 + 210 + 120 + 45 + 10 + 1 = 1024</m>. With <m>a = b = 1</m> every term of the expansion is just its coefficient, so the sum of the row is <m>(1 + 1)^{10} = 2^{10} = 1024</m>.</p></solution>
+                <solution>
+                    <p>Using symmetry to add the row for power <m>10</m>:
+                        <md>
+                            <mrow>\text{Sum} \amp = 1 + 10 + 45 + 120 + 210 + 252 + 210 + 120 + 45 + 10 + 1</mrow>
+                            <mrow>\amp = 2(1 + 10 + 45 + 120 + 210) + 252</mrow>
+                            <mrow>\amp = 2(386) + 252</mrow>
+                            <mrow>\amp = 772 + 252 = 1024</mrow>
+                        </md>
+                    </p>
+                    <p>When <m>a = 1</m> and <m>b = 1</m>, every product <m>a^{10-r}b^r</m> equals <m>1</m>, so each term reduces to its coefficient. Therefore, the sum of the row equals:
+                        <md>
+                            <mrow>(1 + 1)^{10} = 2^{10} = 1024</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-which-row-starts-1-9">
-                <statement><p>A row of Pascal's triangle starts 1, 9, ... Which power is it the row for, and what is its third number?</p></statement>
-                <answer><p>Power 9; <m>36</m></p></answer>
-                <solution><p>The second number of the row for power <m>n</m> is <m>n</m>, so this is the row for power 9. Its third number is <m>8 + 28 = 36</m>, from the row for power 8.</p></solution>
+                <statement><p>A row of Pascal's triangle starts <m>1, 9, \ldots</m> Which power is it the row for, and what is its third number?</p></statement>
+                <answer><p>Power <m>9</m>; <m>36</m></p></answer>
+                <solution>
+                    <p>For any power <m>n \ge 1</m>, the second number in its row is <m>n</m>. Because the row starts <m>1, 9, \ldots</m>, it is the row for power <m>9</m>.</p>
+                    <p>The third number in row <m>9</m> is the sum of the second and third numbers in the row for power <m>8</m> (<m>1, 8, 28, \ldots</m>):
+                        <md>
+                            <mrow>8 + 28 = 36</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-hockey-stick-pattern">
                 <title>Challenge: A Hockey Stick</title>
                 <statement><p>Work out <m>1 + 3 + 6 + 10 + 15</m>. Where does the answer appear in the triangle?</p></statement>
-                <hint><p>Look one row below the last number, on the other side of the slanting line.</p></hint>
-                <answer><p><m>35</m>, in the row for power 7</p></answer>
-                <solution><p><m>1 + 3 + 6 + 10 + 15 = 35</m>. The numbers lie on the third slanting line, ending at 15 in the row for power 6; one row below, and one place inwards, is 35 in the row for power 7. The shape of the numbers used looks like a hockey stick.</p></solution>
+                <hint><p>Look one row below the last number, one place inwards towards the centre.</p></hint>
+                <answer><p><m>35</m>, in the row for power <m>7</m></p></answer>
+                <solution>
+                    <p>Add the terms:
+                        <md>
+                            <mrow>1 + 3 + 6 + 10 + 15 = 35</mrow>
+                        </md>
+                    </p>
+                    <p>These numbers lie along the third slanting line (counting inwards from an edge of <m>1</m>s), starting at <m>1</m> in the row for power <m>2</m> and ending at <m>15</m> in the row for power <m>6</m>.</p>
+                    <p>Looking one row below <m>15</m> and one place inwards towards the centre gives <m>35</m> in the row for power <m>7</m> (the fourth entry in that row). Together, the added numbers and their sum form the shape of a hockey stick.</p>
+                </solution>
             </exercise>
         </exercises>
 
@@ -375,21 +446,22 @@
             <title>Hunting for One Term</title>
             <statement>
                 <p>
+                    Work in your group.
                     <ol marker="(a)">
                         <li>
-                            <p>Write the first four terms of <m>(1 + 3x)^6</m> in ascending powers of <m>x</m>.</p>
+                            <p>Write the first four terms of <m>(1 + 3x)^6</m> in ascending powers of <m>x</m>, keeping brackets round <m>3x</m>.</p>
                             <solution component="lesson-plan"><p><m>1 + 18x + 135x^2 + 540x^3</m>.</p></solution>
                         </li>
                         <li>
-                            <p>Which three numbers multiply to give the coefficient 540?</p>
+                            <p>Look at the term <m>540x^3</m>. Which three numbers multiply to give its coefficient <m>540</m>?</p>
                             <solution component="lesson-plan"><p><m>20</m> (number 3 of the row for power 6, counting from 0), <m>1^3 = 1</m> and <m>3^3 = 27</m>: <m>20 \times 1 \times 27 = 540</m>.</p></solution>
                         </li>
                         <li>
-                            <p>Without writing the whole expansion, find the coefficient of <m>x^4</m> in <m>(1 + 3x)^6</m>.</p>
+                            <p>Using a three-number product like the one in (b), find the coefficient of <m>x^4</m> in <m>(1 + 3x)^6</m> without writing out the whole expansion.</p>
                             <solution component="lesson-plan"><p><m>15 \times 1 \times 3^4 = 1215</m>.</p></solution>
                         </li>
                         <li>
-                            <p>Find the coefficient of <m>x^2</m> in <m>(2 + 3x)^5</m>.</p>
+                            <p>Find the coefficient of <m>x^2</m> in <m>(2 + 3x)^5</m> the same way.</p>
                             <solution component="lesson-plan"><p><m>10 \times 2^3 \times 3^2 = 720</m>.</p></solution>
                         </li>
                     </ol>
@@ -418,23 +490,26 @@
         <insight xml:id="insight-the-term-in-x-to-the-r">
             <title>The Term in <m>x^r</m></title>
             <p>
-                In the expansion of <m>(a + bx)^n</m>, the term in <m>x^r</m> takes number <m>r</m> of the row for power <m>n</m> (counting from 0), the first term to the power <m>n - r</m> and the second term to the power <m>r</m>:
+                In the expansion of <m>(a + bx)^n</m>, the term in <m>x^r</m> takes number <m>r</m> of the row for power <m>n</m> (counting from <m>0</m>, so position <m>0</m> is the first <m>1</m>), the first term to the power <m>n - r</m>, and the second term to the power <m>r</m>:
                 <md>\text{term in } x^r = (\text{number } r \text{ of the row}) \times a^{n-r} \times (bx)^r</md>
-                Its coefficient is that number <m>\times\, a^{n-r} \times b^r</m>. The term in <m>x^r</m> is the <m>(r + 1)</m>th term, because the first term is the term in <m>x^0</m>.
+                Its coefficient is <m>(\text{number } r \text{ of the row}) \times a^{n-r} \times b^r</m>. The term in <m>x^r</m> is the <m>(r + 1)</m>th term, because the first term is the term in <m>x^0</m>.
+            </p>
+            <p>
+                More generally, for any binomial <m>(p + q)^n</m>, the term using number <m>r</m> of the row (counting from <m>0</m>) is <m>(\text{number } r \text{ of the row}) \times p^{n-r} \times q^r</m>. Always check which term carries <m>x</m> and keep any minus sign inside the brackets with its term.
             </p>
         </insight>
 
         <note xml:id="note-pascals-triangle-and-ncr">
             <title>Pascal's Triangle and <m>{}_nC_r</m></title>
             <p>
-                In Grade 11 you met <m>{}_nC_r</m>, the number of ways of choosing <m>r</m> objects from <m>n</m> (also written <m>\binom{n}{r}</m>). Number <m>r</m> of the row for power <m>n</m> is exactly <m>{}_nC_r</m>: for example <m>{}_{10}C_4 = 210</m>, the fifth number in the row for power 10. The <c>nCr</c> key on a calculator gives it. Use whichever you prefer.
+                In Grade 11 you met <m>{}_nC_r</m>, the number of ways of choosing <m>r</m> objects from <m>n</m> (also written <m>\binom{n}{r}</m>). Number <m>r</m> of the row for power <m>n</m> (counting from <m>0</m>) is exactly <m>{}_nC_r</m>: for example, <m>{}_{10}C_4 = 210</m>, the fifth number in the row for power <m>10</m> (and by symmetry, <m>{}_{10}C_6 = 210</m> too). The <c>nCr</c> key on a calculator gives it directly. Use whichever method you prefer.
             </p>
         </note>
 
         <warning xml:id="warning-term-or-coefficient">
             <title>Term or Coefficient?</title>
             <p>
-                The term in <m>x^3</m> in the expansion of <m>(1 + 2x)^7</m> is <m>280x^3</m>; its coefficient is <m>280</m>. The term in <m>x^3</m> is the fourth term, not the third.
+                The term in <m>x^3</m> in the expansion of <m>(1 + 2x)^7</m> is <m>280x^3</m>; its coefficient is <m>280</m>. The term in <m>x^3</m> is the fourth term, not the third. Always keep the sign with a coefficient: if a term is <m>-1792x^5</m>, its coefficient is <m>-1792</m>, not <m>1792</m>.
             </p>
         </warning>
 
@@ -444,7 +519,7 @@
             <title>The Coefficient of <m>x^3</m> in <m>(1 + 2x)^7</m></title>
             <statement><p>Find the coefficient of <m>x^3</m> in the expansion of <m>(1 + 2x)^7</m>.</p></statement>
             <solution>
-                <p>The row for power 7 is 1, 7, 21, 35, 35, 21, 7, 1; number 3 (counting from 0) is <m>35</m>. The term is <m>35 \times 1^4 \times (2x)^3 = 35 \times 8x^3 = 280x^3</m>, so the coefficient is <m>280</m>.</p>
+                <p>The row for power <m>7</m> is <m>1, 7, 21, 35, 35, 21, 7, 1</m>; number <m>3</m> (counting from <m>0</m>) is <m>35</m>. The term is <m>35 \times 1^4 \times (2x)^3 = 35 \times 1 \times 8x^3 = 280x^3</m>, so the coefficient is <m>280</m>.</p>
             </solution>
         </example>
 
@@ -452,7 +527,7 @@
             <title>The Coefficient of <m>x^4</m> in <m>(3 - x)^6</m></title>
             <statement><p>Find the coefficient of <m>x^4</m> in the expansion of <m>(3 - x)^6</m>.</p></statement>
             <solution>
-                <p>Number 4 of the row for power 6 is <m>15</m>. The term is <m>15 \times 3^2 \times (-x)^4 = 15 \times 9 \times x^4 = 135x^4</m>, so the coefficient is <m>135</m>. An even power of <m>-1</m> is <m>+1</m>.</p>
+                <p>Number <m>4</m> of the row for power <m>6</m> (counting from <m>0</m>) is <m>15</m>. The term is <m>15 \times 3^2 \times (-x)^4 = 15 \times 9 \times x^4 = 135x^4</m>, so the coefficient is <m>135</m>. Because the exponent <m>4</m> is even, <m>(-1)^4 = +1</m>.</p>
             </solution>
         </example>
 
@@ -460,7 +535,7 @@
             <title>Finding <m>k</m></title>
             <statement><p>The coefficient of <m>x^2</m> in the expansion of <m>(1 + kx)^6</m> is <m>135</m>, and <m>k</m> is positive. Find <m>k</m>.</p></statement>
             <solution>
-                <p>Number 2 of the row for power 6 is <m>15</m>, so the term in <m>x^2</m> is <m>15(kx)^2 = 15k^2x^2</m>. Then <m>15k^2 = 135</m>, <m>k^2 = 9</m> and <m>k = 3</m>. (<m>k = -3</m> also gives <m>135</m>, but <m>k</m> is positive.)</p>
+                <p>Number <m>2</m> of the row for power <m>6</m> is <m>15</m>, so the term in <m>x^2</m> is <m>15 \times 1^4 \times (kx)^2 = 15k^2x^2</m>. Setting the coefficient equal to <m>135</m> gives <m>15k^2 = 135</m>, so <m>k^2 = 9</m> and <m>k = \pm 3</m>. Since <m>k</m> is positive, <m>k = 3</m>.</p>
             </solution>
         </example>
 
@@ -468,7 +543,7 @@
             <title>When <m>x</m> Comes First</title>
             <statement><p>Find the coefficient of <m>x^5</m> in the expansion of <m>(2x - 1)^8</m>.</p></statement>
             <solution>
-                <p>Here the first term is <m>2x</m>, so the power of <m>x</m> is the power of <m>2x</m>. The term in <m>x^5</m> has <m>(2x)^5</m> and therefore <m>(-1)^3</m>, and uses number 3 of the row for power 8, which is <m>56</m>:
+                <p>Here the first term is <m>2x</m>, so the power of <m>x</m> is the power of <m>2x</m>. The term in <m>x^5</m> has <m>(2x)^5</m> and therefore <m>(-1)^3</m>, and uses number <m>3</m> of the row for power <m>8</m> (or number <m>5</m> by symmetry), which is <m>56</m>:
                     <md>56 \times (2x)^5 \times (-1)^3 = 56 \times 32x^5 \times (-1) = -1792x^5</md>
                 The coefficient is <m>-1792</m>.</p>
             </solution>
@@ -495,43 +570,139 @@
             <exercise xml:id="ex-coefficient-of-x3-in-1-plus-x-to-the-ninth">
                 <statement><p>Find the coefficient of <m>x^3</m> in the expansion of <m>(1 + x)^9</m>.</p></statement>
                 <answer><p><m>84</m></p></answer>
+                <solution>
+                    <p>The row for power <m>9</m> is <m>1, 9, 36, 84, 126, 126, 84, 36, 9, 1</m>; number <m>3</m> (counting from <m>0</m>) is <m>84</m>.</p>
+                    <p>Find the term in <m>x^3</m>:
+                        <md>
+                            <mrow>\text{Term in } x^3 \amp = 84 \times 1^6 \times x^3</mrow>
+                            <mrow>\amp = 84x^3</mrow>
+                        </md>
+                    </p>
+                    <p>So the coefficient of <m>x^3</m> is <m>84</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-coefficient-of-x2-in-1-minus-4x-to-the-ninth">
-                <statement><p>Find the coefficient of <m>x^2</m> in the expansion of <m>(1 - 4x)^9</m>.</p></statement>
+                <statement><p>Find the coefficient of <m>t^2</m> in the expansion of <m>(1 - 4t)^9</m>.</p></statement>
                 <answer><p><m>576</m></p></answer>
-                <solution><p><m>36 \times (-4)^2 = 36 \times 16 = 576</m>.</p></solution>
+                <solution>
+                    <p>Number <m>2</m> of the row for power <m>9</m> (counting from <m>0</m>) is <m>36</m>.</p>
+                    <p>Find the term in <m>t^2</m>:
+                        <md>
+                            <mrow>\text{Term in } t^2 \amp = 36 \times 1^7 \times (-4t)^2</mrow>
+                            <mrow>\amp = 36 \times 1 \times 16t^2</mrow>
+                            <mrow>\amp = 576t^2</mrow>
+                        </md>
+                    </p>
+                    <p>So the coefficient of <m>t^2</m> is <m>576</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-coefficient-of-x5-in-2-plus-x-to-the-eighth">
-                <statement><p>Find the coefficient of <m>x^5</m> in the expansion of <m>(2 + x)^8</m>.</p></statement>
+                <statement><p>Find the coefficient of <m>m^5</m> in the expansion of <m>(2 + m)^8</m>.</p></statement>
                 <answer><p><m>448</m></p></answer>
-                <solution><p><m>56 \times 2^3 = 448</m>.</p></solution>
+                <solution>
+                    <p>The row for power <m>8</m> is <m>1, 8, 28, 56, 70, 56, 28, 8, 1</m>; number <m>5</m> (counting from <m>0</m>) is <m>56</m>.</p>
+                    <p>Find the term in <m>m^5</m>:
+                        <md>
+                            <mrow>\text{Term in } m^5 \amp = 56 \times 2^{8-5} \times m^5</mrow>
+                            <mrow>\amp = 56 \times 2^3 \times m^5</mrow>
+                            <mrow>\amp = 56 \times 8m^5</mrow>
+                            <mrow>\amp = 448m^5</mrow>
+                        </md>
+                    </p>
+                    <p>So the coefficient of <m>m^5</m> is <m>448</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-coefficient-of-x3-in-3-minus-2x-to-the-sixth">
-                <statement><p>Find the coefficient of <m>x^3</m> in the expansion of <m>(3 - 2x)^6</m>.</p></statement>
+                <statement><p>Find the coefficient of <m>y^3</m> in the expansion of <m>(3 - 2y)^6</m>.</p></statement>
                 <answer><p><m>-4320</m></p></answer>
-                <solution><p><m>20 \times 3^3 \times (-2)^3 = 20 \times 27 \times (-8) = -4320</m>.</p></solution>
+                <solution>
+                    <p>Number <m>3</m> of the row for power <m>6</m> (counting from <m>0</m>) is <m>20</m>.</p>
+                    <p>Find the term in <m>y^3</m>:
+                        <md>
+                            <mrow>\text{Term in } y^3 \amp = 20 \times 3^{6-3} \times (-2y)^3</mrow>
+                            <mrow>\amp = 20 \times 27 \times (-8y^3)</mrow>
+                            <mrow>\amp = 540 \times (-8y^3)</mrow>
+                            <mrow>\amp = -4320y^3</mrow>
+                        </md>
+                    </p>
+                    <p>So the coefficient of <m>y^3</m> is <m>-4320</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-routes-on-a-street-grid">
-                <statement><p>A boda boda rider in Eldoret goes from the stage to a shop that is 6 blocks east and 4 blocks north, always riding east or north. Each route is 10 blocks long, and choosing which 4 of the 10 blocks go north fixes the route, so the number of routes is a number in the row for power 10. Which number is it, and how many routes are there?</p></statement>
-                <answer><p>Number 4 (or number 6) of the row for power 10; <m>210</m> routes</p></answer>
-                <solution><p>Number 4 of the row for power 10, counting from 0, is <m>210</m> (and so is number 6). There are <m>210</m> routes.</p></solution>
+                <statement><p>A <em>boda boda</em> rider in Eldoret goes from the stage to a shop that is <m>6</m> blocks east and <m>4</m> blocks north, always riding east or north. Each route is <m>10</m> blocks long, and choosing which <m>4</m> of the <m>10</m> blocks go north fixes the route, so the number of routes is a number in the row for power <m>10</m>. Which number is it, and how many routes are there?</p></statement>
+                <answer><p>Number <m>4</m> (or number <m>6</m>) of the row for power <m>10</m>; <m>210</m> routes</p></answer>
+                <solution>
+                    <p>Each route chooses <m>E</m> (east) or <m>N</m> (north) for each of the <m>10</m> blocks, with <m>6</m> east and <m>4</m> north—just like picking <m>E^6N^4</m> from <m>(E + N)^{10}</m>.</p>
+                    <p>Counting from <m>0</m> in the row for power <m>10</m> (<m>1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1</m>), number <m>4</m> (choosing <m>4</m> north blocks, <m>{}_{10}C_4</m>) is <m>210</m>. By symmetry, number <m>6</m> (choosing <m>6</m> east blocks, <m>{}_{10}C_6</m>) is also <m>210</m>.</p>
+                    <p>Therefore, there are <m>210</m> different routes.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-find-k-from-the-x3-coefficient">
                 <statement><p>The coefficient of <m>x^3</m> in the expansion of <m>(1 + kx)^7</m> is <m>280</m>. Find <m>k</m>.</p></statement>
                 <answer><p><m>k = 2</m></p></answer>
-                <solution><p><m>35k^3 = 280</m>, so <m>k^3 = 8</m> and <m>k = 2</m>.</p></solution>
+                <solution>
+                    <p>Number <m>3</m> of the row for power <m>7</m> (counting from <m>0</m>) is <m>35</m>. Write the term in <m>x^3</m>:
+                        <md>
+                            <mrow>\text{Term in } x^3 \amp = 35 \times 1^4 \times (kx)^3</mrow>
+                            <mrow>\amp = 35k^3x^3</mrow>
+                        </md>
+                    </p>
+                    <p>Set its coefficient equal to <m>280</m> and solve for <m>k</m>:
+                        <md>
+                            <mrow>35k^3 \amp = 280</mrow>
+                            <mrow>k^3 \amp = \dfrac{280}{35} = 8</mrow>
+                            <mrow>k \amp = 2</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-find-n-from-the-x-coefficient">
                 <statement><p>The coefficient of <m>x</m> in the expansion of <m>(1 + 2x)^n</m> is <m>16</m>. Find <m>n</m>, and then the coefficient of <m>x^2</m>.</p></statement>
                 <answer><p><m>n = 8</m>; <m>112</m></p></answer>
-                <solution><p>The term in <m>x</m> is <m>n(2x) = 2nx</m>, so <m>2n = 16</m> and <m>n = 8</m>. The term in <m>x^2</m> is <m>28(2x)^2 = 112x^2</m>.</p></solution>
+                <solution>
+                    <p>Number <m>1</m> of the row for power <m>n</m> is <m>n</m>. Write the term in <m>x</m> and solve for <m>n</m>:
+                        <md>
+                            <mrow>\text{Term in } x \amp = n \times 1^{n-1} \times (2x) = 2nx</mrow>
+                            <mrow>2n \amp = 16</mrow>
+                            <mrow>n \amp = 8</mrow>
+                        </md>
+                    </p>
+                    <p>Now use number <m>2</m> of the row for power <m>8</m>, which is <m>28</m>, to find the term in <m>x^2</m>:
+                        <md>
+                            <mrow>\text{Term in } x^2 \amp = 28 \times 1^6 \times (2x)^2</mrow>
+                            <mrow>\amp = 28 \times 4x^2</mrow>
+                            <mrow>\amp = 112x^2</mrow>
+                        </md>
+                    </p>
+                    <p>Therefore, <m>n = 8</m>, and the coefficient of <m>x^2</m> is <m>112</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-constant-term-of-x-plus-2-over-x">
                 <title>Challenge: The Middle Term</title>
-                <statement><p>Find the term that does not contain <m>x</m> in the expansion of <m>\left(x + \dfrac{2}{x}\right)^6</m>.</p></statement>
+                <statement><p>For <m>x \ne 0</m>, find the term that does not contain <m>x</m> in the expansion of <m>\left(x + \dfrac{2}{x}\right)^6</m>.</p></statement>
                 <hint><p>The powers of <m>x</m> in the terms are <m>6, 4, 2, 0, \ldots</m></p></hint>
                 <answer><p><m>160</m></p></answer>
-                <solution><p>The term without <m>x</m> is number 3 of the row for power 6: <m>20 \times x^3 \times \left(\dfrac{2}{x}\right)^3 = 20 \times 8 = 160</m>.</p></solution>
+                <solution>
+                    <p>Using number <m>r</m> of the row for power <m>6</m>, the general term contains:
+                        <md>
+                            <mrow>x^{6-r} \times \left(\dfrac{1}{x}\right)^r = x^{6-2r}</mrow>
+                        </md>
+                    </p>
+                    <p>For the term to have no <m>x</m>, the power must be <m>0</m>:
+                        <md>
+                            <mrow>6 - 2r \amp = 0</mrow>
+                            <mrow>r \amp = 3</mrow>
+                        </md>
+                    </p>
+                    <p>Number <m>3</m> of the row for power <m>6</m> (counting from <m>0</m>) is <m>20</m>. Compute the term:
+                        <md>
+                            <mrow>\text{Middle term} \amp = 20 \times x^3 \times \left(\dfrac{2}{x}\right)^3</mrow>
+                            <mrow>\amp = 20 \times x^3 \times \dfrac{8}{x^3}</mrow>
+                            <mrow>\amp = 20 \times 8</mrow>
+                            <mrow>\amp = 160</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
         </exercises>
 

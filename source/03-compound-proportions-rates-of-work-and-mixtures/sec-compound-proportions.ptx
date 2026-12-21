@@ -123,10 +123,10 @@
 
         <insight xml:id="insight-direct-and-inverse-proportion">
             <title>Direct and Inverse Proportion</title>
-            <p><m>y</m> is <term>directly proportional</term> to <m>x</m> when <m>y \div x</m> is the same for every pair, so <m>y = kx</m>: doubling <m>x</m> doubles <m>y</m>. The ratio stays the same.</p>
-            <p><m>y</m> is <term>inversely proportional</term> to <m>x</m> when <m>x \times y</m> is the same for every pair, so <m>xy = k</m>: doubling <m>x</m> halves <m>y</m>. The product stays the same. Inverse proportion is also called <term>indirect proportion</term>; in this book the two names mean the same thing.</p>
-            <p>A relation can be <em>neither</em>: a fixed amount added on (a hire charge plus a rate per kilometre), or a quantity that falls but not inversely (water left in a tank).</p>
-            <p>The <term>unitary method</term> works out the value for one unit first, then builds up: for direct proportion divide then multiply; for inverse proportion multiply then divide.</p>
+            <p><m>y</m> is <term>directly proportional</term> to <m>x</m> when <m>y \div x</m> is the same constant <m>k</m> for every pair (with <m>x \neq 0</m>), so <m>y = kx</m>: doubling <m>x</m> doubles <m>y</m>, and the graph is a straight line through <m>(0, 0)</m>. The ratio stays the same.</p>
+            <p><m>y</m> is <term>inversely proportional</term> to <m>x</m> when <m>x \times y</m> is the same non-zero constant <m>k</m> for every pair, so <m>xy = k</m>: doubling <m>x</m> halves <m>y</m>. The product stays the same. Inverse proportion is also called <term>indirect proportion</term>; in this book the two names mean the same thing.</p>
+            <p>A relation can be <em>neither</em>: for example, a fixed charge added on (a hire charge plus a rate per kilometre), or a quantity that falls at a steady step rather than inversely (water left in a tank).</p>
+            <p>The <term>unitary method</term> finds the value for <m>1</m> unit first, then builds up to the new number of units: for direct proportion, <em>divide</em> to reach <m>1</m> unit and then <em>multiply</em>; for inverse proportion, <em>multiply</em> to reach <m>1</m> unit and then <em>divide</em>.</p>
         </insight>
 
         <figure xml:id="fig-proportion-graphs">
@@ -164,8 +164,14 @@
                 <p><m>6</m> iron sheets cost Ksh <m>5100</m>. Find the cost of <m>14</m> sheets.</p>
             </statement>
             <solution>
-                <p>More sheets cost more: direct proportion.</p>
-                <p><m>6</m> sheets cost Ksh <m>5100</m>.</p><p>1 sheet costs <m>5100 \div 6 = 850</m>, Ksh <m>850</m>.</p><p><m>14</m> sheets cost <m>14 \times 850 = 11\,900</m>, Ksh <m>11\,900</m>.</p>
+                <p>More sheets cost more, so this is direct proportion. Find the cost of <m>1</m> sheet first, then multiply by <m>14</m>:
+                    <md>
+                        <mrow>6 \text{ sheets} \amp = \text{Ksh } 5100</mrow>
+                        <mrow>1 \text{ sheet} \amp = 5100 \div 6 = \text{Ksh } 850</mrow>
+                        <mrow>14 \text{ sheets} \amp = 14 \times 850 = \text{Ksh } 11\,900</mrow>
+                    </md>
+                </p>
+                <p>Check: <m>11\,900 \div 14 = \text{Ksh } 850</m> per sheet.</p>
             </solution>
         </example>
 
@@ -175,8 +181,14 @@
                 <p><m>12</m> learners clear the school compound in <m>5</m> hours. How long would <m>20</m> learners take, working at the same rate?</p>
             </statement>
             <solution>
-                <p>More learners take less time: inverse proportion.</p>
-                <p><m>12</m> learners take <m>5</m> hours.</p><p>1 learner would take <m>12 \times 5 = 60</m> hours: the job is <m>60</m> learner-hours.</p><p><m>20</m> learners take <m>60 \div 20 = 3</m> hours.</p>
+                <p>More learners take less time, so this is inverse proportion. Find the time for <m>1</m> learner first (the total job size in learner-hours), then divide by <m>20</m>:
+                    <md>
+                        <mrow>12 \text{ learners} \amp : 5 \text{ hours}</mrow>
+                        <mrow>1 \text{ learner} \amp : 12 \times 5 = 60 \text{ hours (so the job is } 60 \text{ learner-hours)}</mrow>
+                        <mrow>20 \text{ learners} \amp : 60 \div 20 = 3 \text{ hours}</mrow>
+                    </md>
+                </p>
+                <p>Check: <m>20 \times 3 = 60</m> learner-hours.</p>
             </solution>
         </example>
 
@@ -189,9 +201,21 @@
                 <p>(c) Days <m>x</m> and litres left in a tank <m>y</m>: <m>(0, 5000)</m>, <m>(1, 4600)</m>, <m>(2, 4200)</m>, <m>(3, 3800)</m>.</p>
             </statement>
             <solution>
-                <p>(a) <m>x \times y = 48</m> every time: inverse proportion.</p>
-                <p>(b) <m>y \div x = 150</m> every time: direct proportion.</p>
-                <p>(c) <m>y</m> falls as <m>x</m> rises, but the products <m>4600</m>, <m>8400</m>, <m>11\,400</m> change: neither. Falling is not enough for inverse proportion.</p>
+                <p>(a) Test the products <m>x \times y</m>:</p>
+                    <p>
+                        <md>
+                            <mrow>2 \times 24 = 48, \quad 3 \times 16 = 48, \quad 4 \times 12 = 48, \quad 6 \times 8 = 48</mrow>
+                        </md>
+                    </p>
+                <p>The product stays fixed at <m>48</m>, so this is <em>inverse proportion</em>.</p>
+                <p>(b) Test the ratios <m>y \div x</m>:</p>
+                    <p>
+                        <md>
+                            <mrow>150 \div 1 = 150, \quad 300 \div 2 = 150, \quad 450 \div 3 = 150, \quad 750 \div 5 = 150</mrow>
+                        </md>
+                    </p>
+                <p>The ratio stays fixed at <m>150</m>, so this is <em>direct proportion</em>.</p>
+                <p>(c) At <m>x = 0</m>, <m>y = 5000 \neq 0</m>, so it cannot be direct proportion (and for <m>x = 1, 2, 3</m>, the ratios <m>y \div x</m> are <m>4600</m>, <m>2100</m> and about <m>1266.7</m>). Testing the products <m>x \times y</m> gives <m>0</m>, <m>4600</m>, <m>8400</m> and <m>11\,400</m>, which also change. So this is <em>neither</em>: falling as <m>x</m> rises is not enough for inverse proportion.</p>
             </solution>
         </example>
 
@@ -214,17 +238,38 @@
             <exercise xml:id="ex-sugar-13kg">
                 <statement><p><m>8\,\text{kg}</m> of sugar cost Ksh <m>1160</m>. Find the cost of <m>13\,\text{kg}</m>.</p></statement>
                 <answer><p>Ksh <m>1885</m></p></answer>
-                <solution><p>1 kg costs <m>1160 \div 8 = 145</m>, so <m>13\,\text{kg}</m> cost <m>13 \times 145 = 1885</m>.</p></solution>
+                <solution>
+                    <p>More sugar costs more (direct proportion). Find the cost of <m>1\,\text{kg}</m> first:
+                        <md>
+                            <mrow>\text{Cost of } 1\,\text{kg} \amp = 1160 \div 8 = \text{Ksh } 145</mrow>
+                            <mrow>\text{Cost of } 13\,\text{kg} \amp = 13 \times 145 = \text{Ksh } 1885</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-buses-and-trips">
                 <statement><p><m>4</m> buses each make <m>9</m> trips to take learners to a sports day. How many trips would each of <m>6</m> buses make?</p></statement>
                 <answer><p><m>6</m> trips</p></answer>
-                <solution><p>The job is <m>4 \times 9 = 36</m> bus-trips, so each of <m>6</m> buses makes <m>36 \div 6 = 6</m>.</p></solution>
+                <solution>
+                    <p>More buses mean fewer trips per bus (inverse proportion). Find the total bus-trips first:
+                        <md>
+                            <mrow>\text{Total bus-trips} \amp = 4 \times 9 = 36</mrow>
+                            <mrow>\text{Trips per bus for } 6 \text{ buses} \amp = 36 \div 6 = 6 \text{ trips}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-feed-for-cows">
                 <statement><p>A store of feed lasts <m>30</m> cows for <m>14</m> days. How long would it last <m>35</m> cows?</p></statement>
                 <answer><p><m>12</m> days</p></answer>
-                <solution><p><m>30 \times 14 = 420</m> cow-days, and <m>420 \div 35 = 12</m>.</p></solution>
+                <solution>
+                    <p>More cows finish the same feed sooner (inverse proportion). Find the total feed in cow-days:
+                        <md>
+                            <mrow>\text{Total feed} \amp = 30 \times 14 = 420 \text{ cow-days}</mrow>
+                            <mrow>\text{Days for } 35 \text{ cows} \amp = 420 \div 35 = 12 \text{ days}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-which-kind-of-table">
                 <statement><p>Say whether each table shows direct proportion, inverse proportion or neither.</p>
@@ -232,17 +277,53 @@
                     <p>(b) <m>x</m>: <m>3, 6, 9, 12</m>; <m>y</m>: <m>21, 42, 63, 84</m>.</p>
                     <p>(c) <m>x</m>: <m>1, 2, 3, 4</m>; <m>y</m>: <m>55, 60, 65, 70</m>.</p></statement>
                 <answer><p>(a) inverse (<m>xy = 84</m>) (b) direct (<m>y = 7x</m>) (c) neither</p></answer>
+                <solution>
+                    <p>(a) Test the products <m>x \times y</m>:
+                        <md>
+                            <mrow>2 \times 42 = 84, \quad 4 \times 21 = 84, \quad 6 \times 14 = 84, \quad 7 \times 12 = 84</mrow>
+                        </md>
+                    The product is constant, so this is <em>inverse proportion</em> (<m>xy = 84</m>).</p>
+                    <p>(b) Test the ratios <m>y \div x</m>:
+                        <md>
+                            <mrow>21 \div 3 = 7, \quad 42 \div 6 = 7, \quad 63 \div 9 = 7, \quad 84 \div 12 = 7</mrow>
+                        </md>
+                    The ratio is constant, so this is <em>direct proportion</em> (<m>y = 7x</m>).</p>
+                    <p>(c) Test both the ratios and the products:
+                        <md>
+                            <mrow>y \div x \amp : 55, \; 30, \; 21.7\text{ (approx.)}, \; 17.5</mrow>
+                            <mrow>x \times y \amp : 55, \; 120, \; 195, \; 280</mrow>
+                        </md>
+                    Neither stays constant (here <m>y = 50 + 5x</m>, which includes a fixed amount of <m>50</m>), so this is <em>neither</em>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-tank-for-learners">
                 <statement><p>A school's water tank lasts <m>600</m> learners <m>8</m> days. <m>200</m> more learners join the school. How long does the tank last now?</p></statement>
                 <answer><p><m>6</m> days</p></answer>
-                <solution><p><m>600 \times 8 = 4800</m> learner-days, and <m>4800 \div 800 = 6</m>.</p></solution>
+                <solution>
+                    <p>First find the new number of learners:
+                        <md>
+                            <mrow>600 + 200 = 800 \text{ learners}</mrow>
+                        </md>
+                    More learners use up the tank faster (inverse proportion). Find the water supply in learner-days:
+                        <md>
+                            <mrow>\text{Total supply} \amp = 600 \times 8 = 4800 \text{ learner-days}</mrow>
+                            <mrow>\text{Days for } 800 \text{ learners} \amp = 4800 \div 800 = 6 \text{ days}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-falling-is-not-inverse">
                 <title>Challenge: Falling Is Not Enough</title>
                 <statement><p>Explain why <q><m>y</m> goes down when <m>x</m> goes up</q> does not prove inverse proportion, and give a table that shows it.</p></statement>
                 <answer><p>For example <m>y = 20 - x</m>: <m>x = 1, 2, 4, 5</m> give <m>y = 19, 18, 16, 15</m>, with products <m>19, 36, 64, 75</m>.</p></answer>
-                <solution><p>Inverse proportion needs <m>x \times y</m> to stay the same. In the table above <m>y</m> falls as <m>x</m> rises, but the products change, so it is not inverse proportion.</p></solution>
+                <solution>
+                    <p>Inverse proportion requires the product <m>x \times y</m> to stay exactly the same for every pair (so doubling <m>x</m> must halve <m>y</m>). Many decreasing relations do not do this.</p>
+                    <p>For example, using <m>y = 20 - x</m> with <m>x = 1, 2, 4, 5</m> gives <m>y = 19, 18, 16, 15</m>. Checking the products:
+                        <md>
+                            <mrow>1 \times 19 = 19, \quad 2 \times 18 = 36, \quad 4 \times 16 = 64, \quad 5 \times 15 = 75</mrow>
+                        </md>
+                    Even though <m>y</m> decreases as <m>x</m> increases, the products are not constant (and doubling <m>x</m> from <m>1</m> to <m>2</m> changes <m>y</m> from <m>19</m> to <m>18</m>, not <m>9.5</m>), so it is not inverse proportion.</p>
+                </solution>
             </exercise>
         </exercises>
 
@@ -287,7 +368,7 @@
         <activity xml:id="act-digging-the-school-shamba">
             <title>Digging the School Shamba</title>
             <statement>
-                <p><m>4</m> learners dig <m>60\,\text{m}^2</m> of the school shamba in <m>3</m> days. Everyone digs at the same rate.</p>
+                <p><m>4</m> learners dig <m>60\,\text{m}^2</m> of the school <em>shamba</em> in <m>3</m> days. Everyone digs at the same rate.</p>
                 <p>
                     <ol marker="(a)">
                         <li>
@@ -331,8 +412,12 @@
 
         <insight xml:id="insight-compound-proportion">
             <title>Compound Proportion</title>
-            <p>In <term>compound proportion</term> three or more quantities change together, such as workers, hours a day and days. The size of a job can be measured in <term>worker-hours</term>: workers <m>\times</m> hours a day <m>\times</m> days.</p>
-            <p>By the unitary method, reduce to one unit of each changing quantity, one line per step, then build up. Change one quantity at a time and ask whether the answer gets bigger or smaller.</p>
+            <p>In <term>compound proportion</term>, three or more quantities change together, such as workers, hours a day and days. Assuming everyone works at the same steady rate, the size of a job can be measured in <term>worker-hours</term>:
+                <md>
+                    <mrow>\text{worker-hours} = \text{workers} \times \text{hours a day} \times \text{days}</mrow>
+                </md>
+            (or in <term>worker-days</term> when daily hours do not change).</p>
+            <p>By the unitary method, reduce to one unit of each changing quantity, one line per step, then build up. For output problems (like area dug or frames made), you can find the output per worker-day first. Change one quantity at a time and ask whether the answer gets bigger or smaller.</p>
         </insight>
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
@@ -343,10 +428,20 @@
                 <p><m>18</m> workers, working <m>8</m> hours a day, gravel a road in <m>15</m> days. How many days would <m>24</m> workers take, working <m>9</m> hours a day?</p>
             </statement>
             <solution>
-                <p><m>18</m> workers working <m>8</m> hours a day take <m>15</m> days.</p><p>
-                    1 worker working <m>8</m> hours a day takes <m>18 \times 15 = 270</m> days (fewer workers, more days).</p><p>
-                    1 worker working 1 hour a day takes <m>8 \times 270 = 2160</m> days (fewer hours, more days).</p>
-                <p>So the job is <m>2160</m> worker-hours. <m>24</m> workers working <m>9</m> hours a day give <m>24 \times 9 = 216</m> worker-hours a day, so they take <m>2160 \div 216 = 10</m> days.</p>
+                <p>Reduce one step at a time to find the total job size in worker-hours:
+                    <md>
+                        <mrow>18 \text{ workers, } 8 \text{ h/day} \amp : 15 \text{ days}</mrow>
+                        <mrow>1 \text{ worker, } 8 \text{ h/day} \amp : 18 \times 15 = 270 \text{ days (fewer workers, more days)}</mrow>
+                        <mrow>1 \text{ worker, } 1 \text{ h/day} \amp : 8 \times 270 = 2160 \text{ days (fewer hours, more days)}</mrow>
+                    </md>
+                </p>
+                <p>So the job is <m>2160</m> worker-hours. Now find the work done per day by the new crew, then divide:
+                    <md>
+                        <mrow>\text{Daily rate of new crew} \amp = 24 \times 9 = 216 \text{ worker-hours/day}</mrow>
+                        <mrow>\text{Days needed} \amp = 2160 \div 216 = 10 \text{ days}</mrow>
+                    </md>
+                </p>
+                <p>Check: <m>24 \times 9 \times 10 = 2160</m> worker-hours.</p>
             </solution>
         </example>
 
@@ -356,10 +451,16 @@
                 <p><m>5</m> welders make <m>40</m> window frames in <m>4</m> days. How many frames do <m>8</m> welders make in <m>6</m> days?</p>
             </statement>
             <solution>
-                <p><m>5</m> welders make <m>40</m> frames in <m>4</m> days.</p><p>
-                    1 welder makes <m>40 \div 5 = 8</m> frames in <m>4</m> days.</p><p>
-                    1 welder makes <m>8 \div 4 = 2</m> frames in 1 day.</p><p>
-                    <m>8</m> welders make <m>8 \times 2 = 16</m> frames in 1 day, and <m>6 \times 16 = 96</m> frames in <m>6</m> days.</p>
+                <p>Reduce to <m>1</m> welder in <m>1</m> day, then build back up:
+                    <md>
+                        <mrow>5 \text{ welders, } 4 \text{ days} \amp : 40 \text{ frames}</mrow>
+                        <mrow>1 \text{ welder, } 4 \text{ days} \amp : 40 \div 5 = 8 \text{ frames}</mrow>
+                        <mrow>1 \text{ welder, } 1 \text{ day} \amp : 8 \div 4 = 2 \text{ frames}</mrow>
+                        <mrow>8 \text{ welders, } 1 \text{ day} \amp : 8 \times 2 = 16 \text{ frames}</mrow>
+                        <mrow>8 \text{ welders, } 6 \text{ days} \amp : 6 \times 16 = 96 \text{ frames}</mrow>
+                    </md>
+                </p>
+                <p>Check: <m>8 \times 6 = 48</m> welder-days, and <m>48 \times 2 = 96</m> frames.</p>
             </solution>
         </example>
 
@@ -369,8 +470,20 @@
                 <p><m>10</m> workers dig <m>300\,\text{m}</m> of a <m>750\,\text{m}</m> water trench in <m>6</m> days. How many workers are needed to dig the rest in <m>5</m> days?</p>
             </statement>
             <solution>
-                <p>The job so far is <m>10 \times 6 = 60</m> worker-days for <m>300\,\text{m}</m>, so one worker digs <m>300 \div 60 = 5\,\text{m}</m> a day.</p>
-                <p>The rest is <m>750 - 300 = 450\,\text{m}</m>. In <m>5</m> days one worker digs <m>25\,\text{m}</m>, so <m>450 \div 25 = 18</m> workers are needed.</p>
+                <p>First find how many metres one worker digs in one day:
+                    <md>
+                        <mrow>\text{Work done so far} \amp = 10 \times 6 = 60 \text{ worker-days}</mrow>
+                        <mrow>1 \text{ worker in } 1 \text{ day} \amp = 300 \div 60 = 5\,\text{m}</mrow>
+                    </md>
+                </p>
+                <p>Next find how much trench is left and how much one worker digs in <m>5</m> days:
+                    <md>
+                        <mrow>\text{Trench left} \amp = 750 - 300 = 450\,\text{m}</mrow>
+                        <mrow>1 \text{ worker in } 5 \text{ days} \amp = 5 \times 5 = 25\,\text{m}</mrow>
+                        <mrow>\text{Workers needed} \amp = 450 \div 25 = 18 \text{ workers}</mrow>
+                    </md>
+                </p>
+                <p>So <m>18</m> workers are needed in total (<m>8</m> more than the original <m>10</m>). Check: <m>18 \times 5 \times 5 = 450\,\text{m}</m>.</p>
             </solution>
         </example>
 
@@ -393,33 +506,97 @@
             <exercise xml:id="ex-crew-14-workers">
                 <statement><p><m>14</m> workers working <m>7</m> hours a day finish a job in <m>12</m> days. How many days would <m>21</m> workers working <m>8</m> hours a day take?</p></statement>
                 <answer><p><m>7</m> days</p></answer>
-                <solution><p><m>14 \times 7 \times 12 = 1176</m> worker-hours, and <m>1176 \div (21 \times 8) = 7</m>.</p></solution>
+                <solution>
+                    <p>Find the total job in worker-hours, then divide by the new crew's daily output:
+                        <md>
+                            <mrow>\text{Total job} \amp = 14 \times 7 \times 12 = 1176 \text{ worker-hours}</mrow>
+                            <mrow>\text{New daily rate} \amp = 21 \times 8 = 168 \text{ worker-hours/day}</mrow>
+                            <mrow>\text{Days needed} \amp = 1176 \div 168 = 7 \text{ days}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: <m>21 \times 8 \times 7 = 1176</m> worker-hours.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-carpenters-desks">
                 <statement><p><m>6</m> carpenters make <m>90</m> school desks in <m>5</m> days. How many desks do <m>9</m> carpenters make in <m>8</m> days?</p></statement>
                 <answer><p><m>216</m> desks</p></answer>
-                <solution><p>One carpenter makes <m>90 \div (6 \times 5) = 3</m> desks a day, so <m>9 \times 8 \times 3 = 216</m>.</p></solution>
+                <solution>
+                    <p>Find how many desks <m>1</m> carpenter makes in <m>1</m> day, then build up:
+                        <md>
+                            <mrow>\text{Total carpenter-days} \amp = 6 \times 5 = 30</mrow>
+                            <mrow>1 \text{ carpenter in } 1 \text{ day} \amp = 90 \div 30 = 3 \text{ desks}</mrow>
+                            <mrow>9 \text{ carpenters in } 8 \text{ days} \amp = 9 \times 8 \times 3 = 216 \text{ desks}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-dairy-feed-cost">
                 <statement><p>Feed for <m>40</m> dairy cows for <m>15</m> days costs Ksh <m>90\,000</m>. Find the cost for <m>25</m> cows for <m>30</m> days.</p></statement>
                 <answer><p>Ksh <m>112\,500</m></p></answer>
-                <solution><p>One cow for one day costs <m>90\,000 \div (40 \times 15) = 150</m>, so <m>25 \times 30 \times 150 = 112\,500</m>.</p></solution>
+                <solution>
+                    <p>Find the cost for <m>1</m> cow for <m>1</m> day, then multiply by the new number of cow-days:
+                        <md>
+                            <mrow>\text{Initial cow-days} \amp = 40 \times 15 = 600</mrow>
+                            <mrow>\text{Cost per cow-day} \amp = 90\,000 \div 600 = \text{Ksh } 150</mrow>
+                            <mrow>\text{New cow-days} \amp = 25 \times 30 = 750</mrow>
+                            <mrow>\text{New cost} \amp = 750 \times 150 = \text{Ksh } 112\,500</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-pumps-join-later">
                 <statement><p><m>8</m> equal pumps would empty a flooded quarry in <m>9</m> hours. After <m>3</m> hours, <m>4</m> more pumps join. How much longer does it take?</p></statement>
                 <answer><p><m>4</m> hours</p></answer>
-                <solution><p>The job is <m>8 \times 9 = 72</m> pump-hours. After <m>3</m> hours <m>24</m> are done and <m>48</m> are left, and <m>48 \div 12 = 4</m>.</p></solution>
+                <solution>
+                    <p>Find the total job in pump-hours, subtract the work done in the first <m>3</m> hours, and divide by the new number of pumps (<m>8 + 4 = 12</m>):
+                        <md>
+                            <mrow>\text{Total job} \amp = 8 \times 9 = 72 \text{ pump-hours}</mrow>
+                            <mrow>\text{Work done in first } 3 \text{ hours} \amp = 8 \times 3 = 24 \text{ pump-hours}</mrow>
+                            <mrow>\text{Work left} \amp = 72 - 24 = 48 \text{ pump-hours}</mrow>
+                            <mrow>\text{Extra time with } 12 \text{ pumps} \amp = 48 \div 12 = 4 \text{ hours}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: <m>24 + 12 \times 4 = 72</m> pump-hours.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-school-water-use">
                 <statement><p><m>900</m> learners use <m>27\,000\,\text{litres}</m> of water in <m>5</m> days. How much do <m>1200</m> learners use in <m>7</m> days?</p></statement>
                 <answer><p><m>50\,400\,\text{litres}</m></p></answer>
-                <solution><p>One learner uses <m>27\,000 \div (900 \times 5) = 6\,\text{litres}</m> a day, so <m>1200 \times 7 \times 6 = 50\,400</m>.</p></solution>
+                <solution>
+                    <p>Find how much water <m>1</m> learner uses in <m>1</m> day, then build up:
+                        <md>
+                            <mrow>\text{Initial learner-days} \amp = 900 \times 5 = 4500</mrow>
+                            <mrow>1 \text{ learner in } 1 \text{ day} \amp = 27\,000 \div 4500 = 6\,\text{litres}</mrow>
+                            <mrow>1200 \text{ learners in } 7 \text{ days} \amp = 1200 \times 7 \times 6 = 50\,400\,\text{litres}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-percentage-change-in-days">
                 <title>Challenge: Percentage Changes</title>
                 <statement><p>The number of workers on a job increases by <m>60\%</m> and the hours they work each day fall by <m>25\%</m>. By what percentage does the number of days needed change?</p></statement>
                 <answer><p>It falls by <m>16\tfrac{2}{3}\%</m> (about <m>16.7\%</m>).</p></answer>
-                <solution><p>Worker-hours a day are multiplied by <m>1.6 \times 0.75 = 1.2</m>, so the days are multiplied by <m>\tfrac{1}{1.2} = \tfrac{5}{6}</m>, a fall of <m>\tfrac{1}{6}</m>, that is <m>16\tfrac{2}{3}\%</m>.</p></solution>
+                <solution>
+                    <p>An increase of <m>60\%</m> multiplies the workers by <m>1.6</m>, and a fall of <m>25\%</m> multiplies the daily hours by <m>0.75</m>. Find the multiplier for worker-hours per day:
+                        <md>
+                            <mrow>1.6 \times 0.75 = 1.2 = \dfrac{6}{5}</mrow>
+                        </md>
+                    </p>
+                    <p>Since the total job (worker-hours) stays the same, days are inversely proportional to worker-hours per day, so the number of days is multiplied by the reciprocal:
+                        <md>
+                            <mrow>\dfrac{1}{1.2} = \dfrac{5}{6}</mrow>
+                        </md>
+                    </p>
+                    <p>The fraction decrease is <m>1 - \dfrac{5}{6} = \dfrac{1}{6}</m>, which as a percentage is:</p>
+                    <p>
+                        <md>
+                            <mrow>\dfrac{1}{6} \times 100\% = 16\tfrac{2}{3}\% \text{ (about } 16.7\% \text{)}</mrow>
+                        </md>
+                    </p>
+                    <p>
+                        Check with numbers: <m>10</m> workers for <m>8\,\text{h/day}</m> (<m>80</m> worker-hours/day) taking <m>6</m> days become <m>16</m> workers for <m>6\,\text{h/day}</m> (<m>96</m> worker-hours/day) taking <m>480 \div 96 = 5</m> days—a drop of <m>1</m> day out of <m>6</m>, or <m>16\tfrac{2}{3}\%</m>.
+                    </p>
+                </solution>
             </exercise>
         </exercises>
 
@@ -505,8 +682,8 @@
 
         <insight xml:id="insight-the-ratio-method">
             <title>The Ratio Method</title>
-            <p>For each quantity that changes, ask whether the change makes the answer bigger or smaller. Multiply by the fraction (new <m>\div</m> old, or old <m>\div</m> new) that is greater than <m>1</m> or less than <m>1</m> to match. The answer is the original value times all the factors.</p>
-            <p>It agrees with the unitary method because each factor does two unitary steps at once: divide by the old value, then multiply by the new one.</p>
+            <p>For each quantity that changes, hold the other quantities fixed and ask whether that single change makes the answer bigger or smaller. Choose the fraction (new <m>\div</m> old, or old <m>\div</m> new) to match: bigger puts the larger number on top (factor greater than <m>1</m>); smaller puts the smaller number on top (factor less than <m>1</m>). The answer is the original value times all the factors.</p>
+            <p>It agrees with the unitary method because each factor combines two unitary steps at once: divide by one value, then multiply by the other.</p>
         </insight>
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
@@ -517,8 +694,16 @@
                 <p><m>12</m> workers lay <m>480\,\text{m}</m> of drainage pipe in <m>8</m> days. How many days would <m>16</m> workers take to lay <m>720\,\text{m}</m>?</p>
             </statement>
             <solution>
-                <p>More pipe needs more days: factor <m>\tfrac{720}{480}</m>. More workers need fewer days: factor <m>\tfrac{12}{16}</m>.</p>
-                <p><m>8 \times \tfrac{720}{480} \times \tfrac{12}{16} = 8 \times \tfrac{3}{2} \times \tfrac{3}{4} = 9</m> days.</p>
+                <p>Compare each change with the original <m>8</m> days:</p>
+                <p>More pipe (<m>480 \to 720\,\text{m}</m>) needs more days, so use the factor <m>\dfrac{720}{480}</m>. More workers (<m>12 \to 16</m>) need fewer days, so use the factor <m>\dfrac{12}{16}</m>.</p>
+                <p>Multiply the original days by both factors:
+                    <md>
+                        <mrow>\text{Days needed} \amp = 8 \times \dfrac{720}{480} \times \dfrac{12}{16}</mrow>
+                        <mrow>\amp = 8 \times \dfrac{3}{2} \times \dfrac{3}{4}</mrow>
+                        <mrow>\amp = 9 \text{ days}</mrow>
+                    </md>
+                </p>
+                <p>Check by unitary method: <m>480 \div (12 \times 8) = 5\,\text{m}</m> per worker-day; <m>16</m> workers lay <m>80\,\text{m}</m> a day, so <m>720 \div 80 = 9</m> days.</p>
             </solution>
         </example>
 
@@ -528,8 +713,15 @@
                 <p><m>360</m> hens eat <m>540\,\text{kg}</m> of layers' mash in <m>10</m> days. How long will <m>810\,\text{kg}</m> last <m>450</m> hens?</p>
             </statement>
             <solution>
-                <p>More mash lasts more days: factor <m>\tfrac{810}{540}</m>. More hens make it last fewer days: factor <m>\tfrac{360}{450}</m>.</p>
-                <p><m>10 \times \tfrac{810}{540} \times \tfrac{360}{450} = 10 \times \tfrac{3}{2} \times \tfrac{4}{5} = 12</m> days.</p>
+                <p>Compare each change with the original <m>10</m> days:</p>
+                <p>More mash (<m>540 \to 810\,\text{kg}</m>) lasts more days, so use <m>\dfrac{810}{540}</m>. More hens (<m>360 \to 450</m>) finish it in fewer days, so use <m>\dfrac{360}{450}</m>.</p>
+                <p>Multiply the original days by both factors:
+                    <md>
+                        <mrow>\text{Days} \amp = 10 \times \dfrac{810}{540} \times \dfrac{360}{450}</mrow>
+                        <mrow>\amp = 10 \times \dfrac{3}{2} \times \dfrac{4}{5}</mrow>
+                        <mrow>\amp = 12 \text{ days}</mrow>
+                    </md>
+                </p>
             </solution>
         </example>
 
@@ -539,8 +731,15 @@
                 <p>Solve <xref ref="example-finishing-a-trench"/> by the ratio method.</p>
             </statement>
             <solution>
-                <p>The answer is a number of workers. More metres need more workers: factor <m>\tfrac{450}{300}</m>. Fewer days need more workers: the days fall from <m>6</m> to <m>5</m>, so the factor is <m>\tfrac{6}{5}</m>.</p>
-                <p><m>10 \times \tfrac{450}{300} \times \tfrac{6}{5} = 10 \times \tfrac{3}{2} \times \tfrac{6}{5} = 18</m> workers, as before.</p>
+                <p>The rest of the trench is <m>750 - 300 = 450\,\text{m}</m>. We are finding a number of workers, starting from <m>10</m> workers (<m>300\,\text{m}</m> in <m>6</m> days):</p>
+                <p>More metres (<m>300 \to 450\,\text{m}</m>) need more workers, so use <m>\dfrac{450}{300}</m>. Fewer days (<m>6 \to 5</m>) also need more workers, so use <m>\dfrac{6}{5}</m>.</p>
+                <p>Multiply:
+                    <md>
+                        <mrow>\text{Workers needed} \amp = 10 \times \dfrac{450}{300} \times \dfrac{6}{5}</mrow>
+                        <mrow>\amp = 10 \times \dfrac{3}{2} \times \dfrac{6}{5}</mrow>
+                        <mrow>\amp = 18 \text{ workers}</mrow>
+                    </md>
+                This agrees with the unitary method (<m>18</m> workers in total).</p>
             </solution>
         </example>
 
@@ -558,32 +757,89 @@
             <exercise xml:id="ex-painting-classrooms">
                 <statement><p><m>9</m> workers paint <m>6</m> classrooms in <m>4</m> days. How long do <m>6</m> workers take to paint <m>8</m> classrooms?</p></statement>
                 <answer><p><m>8</m> days</p></answer>
-                <solution><p><m>4 \times \tfrac{8}{6} \times \tfrac{9}{6} = 8</m>.</p></solution>
+                <solution>
+                    <p>More classrooms (<m>6 \to 8</m>) need more days: factor <m>\dfrac{8}{6}</m>. Fewer workers (<m>9 \to 6</m>) need more days: factor <m>\dfrac{9}{6}</m>.</p>
+                    <p>Multiply the original <m>4</m> days by both factors:
+                        <md>
+                            <mrow>\text{Days} \amp = 4 \times \dfrac{8}{6} \times \dfrac{9}{6}</mrow>
+                            <mrow>\amp = 4 \times \dfrac{4}{3} \times \dfrac{3}{2}</mrow>
+                            <mrow>\amp = 8 \text{ days}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-tea-pickers">
                 <statement><p><m>20</m> pickers pick <m>1800\,\text{kg}</m> of tea leaves in <m>2</m> days. How much do <m>25</m> pickers pick in <m>3</m> days?</p></statement>
                 <answer><p><m>3375\,\text{kg}</m></p></answer>
-                <solution><p><m>1800 \times \tfrac{25}{20} \times \tfrac{3}{2} = 3375</m>.</p></solution>
+                <solution>
+                    <p>More pickers (<m>20 \to 25</m>) pick more tea: factor <m>\dfrac{25}{20}</m>. More days (<m>2 \to 3</m>) give more tea: factor <m>\dfrac{3}{2}</m>.</p>
+                    <p>Multiply the original <m>1800\,\text{kg}</m> by both factors:
+                        <md>
+                            <mrow>\text{Tea picked} \amp = 1800 \times \dfrac{25}{20} \times \dfrac{3}{2}</mrow>
+                            <mrow>\amp = 1800 \times \dfrac{5}{4} \times \dfrac{3}{2}</mrow>
+                            <mrow>\amp = 225 \times 15 = 3375\,\text{kg}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-crew-15-workers">
                 <statement><p><m>15</m> workers working <m>8</m> hours a day take <m>12</m> days to build a classroom. How long do <m>20</m> workers working <m>9</m> hours a day take?</p></statement>
                 <answer><p><m>8</m> days</p></answer>
-                <solution><p><m>12 \times \tfrac{15}{20} \times \tfrac{8}{9} = 8</m>.</p></solution>
+                <solution>
+                    <p>More workers (<m>15 \to 20</m>) take fewer days: factor <m>\dfrac{15}{20}</m>. More hours a day (<m>8 \to 9</m>) take fewer days: factor <m>\dfrac{8}{9}</m>.</p>
+                    <p>Multiply the original <m>12</m> days by both factors:
+                        <md>
+                            <mrow>\text{Days} \amp = 12 \times \dfrac{15}{20} \times \dfrac{8}{9}</mrow>
+                            <mrow>\amp = 12 \times \dfrac{3}{4} \times \dfrac{8}{9}</mrow>
+                            <mrow>\amp = 8 \text{ days}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: <m>15 \times 8 \times 12 = 1440</m> and <m>20 \times 9 \times 8 = 1440</m> worker-hours.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-borehole-tanks">
                 <statement><p>A borehole pump fills <m>12</m> tanks of <m>5000\,\text{litres}</m> in <m>8</m> hours. How long does it take to fill <m>9</m> tanks of <m>10\,000\,\text{litres}</m>?</p></statement>
                 <answer><p><m>12</m> hours</p></answer>
-                <solution><p><m>8 \times \tfrac{9}{12} \times \tfrac{10\,000}{5000} = 12</m>.</p></solution>
+                <solution>
+                    <p>Fewer tanks (<m>12 \to 9</m>) take fewer hours: factor <m>\dfrac{9}{12}</m>. Larger tanks (<m>5000 \to 10\,000\,\text{litres}</m>) take more hours: factor <m>\dfrac{10\,000}{5000}</m>.</p>
+                    <p>Multiply the original <m>8</m> hours by both factors:
+                        <md>
+                            <mrow>\text{Time} \amp = 8 \times \dfrac{9}{12} \times \dfrac{10\,000}{5000}</mrow>
+                            <mrow>\amp = 8 \times \dfrac{3}{4} \times 2</mrow>
+                            <mrow>\amp = 12 \text{ hours}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-lorries-and-sand">
                 <statement><p><m>4</m> lorries, each making <m>3</m> trips a day, carry <m>360</m> tonnes of sand in <m>6</m> days. How many days do <m>5</m> lorries making <m>4</m> trips a day take to carry <m>600</m> tonnes?</p></statement>
                 <answer><p><m>6</m> days</p></answer>
-                <solution><p><m>6 \times \tfrac{600}{360} \times \tfrac{4}{5} \times \tfrac{3}{4} = 6</m>.</p></solution>
+                <solution>
+                    <p>Compare each change with the original <m>6</m> days:</p>
+                    <p>More sand (<m>360 \to 600</m> tonnes) needs more days: factor <m>\dfrac{600}{360}</m>. More lorries (<m>4 \to 5</m>) need fewer days: factor <m>\dfrac{4}{5}</m>. More trips a day (<m>3 \to 4</m>) need fewer days: factor <m>\dfrac{3}{4}</m>.</p>
+                    <p>Multiply:
+                        <md>
+                            <mrow>\text{Days} \amp = 6 \times \dfrac{600}{360} \times \dfrac{4}{5} \times \dfrac{3}{4}</mrow>
+                            <mrow>\amp = 6 \times \dfrac{5}{3} \times \dfrac{4}{5} \times \dfrac{3}{4}</mrow>
+                            <mrow>\amp = 6 \times 1 = 6 \text{ days}</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-why-the-methods-agree">
                 <title>Challenge: Why the Methods Agree</title>
                 <statement><p>Explain why the ratio method and the unitary method always give the same answer.</p></statement>
                 <answer><p>Each factor in the ratio method is the two unitary steps for that quantity: divide by the old value, then multiply by the new one (or the other way round for an inverse change).</p></answer>
+                <solution>
+                    <p>For each changing quantity, the unitary method performs two steps—one multiplication and one division—which together form a single ratio factor:</p>
+                    <p>
+                        <ul>
+                            <li><p>For a direct change from <m>a</m> to <m>b</m> on an amount <m>Q</m>, the unitary method gives <m>(Q \div a) \times b = Q \times \dfrac{b}{a}</m>.</p></li>
+                            <li><p>For an inverse change from <m>a</m> to <m>b</m> on an amount <m>Q</m>, the unitary method gives <m>(Q \times a) \div b = Q \times \dfrac{a}{b}</m>.</p></li>
+                        </ul>
+                    </p>
+                    <p>Because multiplications and divisions can be done in any order, multiplying the starting value by all these fractions at once performs the exact same arithmetic as reducing to <m>1</m> unit of each quantity first and then building back up.</p>
+                </solution>
             </exercise>
         </exercises>
 

@@ -95,7 +95,7 @@
                             <solution component="lesson-plan"><p>The terms are <m>1</m>, <m>-0.12</m>, <m>0.006</m>, <m>-0.00016</m>, <m>0.0000024</m>, ...; the sums are <m>0.88</m>, <m>0.886</m>, <m>0.88584</m>; the calculator gives <m>0.885842380864</m>.</p></solution>
                         </li>
                         <li>
-                            <p>How many terms do you need to give each value correct to 4 decimal places?</p>
+                            <p>How many terms do you need to give each value correct to <m>4</m> decimal places?</p>
                             <solution component="lesson-plan"><p>Four in both cases: <m>1.10408</m> rounds to <m>1.1041</m> like the calculator value, but <m>1.104</m> gives <m>1.1040</m>; <m>0.88584</m> rounds to <m>0.8858</m>, but <m>0.886</m> gives <m>0.8860</m>.</p></solution>
                         </li>
                     </ol>
@@ -124,23 +124,23 @@
         <insight xml:id="insight-using-an-expansion-to-find-a-power">
             <title>Using an Expansion to Find a Power</title>
             <p>
-                To estimate a power of a number close to 1 (or close to a whole number <m>a</m>):
+                To estimate a power of a number close to <m>1</m> (or close to a whole number <m>a</m>):
                 <ol>
                     <li><p>write the number as <m>1 + x</m> (or <m>a + x</m>) with <m>x</m> small, keeping its sign;</p></li>
                     <li><p>expand <m>(1 + x)^n</m> (or <m>(a + x)^n</m>) using Pascal's triangle;</p></li>
-                    <li><p>work out each term exactly as a decimal, and keep adding terms until the next term is smaller than <m>0.00001</m>;</p></li>
-                    <li><p>round the sum to 4 decimal places.</p></li>
+                    <li><p>work out each term exactly as a decimal, and keep adding terms until the next term is smaller than <m>0.00001</m> <em>in size</em> (ignoring any minus sign);</p></li>
+                    <li><p>round the sum to <m>4</m> decimal places.</p></li>
                 </ol>
             </p>
             <p>
-                When <m>x</m> is small, each term is much smaller than the one before, so a few terms give the value to the accuracy you need.
+                When <m>x</m> is small, each term shrinks rapidly compared to the one before, so a few terms usually give <m>4</m> decimal places accurately. (If a sum lands very close to a rounding boundary such as <m>0.00005</m>, check one extra term to be sure.)
             </p>
         </insight>
 
         <note xml:id="note-spreadsheet-check-of-terms">
             <title>Spreadsheet Check</title>
             <p>
-                In a spreadsheet, put <m>r = 0, 1, \ldots, 6</m> in column A, the numbers from the row of Pascal's triangle in column B, and each term in column C (for <m>(1 + x)^n</m> with <m>x = 0.02</m>, type <c>=B1*0.02^A1</c> and fill down). In column D keep a running total, for example <c>=SUM(C$1:C1)</c>. Watch how the total settles after a few rows.
+                In a spreadsheet with headings in row <m>1</m>, put <m>r = 0, 1, \ldots, 6</m> in cells <c>A2:A8</c>, the numbers from the row of Pascal's triangle in <c>B2:B8</c>, and each term in column C (for <m>(1 + x)^n</m> with <m>x = 0.02</m>, type <c>=B2*0.02^A2</c> in <c>C2</c> and fill down). In column D, keep a running total by typing <c>=SUM(C$2:C2)</c> in <c>D2</c> and filling down. Watch how the total settles after a few rows.
             </p>
         </note>
 
@@ -163,34 +163,49 @@
 
         <example xml:id="example-estimating-1-point-03-to-the-fifth">
             <title>Estimating <m>(1.03)^5</m></title>
-            <statement><p>Use the expansion of <m>(1 + x)^5</m> to estimate <m>(1.03)^5</m>, correct to 4 decimal places.</p></statement>
+            <statement><p>Use the expansion of <m>(1 + x)^5</m> to estimate <m>(1.03)^5</m>, correct to <m>4</m> decimal places.</p></statement>
             <solution>
-                <p><m>1.03 = 1 + 0.03</m>, so put <m>x = 0.03</m> into <m>1 + 5x + 10x^2 + 10x^3 + 5x^4 + x^5</m>:
-                    <md>1 + 0.15 + 0.009 + 0.00027 + \cdots</md>
-                The next term is <m>5 \times 0.03^4 = 0.00000405</m>, smaller than <m>0.00001</m>, so stop. The sum is <m>1.15927</m>, so <m>(1.03)^5 \approx 1.1593</m>. A calculator gives <m>1.1592740743</m>, which also rounds to <m>1.1593</m>.</p>
+                <p>Write <m>1.03 = 1 + 0.03</m>, and put <m>x = 0.03</m> into <m>1 + 5x + 10x^2 + 10x^3 + 5x^4 + x^5</m>:
+                    <md>
+                        <mrow>(1.03)^5 \amp = 1 + 5(0.03) + 10(0.03)^2 + 10(0.03)^3 + \cdots</mrow>
+                        <mrow>\amp = 1 + 0.15 + 10(0.0009) + 10(0.000027) + \cdots</mrow>
+                        <mrow>\amp = 1 + 0.15 + 0.009 + 0.00027 + \cdots</mrow>
+                    </md>
+                </p>
+                <p>The next term is <m>5(0.03)^4 = 0.00000405</m>, which is smaller than <m>0.00001</m>, so stop here. Adding the first four terms gives <m>1.15927</m>, so <m>(1.03)^5 \approx 1.1593</m> (<m>4</m> d.p.).</p>
+                <p>Check: a calculator gives <m>1.1592740743</m>, which also rounds to <m>1.1593</m>.</p>
             </solution>
         </example>
 
         <example xml:id="example-estimating-0-point-97-to-the-sixth">
             <title>Estimating <m>(0.97)^6</m></title>
-            <statement><p>Use the expansion of <m>(1 + x)^6</m> to estimate <m>(0.97)^6</m>, correct to 4 decimal places.</p></statement>
+            <statement><p>Use the expansion of <m>(1 + x)^6</m> to estimate <m>(0.97)^6</m>, correct to <m>4</m> decimal places.</p></statement>
             <solution>
-                <p><m>0.97 = 1 + (-0.03)</m>, so put <m>x = -0.03</m> into <m>1 + 6x + 15x^2 + 20x^3 + 15x^4 + \cdots</m>:
-                    <md>1 - 0.18 + 0.0135 - 0.00054 + 0.00001215 + \cdots</md>
-                The fifth term, <m>0.00001215</m>, is not smaller than <m>0.00001</m>, so it is included; the next term is <m>6 \times (-0.03)^5 = -0.0000001458</m>, so stop there. The sum is <m>0.83297215</m>, so <m>(0.97)^6 \approx 0.8330</m>. A calculator gives <m>0.832972004929</m>, also <m>0.8330</m>. The terms alternate in sign because <m>x</m> is negative.</p>
+                <p>Write <m>0.97 = 1 + (-0.03)</m>, and put <m>x = -0.03</m> into <m>1 + 6x + 15x^2 + 20x^3 + 15x^4 + \cdots</m>:
+                    <md>
+                        <mrow>(0.97)^6 \amp = 1 + 6(-0.03) + 15(-0.03)^2 + 20(-0.03)^3 + 15(-0.03)^4 + \cdots</mrow>
+                        <mrow>\amp = 1 - 0.18 + 15(0.0009) + 20(-0.000027) + 15(0.00000081) + \cdots</mrow>
+                        <mrow>\amp = 1 - 0.18 + 0.0135 - 0.00054 + 0.00001215 + \cdots</mrow>
+                    </md>
+                </p>
+                <p>The fifth term, <m>0.00001215</m>, is not smaller than <m>0.00001</m>, so we include it. The next term is <m>6(-0.03)^5 = -0.0000001458</m>, which is smaller than <m>0.00001</m> in size, so stop here.</p>
+                <p>The sum of the first five terms is <m>0.83297215</m>, so <m>(0.97)^6 \approx 0.8330</m> (<m>4</m> d.p.; keep the final <m>0</m>). A calculator gives <m>0.832972004929</m>, which also rounds to <m>0.8330</m>. Notice how the terms alternate in sign because <m>x</m> is negative.</p>
             </solution>
         </example>
 
         <example xml:id="example-estimating-2-point-01-to-the-fifth">
             <title>Estimating <m>(2.01)^5</m></title>
-            <statement><p>Use the expansion of <m>(2 + x)^5</m> to estimate <m>(2.01)^5</m>, correct to 4 decimal places.</p></statement>
+            <statement><p>Use the expansion of <m>(2 + x)^5</m> to estimate <m>(2.01)^5</m>, correct to <m>4</m> decimal places.</p></statement>
             <solution>
-                <p>Put <m>x = 0.01</m>. Each term has a falling power of 2:
+                <p>Write <m>2.01 = 2 + 0.01</m>, so <m>x = 0.01</m>. Each term has a falling power of <m>2</m>:
                     <md>
-                        <mrow>(2 + 0.01)^5 \amp = 2^5 + 5(2^4)(0.01) + 10(2^3)(0.01)^2 + 10(2^2)(0.01)^3 + 5(2)(0.01)^4 + \cdots</mrow>
-                        <mrow>\amp = 32 + 0.8 + 0.008 + 0.00004 + 0.0000001 + \cdots</mrow>
+                        <mrow>(2 + 0.01)^5 \amp = 2^5 + 5(2^4)(0.01) + 10(2^3)(0.01)^2 + 10(2^2)(0.01)^3 + \cdots</mrow>
+                        <mrow>\amp = 32 + 5(16)(0.01) + 10(8)(0.0001) + 10(4)(0.000001) + \cdots</mrow>
+                        <mrow>\amp = 32 + 0.8 + 0.008 + 0.00004 + \cdots</mrow>
                     </md>
-                The sum is <m>32.8080401</m>, so <m>(2.01)^5 \approx 32.8080</m>. A calculator gives <m>32.8080401001</m>.</p>
+                </p>
+                <p>The next term is <m>5(2)(0.01)^4 = 0.0000001</m>, which is smaller than <m>0.00001</m>, so stop here. The sum of the first four terms is <m>32.80804</m>, so <m>(2.01)^5 \approx 32.8080</m> (<m>4</m> d.p.; keep the final <m>0</m>).</p>
+                <p>Check: a calculator gives <m>32.8080401001</m>, which also rounds to <m>32.8080</m>.</p>
             </solution>
         </example>
 
@@ -213,40 +228,127 @@
         </exercise>
         <exercises xml:id="exercises-approximating-powers-of-numbers">
             <exercise xml:id="ex-estimate-1-point-02-to-the-sixth">
-                <statement><p>Estimate <m>(1.02)^6</m>, correct to 4 decimal places.</p></statement>
+                <statement><p>Estimate <m>(1.02)^6</m>, correct to <m>4</m> decimal places.</p></statement>
                 <answer><p><m>1.1262</m></p></answer>
-                <solution><p><m>1 + 6(0.02) + 15(0.02)^2 + 20(0.02)^3 = 1 + 0.12 + 0.006 + 0.00016 = 1.12616</m>; the next term is <m>0.0000024</m>. So <m>(1.02)^6 \approx 1.1262</m>.</p></solution>
+                <solution>
+                    <p>Write <m>1.02 = 1 + 0.02</m> and use the row for power <m>6</m> (<m>1, 6, 15, 20, 15, 6, 1</m>):
+                        <md>
+                            <mrow>(1.02)^6 \amp = 1 + 6(0.02) + 15(0.02)^2 + 20(0.02)^3 + \cdots</mrow>
+                            <mrow>\amp = 1 + 6(0.02) + 15(0.0004) + 20(0.000008) + \cdots</mrow>
+                            <mrow>\amp = 1 + 0.12 + 0.006 + 0.00016 + \cdots</mrow>
+                            <mrow>\amp = 1.12616 + \cdots</mrow>
+                        </md>
+                    </p>
+                    <p>The next term is <m>15(0.02)^4 = 0.0000024</m>, which is smaller than <m>0.00001</m>, so stop here. Rounding to <m>4</m> decimal places gives <m>(1.02)^6 \approx 1.1262</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-estimate-0-point-99-to-the-tenth">
-                <statement><p>Estimate <m>(0.99)^{10}</m>, correct to 4 decimal places.</p></statement>
+                <statement><p>Estimate <m>(0.99)^{10}</m>, correct to <m>4</m> decimal places.</p></statement>
                 <answer><p><m>0.9044</m></p></answer>
-                <solution><p>With <m>x = -0.01</m>: <m>1 - 0.1 + 0.0045 - 0.00012 = 0.90438</m>; the next term is <m>0.0000021</m>. So <m>(0.99)^{10} \approx 0.9044</m>.</p></solution>
+                <solution>
+                    <p>Write <m>0.99 = 1 + (-0.01)</m> and use the start of the row for power <m>10</m> (<m>1, 10, 45, 120, 210, \ldots</m>):
+                        <md>
+                            <mrow>(0.99)^{10} \amp = 1 + 10(-0.01) + 45(-0.01)^2 + 120(-0.01)^3 + \cdots</mrow>
+                            <mrow>\amp = 1 + 10(-0.01) + 45(0.0001) + 120(-0.000001) + \cdots</mrow>
+                            <mrow>\amp = 1 - 0.1 + 0.0045 - 0.00012 + \cdots</mrow>
+                            <mrow>\amp = 0.90438 + \cdots</mrow>
+                        </md>
+                    </p>
+                    <p>The next term is <m>210(-0.01)^4 = 0.0000021</m>, which is smaller than <m>0.00001</m>, so stop here. Rounding to <m>4</m> decimal places gives <m>(0.99)^{10} \approx 0.9044</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-estimate-3-point-02-to-the-fourth">
-                <statement><p>Use the expansion of <m>(3 + x)^4</m> to find <m>(3.02)^4</m>, correct to 4 decimal places. Why is the full sum of the terms exact?</p></statement>
+                <statement><p>Use the expansion of <m>(3 + x)^4</m> to find <m>(3.02)^4</m>, correct to <m>4</m> decimal places. Why is the full sum of the terms exact?</p></statement>
                 <answer><p><m>83.1817</m>; <m>(3 + x)^4</m> has only five terms</p></answer>
-                <solution><p><m>81 + 4(27)(0.02) + 6(9)(0.02)^2 + 4(3)(0.02)^3 + (0.02)^4 = 81 + 2.16 + 0.0216 + 0.000096 + 0.00000016 = 83.18169616</m>, so <m>83.1817</m>. The expansion of a fourth power has only five terms, so adding all of them gives the exact value.</p></solution>
+                <solution>
+                    <p>Use the row for power <m>4</m> (<m>1, 4, 6, 4, 1</m>) with <m>x = 0.02</m>:
+                        <md>
+                            <mrow>(3.02)^4 \amp = 3^4 + 4(3^3)(0.02) + 6(3^2)(0.02)^2 + 4(3)(0.02)^3 + (0.02)^4</mrow>
+                            <mrow>\amp = 81 + 4(27)(0.02) + 6(9)(0.0004) + 12(0.000008) + 0.00000016</mrow>
+                            <mrow>\amp = 81 + 2.16 + 0.0216 + 0.000096 + 0.00000016</mrow>
+                            <mrow>\amp = 83.18169616</mrow>
+                        </md>
+                    </p>
+                    <p>Rounding to <m>4</m> decimal places gives <m>83.1817</m>. The full sum is exact because a fourth-power expansion has only five terms, so no terms are left out.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-first-terms-of-1-plus-half-x-to-the-tenth">
-                <statement><p>Expand <m>\left(1 + \dfrac{x}{2}\right)^{10}</m> up to the term in <m>x^3</m>, and use your answer to estimate <m>(1.005)^{10}</m>, correct to 4 decimal places.</p></statement>
+                <statement><p>Expand <m>\left(1 + \dfrac{x}{2}\right)^{10}</m> up to the term in <m>x^3</m>, and use your answer to estimate <m>(1.005)^{10}</m>, correct to <m>4</m> decimal places.</p></statement>
                 <answer><p><m>1 + 5x + \dfrac{45}{4}x^2 + 15x^3</m>; <m>1.0511</m></p></answer>
-                <solution><p><m>1 + 10\left(\dfrac{x}{2}\right) + 45\left(\dfrac{x}{2}\right)^2 + 120\left(\dfrac{x}{2}\right)^3 = 1 + 5x + \dfrac{45}{4}x^2 + 15x^3</m>. Since <m>1.005 = 1 + \dfrac{0.01}{2}</m>, put <m>x = 0.01</m>: <m>1 + 0.05 + 0.001125 + 0.000015 = 1.05114</m>, so <m>1.0511</m>.</p></solution>
+                <solution>
+                    <p>Use the start of the row for power <m>10</m> (<m>1, 10, 45, 120, \ldots</m>):
+                        <md>
+                            <mrow>\left(1 + \dfrac{x}{2}\right)^{10} \amp = 1 + 10\left(\dfrac{x}{2}\right) + 45\left(\dfrac{x}{2}\right)^2 + 120\left(\dfrac{x}{2}\right)^3 + \cdots</mrow>
+                            <mrow>\amp = 1 + 10\left(\dfrac{x}{2}\right) + 45\left(\dfrac{x^2}{4}\right) + 120\left(\dfrac{x^3}{8}\right) + \cdots</mrow>
+                            <mrow>\amp = 1 + 5x + \dfrac{45}{4}x^2 + 15x^3 + \cdots</mrow>
+                        </md>
+                    </p>
+                    <p>To match <m>1 + \dfrac{x}{2} = 1.005</m>, solve <m>\dfrac{x}{2} = 0.005</m>, which gives <m>x = 0.01</m>. Substitute <m>x = 0.01</m>:
+                        <md>
+                            <mrow>(1.005)^{10} \amp \approx 1 + 5(0.01) + \dfrac{45}{4}(0.01)^2 + 15(0.01)^3</mrow>
+                            <mrow>\amp = 1 + 0.05 + 11.25(0.0001) + 15(0.000001)</mrow>
+                            <mrow>\amp = 1 + 0.05 + 0.001125 + 0.000015</mrow>
+                            <mrow>\amp = 1.05114</mrow>
+                        </md>
+                    </p>
+                    <p>Rounding to <m>4</m> decimal places gives <m>1.0511</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-which-x-to-use">
                 <statement><p>What value of <m>x</m> would you use to estimate (a) <m>(0.96)^7</m> from <m>(1 + x)^7</m> (b) <m>(1.96)^4</m> from <m>(2 + x)^4</m>?</p></statement>
                 <answer><p>(a) <m>-0.04</m> (b) <m>-0.04</m></p></answer>
+                <solution>
+                    <p>Match the base inside the bracket with the number being raised to the power:</p>
+                    <p>(a) Set <m>1 + x = 0.96</m>:
+                        <md>
+                            <mrow>x \amp = 0.96 - 1</mrow>
+                            <mrow>\amp = -0.04</mrow>
+                        </md>
+                    </p>
+                    <p>(b) Set <m>2 + x = 1.96</m>:
+                        <md>
+                            <mrow>x \amp = 1.96 - 2</mrow>
+                            <mrow>\amp = -0.04</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-estimate-9-point-98-cubed">
-                <statement><p>Estimate <m>(9.98)^3</m> using <m>(10 - 0.02)^3</m>, correct to 2 decimal places.</p></statement>
+                <statement><p>Estimate <m>(9.98)^3</m> using <m>(10 - 0.02)^3</m>, correct to <m>2</m> decimal places.</p></statement>
                 <answer><p><m>994.01</m></p></answer>
-                <solution><p><m>1000 - 3(100)(0.02) + 3(10)(0.02)^2 - (0.02)^3 = 1000 - 6 + 0.012 - 0.000008 = 994.011992</m>, so <m>994.01</m>.</p></solution>
+                <solution>
+                    <p>Use the row for power <m>3</m> (<m>1, 3, 3, 1</m>) with <m>a = 10</m> and <m>b = -0.02</m>:
+                        <md>
+                            <mrow>(10 - 0.02)^3 \amp = 10^3 + 3(10^2)(-0.02) + 3(10)(-0.02)^2 + (-0.02)^3</mrow>
+                            <mrow>\amp = 1000 + 3(100)(-0.02) + 3(10)(0.0004) + (-0.000008)</mrow>
+                            <mrow>\amp = 1000 - 6 + 0.012 - 0.000008</mrow>
+                            <mrow>\amp = 994.011992</mrow>
+                        </md>
+                    </p>
+                    <p>Rounding to <m>2</m> decimal places gives <m>994.01</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-when-x-is-not-small">
                 <title>Challenge: When <m>x</m> Is Not Small</title>
                 <statement><p>Use the first four terms of <m>(1 + x)^6</m> to estimate <m>(1.2)^6</m>, and compare with a calculator. Why is this estimate poorer than the one for <m>(1.02)^6</m>?</p></statement>
                 <hint><p>Work out the fifth term.</p></hint>
                 <answer><p><m>2.96</m>; the calculator gives <m>2.985984</m>. With <m>x = 0.2</m> the fifth term is <m>0.024</m>, far from negligible.</p></answer>
-                <solution><p><m>1 + 6(0.2) + 15(0.04) + 20(0.008) = 1 + 1.2 + 0.6 + 0.16 = 2.96</m>. The fifth term is <m>15(0.2)^4 = 0.024</m>, so the later terms still matter: <m>x = 0.2</m> is not small. For <m>(1.02)^6</m> the fifth term is only <m>0.0000024</m>.</p></solution>
+                <solution>
+                    <p>Put <m>x = 0.2</m> into the first four terms of <m>(1 + x)^6</m>:
+                        <md>
+                            <mrow>(1.2)^6 \amp \approx 1 + 6(0.2) + 15(0.2)^2 + 20(0.2)^3</mrow>
+                            <mrow>\amp = 1 + 1.2 + 15(0.04) + 20(0.008)</mrow>
+                            <mrow>\amp = 1 + 1.2 + 0.6 + 0.16</mrow>
+                            <mrow>\amp = 2.96</mrow>
+                        </md>
+                    </p>
+                    <p>A calculator gives <m>2.985984</m>, so this estimate is short by <m>0.025984</m>.</p>
+                    <p>The fifth term is:
+                        <md>
+                            <mrow>15(0.2)^4 = 15(0.0016) = 0.024</mrow>
+                        </md>
+                    Because <m>x = 0.2</m> is not small, the neglected terms are still significant (for <m>(1.02)^6</m>, the fifth term was only <m>0.0000024</m>, ten thousand times smaller).</p>
+                </solution>
             </exercise>
         </exercises>
 
@@ -302,14 +404,14 @@
             <title>Growing Savings in a SACCO</title>
             <statement>
                 <p>
-                    A youth group in Nyeri saves Ksh <m>20\,000</m> in a SACCO account that adds <m>2\%</m> interest at the end of each year.
+                    A youth group in Nyeri saves Ksh <m>20\,000</m> in a SACCO account that adds <m>2\%</m> interest at the end of each year, compounded annually.
                     <ol marker="(a)">
                         <li>
                             <p>How much is in the account after one year?</p>
                             <solution component="lesson-plan"><p>Ksh <m>20\,400</m>.</p></solution>
                         </li>
                         <li>
-                            <p>Write the amount after 5 years as a power.</p>
+                            <p>Write the amount after <m>5</m> years as a power.</p>
                             <solution component="lesson-plan"><p>Ksh <m>20\,000(1.02)^5</m>.</p></solution>
                         </li>
                         <li>
@@ -354,7 +456,7 @@
                 <md>P(1 + x)^n = P + P \times nx + P \times (\text{number 2 of the row}) \times x^2 + \cdots</md>
             </p>
             <p>
-                The first term is the starting amount. The second, <m>P \times nx</m>, is the simple interest (or the simple loss) over <m>n</m> periods. The later terms are the interest earned on interest.
+                The first term is the starting amount. The second, <m>P \times nx</m>, is the simple interest (or simple loss) over <m>n</m> periods. For growth, the later terms are the interest earned on interest; for decay, they adjust the simple loss because each percentage drop is taken from a smaller amount.
             </p>
         </insight>
 
@@ -369,32 +471,68 @@
 
         <example xml:id="example-interest-in-a-sacco">
             <title>Interest in a SACCO</title>
-            <statement><p>Ksh <m>50\,000</m> is saved in a SACCO in Nyeri at <m>3\%</m> a year, added at the end of each year. Estimate the amount after 4 years using (a) three terms (b) four terms of the expansion.</p></statement>
+            <statement><p>Ksh <m>50\,000</m> is saved in a SACCO in Nyeri at <m>3\%</m> a year, compounded annually. Estimate the amount after <m>4</m> years using (a) three terms (b) four terms of the expansion.</p></statement>
             <solution>
-                <p>The amount is <m>50\,000(1.03)^4</m>. With <m>x = 0.03</m>, <m>(1 + x)^4 = 1 + 4x + 6x^2 + 4x^3 + x^4</m>.</p>
-                <p>(a) <m>50\,000(1 + 0.12 + 0.0054) = 50\,000 \times 1.1254</m> = Ksh <m>56\,270</m>.</p>
-                <p>(b) Adding <m>4x^3 = 0.000108</m>: <m>50\,000 \times 1.125508</m> = Ksh <m>56\,275.40</m>. The SACCO statement shows Ksh <m>56\,275.44</m>.</p>
+                <p>The amount is <m>50\,000(1.03)^4</m>. With <m>x = 0.03</m>, use the row for power <m>4</m> (<m>1, 4, 6, 4, 1</m>):
+                    <md>
+                        <mrow>(1 + x)^4 = 1 + 4x + 6x^2 + 4x^3 + x^4</mrow>
+                    </md>
+                </p>
+                <p>(a) Using the first three terms:
+                    <md>
+                        <mrow>50\,000(1.03)^4 \amp \approx 50\,000\bigl(1 + 4(0.03) + 6(0.03)^2\bigr)</mrow>
+                        <mrow>\amp = 50\,000(1 + 0.12 + 0.0054)</mrow>
+                        <mrow>\amp = 50\,000 \times 1.1254</mrow>
+                        <mrow>\amp = \text{Ksh } 56\,270</mrow>
+                    </md>
+                </p>
+                <p>(b) Adding the fourth term, <m>4(0.03)^3 = 0.000108</m>:
+                    <md>
+                        <mrow>50\,000(1.03)^4 \amp \approx 50\,000(1.1254 + 0.000108)</mrow>
+                        <mrow>\amp = 50\,000 \times 1.125508</mrow>
+                        <mrow>\amp = \text{Ksh } 56\,275.40</mrow>
+                    </md>
+                The SACCO statement shows Ksh <m>56\,275.44</m>.</p>
             </solution>
         </example>
 
         <example xml:id="example-a-boda-boda-loses-value">
             <title>A Boda Boda Loses Value</title>
-            <statement><p>A boda boda bought in Kisumu for Ksh <m>120\,000</m> loses <m>5\%</m> of its value each year. Use four terms of an expansion to estimate its value after 6 years, to the nearest hundred shillings.</p></statement>
+            <statement><p>A <em>boda boda</em> bought in Kisumu for Ksh <m>120\,000</m> loses <m>5\%</m> of its value each year. Use four terms of an expansion to estimate its value after <m>6</m> years, to the nearest hundred shillings.</p></statement>
             <solution>
-                <p>The value is <m>120\,000(1 - 0.05)^6</m>. With <m>x = -0.05</m>, the first four terms of <m>(1 + x)^6</m> are
-                    <md>1 + 6(-0.05) + 15(0.0025) + 20(-0.000125) = 1 - 0.3 + 0.0375 - 0.0025 = 0.735</md>
-                so the value is about <m>120\,000 \times 0.735</m> = Ksh <m>88\,200</m>. (The exact value is Ksh <m>88\,211.03</m>, which is also Ksh <m>88\,200</m> to the nearest hundred shillings.)</p>
+                <p>The value is <m>120\,000(1 - 0.05)^6</m>. With <m>x = -0.05</m> and the start of the row for power <m>6</m> (<m>1, 6, 15, 20, \ldots</m>):
+                    <md>
+                        <mrow>(1 - 0.05)^6 \amp \approx 1 + 6(-0.05) + 15(-0.05)^2 + 20(-0.05)^3</mrow>
+                        <mrow>\amp = 1 - 0.3 + 15(0.0025) + 20(-0.000125)</mrow>
+                        <mrow>\amp = 1 - 0.3 + 0.0375 - 0.0025</mrow>
+                        <mrow>\amp = 0.735</mrow>
+                    </md>
+                </p>
+                <p>Multiply by the starting value:
+                    <md>
+                        <mrow>120\,000 \times 0.735 = \text{Ksh } 88\,200</mrow>
+                    </md>
+                The exact value is Ksh <m>88\,211.03</m>, which also rounds to Ksh <m>88\,200</m> to the nearest hundred shillings.</p>
             </solution>
         </example>
 
         <example xml:id="example-a-loan-on-a-phone-app">
             <title>A Loan on a Phone App</title>
-            <statement><p>Wanjiku borrows Ksh <m>2000</m> through a phone app that charges <m>1\%</m> interest a day, compounded daily. She repays after 10 days. Estimate the amount she owes, using four terms.</p></statement>
+            <statement><p>Wanjiku borrows Ksh <m>2000</m> through a phone app that charges <m>1\%</m> interest a day, compounded daily. She repays after <m>10</m> days. Estimate the amount she owes, using four terms.</p></statement>
             <solution>
-                <p>She owes <m>2000(1.01)^{10}</m>. With <m>x = 0.01</m>, the row for power 10 starts 1, 10, 45, 120:
-                    <md>1 + 0.1 + 0.0045 + 0.00012 = 1.10462</md>
-                so she owes about <m>2000 \times 1.10462</m> = Ksh <m>2209.24</m> (a calculator also gives Ksh <m>2209.24</m>). The interest is about Ksh <m>209</m> in only 10 days: more than <m>10 \times 1\% = 10\%</m> of the loan, because of the later terms.</p>
-                <p>Before borrowing on a phone, read the daily rate and work out the real cost. At <m>1\%</m> a day, a loan kept for a month costs about <m>35\%</m> of the amount borrowed.</p>
+                <p>She owes <m>2000(1.01)^{10}</m>. With <m>x = 0.01</m> and the start of the row for power <m>10</m> (<m>1, 10, 45, 120, \ldots</m>):
+                    <md>
+                        <mrow>(1.01)^{10} \amp \approx 1 + 10(0.01) + 45(0.01)^2 + 120(0.01)^3</mrow>
+                        <mrow>\amp = 1 + 0.1 + 0.0045 + 0.00012</mrow>
+                        <mrow>\amp = 1.10462</mrow>
+                    </md>
+                </p>
+                <p>Multiply by the amount borrowed:
+                    <md>
+                        <mrow>2000 \times 1.10462 = \text{Ksh } 2209.24</mrow>
+                    </md>
+                A calculator also gives Ksh <m>2209.24</m>. The interest is about Ksh <m>209</m> in only <m>10</m> days—more than <m>10 \times 1\% = 10\%</m> of the loan, because of the later terms.</p>
+                <p>Before borrowing on a phone, read the daily rate and work out the real cost. At <m>1\%</m> a day, a loan kept for a <m>30</m>-day month costs about <m>35\%</m> of the amount borrowed.</p>
             </solution>
         </example>
 
@@ -413,47 +551,141 @@
         </exercise>
         <exercises xml:id="exercises-binomial-expansions-at-work">
             <exercise xml:id="ex-population-of-a-town">
-                <statement><p>A town in Nakuru County has <m>80\,000</m> people, and its population grows by <m>2\%</m> a year. Estimate the population after 5 years using (a) three terms (b) four terms of an expansion.</p></statement>
+                <statement><p>A town in Nakuru County has <m>80\,000</m> people, and its population grows by <m>2\%</m> a year. Estimate the population after <m>5</m> years using (a) three terms (b) four terms of an expansion.</p></statement>
                 <answer><p>(a) <m>88\,320</m> (b) <m>88\,326.4</m>, about <m>88\,326</m> people</p></answer>
-                <solution><p>(a) <m>80\,000(1 + 0.1 + 0.004) = 88\,320</m>. (b) Adding <m>80\,000 \times 10 \times 0.000008 = 6.4</m> gives <m>88\,326.4</m>, about <m>88\,326</m> people (the exact value is <m>88\,326.46</m>).</p></solution>
+                <solution>
+                    <p>The population after <m>5</m> years is <m>80\,000(1.02)^5</m>. Use <m>x = 0.02</m> and the start of the row for power <m>5</m> (<m>1, 5, 10, 10, \ldots</m>).</p>
+                    <p>(a) Using the first three terms:
+                        <md>
+                            <mrow>80\,000(1.02)^5 \amp \approx 80\,000\bigl(1 + 5(0.02) + 10(0.02)^2\bigr)</mrow>
+                            <mrow>\amp = 80\,000(1 + 0.1 + 0.004)</mrow>
+                            <mrow>\amp = 80\,000 \times 1.104</mrow>
+                            <mrow>\amp = 88\,320</mrow>
+                        </md>
+                    </p>
+                    <p>(b) Adding the fourth term, <m>10(0.02)^3 = 0.00008</m>:
+                        <md>
+                            <mrow>80\,000 \times 0.00008 \amp = 6.4</mrow>
+                            <mrow>88\,320 + 6.4 \amp = 88\,326.4</mrow>
+                        </md>
+                    So the population is about <m>88\,326</m> people (the exact value is <m>88\,326.46</m>).</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-value-of-a-posho-mill">
-                <statement><p>A posho mill bought for Ksh <m>250\,000</m> loses <m>10\%</m> of its value each year. Use the expansion of <m>(1 - x)^3</m> to find its value after 3 years. Why is your answer exact?</p></statement>
+                <statement><p>A posho mill bought for Ksh <m>250\,000</m> loses <m>10\%</m> of its value each year. Use the expansion of <m>(1 - x)^3</m> to find its value after <m>3</m> years. Why is your answer exact?</p></statement>
                 <answer><p>Ksh <m>182\,250</m>; <m>(1 - x)^3</m> has only four terms</p></answer>
-                <solution><p><m>(1 - 0.1)^3 = 1 - 0.3 + 0.03 - 0.001 = 0.729</m>, so the value is <m>250\,000 \times 0.729</m> = Ksh <m>182\,250</m>. The expansion of a cube has only four terms, and all four were used.</p></solution>
+                <solution>
+                    <p>Put <m>x = 0.1</m> into <m>(1 - x)^3 = 1 - 3x + 3x^2 - x^3</m>:
+                        <md>
+                            <mrow>(1 - 0.1)^3 \amp = 1 - 3(0.1) + 3(0.1)^2 - (0.1)^3</mrow>
+                            <mrow>\amp = 1 - 0.3 + 0.03 - 0.001</mrow>
+                            <mrow>\amp = 0.729</mrow>
+                        </md>
+                    </p>
+                    <p>Multiply by the starting value:
+                        <md>
+                            <mrow>250\,000 \times 0.729 = \text{Ksh } 182\,250</mrow>
+                        </md>
+                    The answer is exact because the expansion of a cube has only four terms, and all four were used.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-fixed-deposit">
-                <statement><p>Ksh <m>40\,000</m> is placed in a fixed deposit at <m>1\%</m> a month, compounded monthly, for 8 months. Use four terms to estimate the amount to the nearest shilling.</p></statement>
+                <statement><p>Ksh <m>40\,000</m> is placed in a fixed deposit at <m>1\%</m> a month, compounded monthly, for <m>8</m> months. Use four terms to estimate the amount to the nearest shilling.</p></statement>
                 <answer><p>Ksh <m>43\,314</m></p></answer>
-                <solution><p><m>(1.01)^8 \approx 1 + 0.08 + 0.0028 + 0.000056 = 1.082856</m>, so the amount is about <m>40\,000 \times 1.082856</m> = Ksh <m>43\,314.24</m>, that is Ksh <m>43\,314</m> (exact Ksh <m>43\,314.27</m>).</p></solution>
+                <solution>
+                    <p>The amount is <m>40\,000(1.01)^8</m>. With <m>x = 0.01</m> and the start of the row for power <m>8</m> (<m>1, 8, 28, 56, \ldots</m>):
+                        <md>
+                            <mrow>(1.01)^8 \amp \approx 1 + 8(0.01) + 28(0.01)^2 + 56(0.01)^3</mrow>
+                            <mrow>\amp = 1 + 0.08 + 0.0028 + 0.000056</mrow>
+                            <mrow>\amp = 1.082856</mrow>
+                        </md>
+                    </p>
+                    <p>Multiply by the deposit:
+                        <md>
+                            <mrow>40\,000 \times 1.082856 = \text{Ksh } 43\,314.24</mrow>
+                        </md>
+                    To the nearest shilling, the amount is Ksh <m>43\,314</m> (the exact value is Ksh <m>43\,314.27</m>).</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-comparing-a-loan-app-with-simple-interest">
                 <statement>
-                    <p>A phone app lends Ksh <m>5000</m> at <m>1.5\%</m> a day, compounded daily, for 6 days.
+                    <p>A phone app lends Ksh <m>5000</m> at <m>1.5\%</m> a day, compounded daily, for <m>6</m> days.
                     <ol marker="(a)">
                         <li><p>Estimate the amount owed, using four terms.</p></li>
                         <li><p>A friend says the interest is <m>6 \times 1.5\% = 9\%</m>, so Ksh <m>450</m>. Explain why the app charges more.</p></li>
                     </ol></p>
                 </statement>
                 <answer><p>(a) About Ksh <m>5467.21</m> (b) the third and fourth terms are interest on interest</p></answer>
-                <solution><p>(a) <m>1 + 6(0.015) + 15(0.015)^2 + 20(0.015)^3 = 1 + 0.09 + 0.003375 + 0.0000675 = 1.0934425</m>, so the amount is about <m>5000 \times 1.0934425</m> = Ksh <m>5467.21</m>, interest about Ksh <m>467</m>. (b) <m>9\%</m> is only the second term (the simple interest); the third and fourth terms add interest charged on interest already owed.</p></solution>
+                <solution>
+                    <p>(a) The amount owed is <m>5000(1.015)^6</m>. With <m>x = 0.015</m> and the start of the row for power <m>6</m> (<m>1, 6, 15, 20, \ldots</m>):
+                        <md>
+                            <mrow>(1.015)^6 \amp \approx 1 + 6(0.015) + 15(0.015)^2 + 20(0.015)^3</mrow>
+                            <mrow>\amp = 1 + 0.09 + 15(0.000225) + 20(0.000003375)</mrow>
+                            <mrow>\amp = 1 + 0.09 + 0.003375 + 0.0000675</mrow>
+                            <mrow>\amp = 1.0934425</mrow>
+                        </md>
+                    </p>
+                    <p>Multiply by the loan amount:
+                        <md>
+                            <mrow>5000 \times 1.0934425 = \text{Ksh } 5467.2125 \approx \text{Ksh } 5467.21</mrow>
+                        </md>
+                    So the interest is about Ksh <m>467.21</m>.</p>
+                    <p>(b) The <m>9\%</m> (Ksh <m>450</m>) is only the second term—the simple interest. Because interest is compounded daily, the third and fourth terms add about Ksh <m>17.21</m> of extra interest charged on interest already owed.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-which-rate-of-interest">
-                <statement><p>The first two terms of an estimate for a savings account after 8 years are <m>60\,000(1 + 0.24 + \cdots)</m>. What is the yearly rate of interest?</p></statement>
+                <statement><p>The first two terms of an estimate for a savings account after <m>8</m> years, compounded yearly, are <m>60\,000(1 + 0.24 + \cdots)</m>. What is the yearly rate of interest?</p></statement>
                 <answer><p><m>3\%</m></p></answer>
-                <solution><p>The second term is <m>8x</m>, so <m>8x = 0.24</m> and <m>x = 0.03</m>: the rate is <m>3\%</m> a year.</p></solution>
+                <solution>
+                    <p>In <m>P(1 + x)^n</m> with <m>n = 8</m>, the second term inside the bracket is <m>8x</m>. Compare with <m>0.24</m>:
+                        <md>
+                            <mrow>8x \amp = 0.24</mrow>
+                            <mrow>x \amp = \dfrac{0.24}{8} = 0.03</mrow>
+                        </md>
+                    </p>
+                    <p>Writing <m>0.03</m> as a percentage gives a yearly interest rate of <m>3\%</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-area-of-a-tile-cut-too-big">
-                <statement><p>A square floor tile should be <m>30\,\text{cm}</m> wide but is cut <m>(30 + 0.2)</m> cm wide. Use <m>(30 + x)^2</m> to find its area and the extra area.</p></statement>
+                <statement><p>A square floor tile should be <m>30\,\text{cm}</m> wide but is cut <m>(30 + 0.2)\,\text{cm}</m> wide. Use <m>(30 + x)^2</m> to find its area and the extra area.</p></statement>
                 <answer><p><m>912.04\,\text{cm}^2</m>; extra <m>12.04\,\text{cm}^2</m></p></answer>
-                <solution><p><m>(30 + 0.2)^2 = 900 + 2(30)(0.2) + 0.2^2 = 900 + 12 + 0.04 = 912.04\,\text{cm}^2</m>. The tile should be <m>900\,\text{cm}^2</m>, so the extra area is <m>12.04\,\text{cm}^2</m>.</p></solution>
+                <solution>
+                    <p>Put <m>x = 0.2</m> into <m>(30 + x)^2 = 30^2 + 2(30)x + x^2</m>:
+                        <md>
+                            <mrow>(30 + 0.2)^2 \amp = 30^2 + 2(30)(0.2) + (0.2)^2</mrow>
+                            <mrow>\amp = 900 + 12 + 0.04</mrow>
+                            <mrow>\amp = 912.04\,\text{cm}^2</mrow>
+                        </md>
+                    </p>
+                    <p>The intended area is <m>30^2 = 900\,\text{cm}^2</m>, so the extra area is:
+                        <md>
+                            <mrow>912.04 - 900 = 12.04\,\text{cm}^2</mrow>
+                        </md>
+                    </p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-eleven-to-the-fifth-and-101-to-the-fourth">
                 <title>Challenge: Powers of 11 and 101</title>
                 <statement><p>Use <m>(10 + 1)^5</m> to find <m>11^5</m>, and explain why its digits are not 1 5 10 10 5 1. Then find <m>101^4</m> using <m>(100 + 1)^4</m>.</p></statement>
                 <hint><p>Think about carrying.</p></hint>
                 <answer><p><m>11^5 = 161\,051</m>; <m>101^4 = 104\,060\,401</m></p></answer>
-                <solution><p><m>(10 + 1)^5 = 100\,000 + 5(10\,000) + 10(1000) + 10(100) + 5(10) + 1 = 161\,051</m>. The coefficients 10 are two-digit numbers, so they carry into the next place. With <m>(100 + 1)^4</m> each coefficient has two places to itself: <m>100\,000\,000 + 4\,000\,000 + 60\,000 + 400 + 1 = 104\,060\,401</m>, the row 1, 4, 6, 4, 1 with zeros between.</p></solution>
+                <solution>
+                    <p>Expand <m>(10 + 1)^5</m> using the row for power <m>5</m> (<m>1, 5, 10, 10, 5, 1</m>):
+                        <md>
+                            <mrow>11^5 = (10 + 1)^5 \amp = 10^5 + 5(10^4) + 10(10^3) + 10(10^2) + 5(10) + 1</mrow>
+                            <mrow>\amp = 100\,000 + 50\,000 + 10\,000 + 1000 + 50 + 1</mrow>
+                            <mrow>\amp = 161\,051</mrow>
+                        </md>
+                    </p>
+                    <p>The digits are not 1 5 10 10 5 1 because each place value holds only one digit (<m>0</m> to <m>9</m>): the two-digit coefficients <m>10</m> carry <m>1</m> into the next place to the left (<m>10</m> hundreds becomes <m>1</m> thousand, giving <m>11</m> thousands, which carries <m>1</m> into the ten-thousands place to make <m>6</m>).</p>
+                    <p>Now expand <m>(100 + 1)^4</m> using the row for power <m>4</m> (<m>1, 4, 6, 4, 1</m>):
+                        <md>
+                            <mrow>101^4 = (100 + 1)^4 \amp = 100^4 + 4(100^3) + 6(100^2) + 4(100) + 1</mrow>
+                            <mrow>\amp = 100\,000\,000 + 4\,000\,000 + 60\,000 + 400 + 1</mrow>
+                            <mrow>\amp = 104\,060\,401</mrow>
+                        </md>
+                    Because powers of <m>100</m> leave two digits for each coefficient, no carrying happens, and the digits show the row <m>1, 4, 6, 4, 1</m> separated by zeros.</p>
+                </solution>
             </exercise>
         </exercises>
 

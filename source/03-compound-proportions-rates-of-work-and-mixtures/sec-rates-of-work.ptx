@@ -59,7 +59,7 @@
          STACK: assets/stack/top/1-numbers-and-algebra/03-compound-proportions-rates-of-work-and-mixtures/03-rates-of-work/ -->
 
     <introduction>
-        <p>A rate of work is a compound proportion: the work done depends on how many work, how fast each works, and for how long. In this section we measure work as a fraction of the whole job, so that people and machines working at different speeds can be combined.</p>
+        <p>Problems about rates of work build on compound proportion: the work done depends on how many work, how fast each works, and for how long. In this section we measure work as a fraction of the whole job, so that people and machines working at different speeds can be combined.</p>
         <question xml:id="kiq-rate-of-work" component="essential">
             <p><em>Why does it matter how fast people and machines work?</em></p>
         </question>
@@ -133,7 +133,14 @@
 
         <insight xml:id="insight-rate-of-work">
             <title>Rate of Work</title>
-            <p>A job that takes <m>t</m> days is done at a <term>rate of work</term> of <m>\dfrac{1}{t}</m> of the job a day. When people or machines work together, their rates add. The time together is <m>1 \div</m> (the combined rate), and the fraction done in <m>k</m> days is <m>k \times</m> (the rate). Add the fractions done in one day, not the times.</p>
+            <p>If a worker or machine completes a whole job in <m>t</m> units of time (seconds, hours or days, with <m>t \gt 0</m>) at a steady pace, its <term>rate of work</term> is <m>\dfrac{1}{t}</m> of the job per unit of time. Assuming workers do not slow each other down, rates add when they work together:
+                <md>
+                    <mrow>\text{rate} \amp = \dfrac{1}{\text{time for the whole job}}</mrow>
+                    <mrow>\text{fraction done in } k \text{ units of time} \amp = k \times \text{rate}</mrow>
+                    <mrow>\text{time to finish a fraction } f \amp = f \div \text{rate}</mrow>
+                </md>
+            For the whole job, <m>f = 1</m>, so the time together is <m>1 \div (\text{combined rate})</m>.</p>
+            <p>Always add the fractions done in one unit of time, never the times themselves. As a quick check, working together must always take <em>less</em> time than the fastest worker alone.</p>
         </insight>
 
         <figure xml:id="fig-two-taps-tank">
@@ -160,8 +167,19 @@
                 <p>Mutua can make a gate in <m>6</m> days and Njeri can make one in <m>3</m> days. How long do they take working together?</p>
             </statement>
             <solution>
-                <p>In one day Mutua makes <m>\tfrac{1}{6}</m> of the gate and Njeri <m>\tfrac{1}{3}</m>. Together: <m>\tfrac{1}{6} + \tfrac{1}{3} = \tfrac{1}{6} + \tfrac{2}{6} = \tfrac{1}{2}</m> of the gate a day.</p>
-                <p>The time is <m>1 \div \tfrac{1}{2} = 2</m> days.</p>
+                <p>In one day, Mutua makes <m>\dfrac{1}{6}</m> of the gate and Njeri makes <m>\dfrac{1}{3}</m>. Add their daily rates:
+                    <md>
+                        <mrow>\text{Combined rate} \amp = \dfrac{1}{6} + \dfrac{1}{3}</mrow>
+                        <mrow>\amp = \dfrac{1}{6} + \dfrac{2}{6}</mrow>
+                        <mrow>\amp = \dfrac{3}{6} = \dfrac{1}{2} \text{ of the gate a day}</mrow>
+                    </md>
+                </p>
+                <p>Find the time to finish <m>1</m> whole gate:
+                    <md>
+                        <mrow>\text{Time together} \amp = 1 \div \dfrac{1}{2} = 2 \text{ days}</mrow>
+                    </md>
+                </p>
+                <p>Check: <m>2</m> days is less than Njeri's <m>3</m> days alone, and in <m>2</m> days they make <m>\dfrac{2}{6} + \dfrac{2}{3} = \dfrac{1}{3} + \dfrac{2}{3} = 1</m> gate.</p>
             </solution>
         </example>
 
@@ -171,8 +189,20 @@
                 <p>Tractor A ploughs a farm in <m>10</m> hours and tractor B in <m>15</m> hours. How long do they take together, and what fraction of the farm do they plough in <m>4</m> hours?</p>
             </statement>
             <solution>
-                <p>Together: <m>\tfrac{1}{10} + \tfrac{1}{15} = \tfrac{3}{30} + \tfrac{2}{30} = \tfrac{1}{6}</m> of the farm an hour, so <m>6</m> hours.</p>
-                <p>In <m>4</m> hours they plough <m>4 \times \tfrac{1}{6} = \tfrac{2}{3}</m> of the farm.</p>
+                <p>Find their combined hourly rate using the LCM of <m>10</m> and <m>15</m>, which is <m>30</m>:
+                    <md>
+                        <mrow>\text{Combined rate} \amp = \dfrac{1}{10} + \dfrac{1}{15}</mrow>
+                        <mrow>\amp = \dfrac{3}{30} + \dfrac{2}{30}</mrow>
+                        <mrow>\amp = \dfrac{5}{30} = \dfrac{1}{6} \text{ of the farm an hour}</mrow>
+                    </md>
+                </p>
+                <p>Find the time to plough the whole farm and the fraction ploughed in <m>4</m> hours:
+                    <md>
+                        <mrow>\text{Time together} \amp = 1 \div \dfrac{1}{6} = 6 \text{ hours}</mrow>
+                        <mrow>\text{Fraction in } 4 \text{ hours} \amp = 4 \times \dfrac{1}{6} = \dfrac{4}{6} = \dfrac{2}{3} \text{ of the farm}</mrow>
+                    </md>
+                </p>
+                <p>Check: <m>6</m> hours is less than Tractor A's <m>10</m> hours, and in <m>4</m> hours the tractors plough <m>\dfrac{4}{10} + \dfrac{4}{15} = \dfrac{12 + 8}{30} = \dfrac{20}{30} = \dfrac{2}{3}</m>.</p>
             </solution>
         </example>
 
@@ -182,8 +212,25 @@
                 <p>Kiprop can paint a hall in <m>12</m> days and Auma in <m>8</m> days. Kiprop works alone for <m>2</m> days, then Auma joins and they finish together. How many days does the whole job take?</p>
             </statement>
             <solution>
-                <p>In <m>2</m> days Kiprop paints <m>\tfrac{2}{12} = \tfrac{1}{6}</m> of the hall, so <m>\tfrac{5}{6}</m> is left.</p>
-                <p>Together they paint <m>\tfrac{1}{12} + \tfrac{1}{8} = \tfrac{2}{24} + \tfrac{3}{24} = \tfrac{5}{24}</m> a day, so the rest takes <m>\tfrac{5}{6} \div \tfrac{5}{24} = 4</m> days. The whole job takes <m>2 + 4 = 6</m> days.</p>
+                <p>First find how much Kiprop paints in the first <m>2</m> days and how much of the hall is left:
+                    <md>
+                        <mrow>\text{Done by Kiprop} \amp = 2 \times \dfrac{1}{12} = \dfrac{2}{12} = \dfrac{1}{6}</mrow>
+                        <mrow>\text{Fraction left} \amp = 1 - \dfrac{1}{6} = \dfrac{5}{6}</mrow>
+                    </md>
+                </p>
+                <p>Next find their combined daily rate (the LCM of <m>12</m> and <m>8</m> is <m>24</m>):
+                    <md>
+                        <mrow>\text{Combined rate} \amp = \dfrac{1}{12} + \dfrac{1}{8}</mrow>
+                        <mrow>\amp = \dfrac{2}{24} + \dfrac{3}{24} = \dfrac{5}{24} \text{ of the hall a day}</mrow>
+                    </md>
+                </p>
+                <p>Divide the remaining fraction by the combined rate, then add the first <m>2</m> days:
+                    <md>
+                        <mrow>\text{Time together} \amp = \dfrac{5}{6} \div \dfrac{5}{24} = \dfrac{5}{6} \times \dfrac{24}{5} = 4 \text{ days}</mrow>
+                        <mrow>\text{Total time} \amp = 2 + 4 = 6 \text{ days}</mrow>
+                    </md>
+                </p>
+                <p>Check: Kiprop works all <m>6</m> days (<m>\dfrac{6}{12} = \dfrac{1}{2}</m>) and Auma works <m>4</m> days (<m>\dfrac{4}{8} = \dfrac{1}{2}</m>), so together they paint <m>\dfrac{1}{2} + \dfrac{1}{2} = 1</m> whole hall.</p>
             </solution>
         </example>
 
@@ -211,33 +258,118 @@
             <exercise xml:id="ex-together-4-and-12">
                 <statement><p>A can do a job in <m>4</m> hours and B in <m>12</m> hours. How long do they take together?</p></statement>
                 <answer><p><m>3</m> hours</p></answer>
-                <solution><p><m>\tfrac{1}{4} + \tfrac{1}{12} = \tfrac{4}{12} = \tfrac{1}{3}</m> an hour, so <m>3</m> hours.</p></solution>
+                <solution>
+                    <p>Add their hourly rates:
+                        <md>
+                            <mrow>\text{Combined rate} \amp = \dfrac{1}{4} + \dfrac{1}{12}</mrow>
+                            <mrow>\amp = \dfrac{3}{12} + \dfrac{1}{12} = \dfrac{4}{12} = \dfrac{1}{3} \text{ of the job an hour}</mrow>
+                        </md>
+                    </p>
+                    <p>Find the time together:
+                        <md>
+                            <mrow>\text{Time together} \amp = 1 \div \dfrac{1}{3} = 3 \text{ hours}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: in <m>3</m> hours, A does <m>\dfrac{3}{4}</m> and B does <m>\dfrac{3}{12} = \dfrac{1}{4}</m>, giving <m>1</m> whole job.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-road-crews-20-30">
                 <statement><p>Two road crews take <m>20</m> days and <m>30</m> days to do a job alone. How long do they take together, and what fraction of the job do they do in <m>5</m> days?</p></statement>
                 <answer><p><m>12</m> days; <m>\tfrac{5}{12}</m></p></answer>
+                <solution>
+                    <p>Add their daily rates using the LCM of <m>20</m> and <m>30</m>, which is <m>60</m>:
+                        <md>
+                            <mrow>\text{Combined rate} \amp = \dfrac{1}{20} + \dfrac{1}{30}</mrow>
+                            <mrow>\amp = \dfrac{3}{60} + \dfrac{2}{60} = \dfrac{5}{60} = \dfrac{1}{12} \text{ of the job a day}</mrow>
+                        </md>
+                    </p>
+                    <p>Find the time together and the fraction done in <m>5</m> days:
+                        <md>
+                            <mrow>\text{Time together} \amp = 1 \div \dfrac{1}{12} = 12 \text{ days}</mrow>
+                            <mrow>\text{Fraction in } 5 \text{ days} \amp = 5 \times \dfrac{1}{12} = \dfrac{5}{12}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: in <m>5</m> days, the two crews do <m>\dfrac{5}{20} + \dfrac{5}{30} = \dfrac{1}{4} + \dfrac{1}{6} = \dfrac{5}{12}</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-three-workers">
                 <statement><p>Three workers take <m>6</m>, <m>10</m> and <m>15</m> days to do a job alone. How long do they take together?</p></statement>
                 <answer><p><m>3</m> days</p></answer>
-                <solution><p><m>\tfrac{1}{6} + \tfrac{1}{10} + \tfrac{1}{15} = \tfrac{5 + 3 + 2}{30} = \tfrac{1}{3}</m> a day, so <m>3</m> days.</p></solution>
+                <solution>
+                    <p>Add all three daily rates using the LCM of <m>6</m>, <m>10</m> and <m>15</m>, which is <m>30</m>:
+                        <md>
+                            <mrow>\text{Combined rate} \amp = \dfrac{1}{6} + \dfrac{1}{10} + \dfrac{1}{15}</mrow>
+                            <mrow>\amp = \dfrac{5}{30} + \dfrac{3}{30} + \dfrac{2}{30}</mrow>
+                            <mrow>\amp = \dfrac{10}{30} = \dfrac{1}{3} \text{ of the job a day}</mrow>
+                        </md>
+                    </p>
+                    <p>Find the time together:
+                        <md>
+                            <mrow>\text{Time together} \amp = 1 \div \dfrac{1}{3} = 3 \text{ days}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: <m>\dfrac{3}{6} + \dfrac{3}{10} + \dfrac{3}{15} = \dfrac{1}{2} + \dfrac{3}{10} + \dfrac{1}{5} = \dfrac{5 + 3 + 2}{10} = 1</m> whole job.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-find-b-alone">
                 <statement><p>Together A and B take <m>8</m> days to do a job. A alone takes <m>12</m> days. How long does B take alone?</p></statement>
                 <answer><p><m>24</m> days</p></answer>
-                <solution><p>B's rate is <m>\tfrac{1}{8} - \tfrac{1}{12} = \tfrac{1}{24}</m> of the job a day.</p></solution>
+                <solution>
+                    <p>Subtract A's daily rate from their combined daily rate (do not subtract the times):
+                        <md>
+                            <mrow>\text{B's rate} \amp = \dfrac{1}{8} - \dfrac{1}{12}</mrow>
+                            <mrow>\amp = \dfrac{3}{24} - \dfrac{2}{24} = \dfrac{1}{24} \text{ of the job a day}</mrow>
+                        </md>
+                    </p>
+                    <p>Find B's time alone:
+                        <md>
+                            <mrow>\text{B's time} \amp = 1 \div \dfrac{1}{24} = 24 \text{ days}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: together, <m>\dfrac{1}{12} + \dfrac{1}{24} = \dfrac{3}{24} = \dfrac{1}{8}</m> of the job a day, which is <m>8</m> days.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-a-starts-first">
                 <statement><p>A can do a job in <m>9</m> days and B in <m>18</m> days. A works alone for <m>3</m> days, then they finish together. How many days does the job take in all?</p></statement>
                 <answer><p><m>7</m> days</p></answer>
-                <solution><p>A does <m>\tfrac{3}{9} = \tfrac{1}{3}</m>, leaving <m>\tfrac{2}{3}</m>. Together they do <m>\tfrac{1}{9} + \tfrac{1}{18} = \tfrac{1}{6}</m> a day, so <m>\tfrac{2}{3} \div \tfrac{1}{6} = 4</m> more days: <m>7</m> in all.</p></solution>
+                <solution>
+                    <p>Find the fraction done by A in <m>3</m> days and the fraction left:
+                        <md>
+                            <mrow>\text{Done by A} \amp = 3 \times \dfrac{1}{9} = \dfrac{3}{9} = \dfrac{1}{3}</mrow>
+                            <mrow>\text{Fraction left} \amp = 1 - \dfrac{1}{3} = \dfrac{2}{3}</mrow>
+                        </md>
+                    </p>
+                    <p>Find their combined daily rate and the extra days needed:
+                        <md>
+                            <mrow>\text{Combined rate} \amp = \dfrac{1}{9} + \dfrac{1}{18} = \dfrac{2}{18} + \dfrac{1}{18} = \dfrac{3}{18} = \dfrac{1}{6} \text{ a day}</mrow>
+                            <mrow>\text{Time together} \amp = \dfrac{2}{3} \div \dfrac{1}{6} = \dfrac{2}{3} \times 6 = 4 \text{ days}</mrow>
+                            <mrow>\text{Total time} \amp = 3 + 4 = 7 \text{ days}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: A works <m>7</m> days (<m>\dfrac{7}{9}</m>) and B works <m>4</m> days (<m>\dfrac{4}{18} = \dfrac{2}{9}</m>), giving <m>\dfrac{7}{9} + \dfrac{2}{9} = 1</m> whole job.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-twice-as-fast">
                 <title>Challenge: Twice as Fast</title>
                 <statement><p>Two workers together take <m>6</m> days to do a job. One works twice as fast as the other. How long would each take alone?</p></statement>
                 <hint><p>If the slower worker does <m>r</m> of the job a day, the faster does <m>2r</m>.</p></hint>
                 <answer><p><m>9</m> days and <m>18</m> days</p></answer>
-                <solution><p><m>r + 2r = \tfrac{1}{6}</m>, so <m>r = \tfrac{1}{18}</m>. The slower takes <m>18</m> days and the faster <m>9</m> days.</p></solution>
+                <solution>
+                    <p>Let the slower worker's daily rate be <m>r</m>, so the faster worker's daily rate is <m>2r</m>. Together they do <m>\dfrac{1}{6}</m> of the job a day:
+                        <md>
+                            <mrow>r + 2r \amp = \dfrac{1}{6}</mrow>
+                            <mrow>3r \amp = \dfrac{1}{6}</mrow>
+                            <mrow>r \amp = \dfrac{1}{6} \div 3 = \dfrac{1}{18} \text{ a day}</mrow>
+                        </md>
+                    </p>
+                    <p>The faster worker's rate is <m>2r = 2 \times \dfrac{1}{18} = \dfrac{2}{18} = \dfrac{1}{9}</m> a day. Therefore:
+                        <md>
+                            <mrow>\text{Slower worker's time} \amp = 1 \div \dfrac{1}{18} = 18 \text{ days}</mrow>
+                            <mrow>\text{Faster worker's time} \amp = 1 \div \dfrac{1}{9} = 9 \text{ days}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: <m>9</m> days is half of <m>18</m> days (twice as fast), and together <m>\dfrac{1}{9} + \dfrac{1}{18} = \dfrac{3}{18} = \dfrac{1}{6}</m>, which is <m>6</m> days.</p>
+                </solution>
             </exercise>
         </exercises>
 
@@ -330,12 +462,18 @@
 
         <insight xml:id="insight-filling-and-emptying">
             <title>Filling and Emptying</title>
-            <p>An inlet that fills a tank in <m>a</m> hours adds <m>\dfrac{1}{a}</m> of the tank each hour; an outlet that empties it in <m>c</m> hours removes <m>\dfrac{1}{c}</m>. With both open the net rate is <m>\dfrac{1}{a} - \dfrac{1}{c}</m> of the tank an hour, and the time to fill is <m>1 \div</m> (net rate). If the outlet is faster, the net rate is negative and the tank empties; if they are equally fast, the level never changes. The outlet takes away its fraction each hour.</p>
+            <p>An inlet that fills a tank in <m>a</m> hours adds <m>\dfrac{1}{a}</m> of the tank each hour; an outlet that empties it in <m>c</m> hours removes <m>\dfrac{1}{c}</m>. With both open:
+                <md>
+                    <mrow>\text{net filling rate} \amp = \dfrac{1}{a} - \dfrac{1}{c}</mrow>
+                </md>
+            </p>
+            <p>If this rate is positive, a tank that still needs a fraction <m>f</m> fills in <m>f \div (\text{net filling rate})</m> hours (<m>f = 1</m> when starting from empty). If the outlet is faster, the net emptying rate is <m>\dfrac{1}{c} - \dfrac{1}{a}</m>, so a tank containing water drains away (and an empty tank stays empty). If both rates are equal, the level never changes.</p>
+            <p>When planning drivers or workers under maximum-hours limits, divide total hours needed by the maximum hours one person may work, then <em>round up</em> to the next whole number and state why rounding down would leave hours uncovered.</p>
         </insight>
 
         <note xml:id="note-safe-working-hours">
             <title>Safe Working Hours</title>
-            <p>Tired drivers cause many road crashes. In Kenya the law, and the National Transport and Safety Authority (NTSA), set rules on how long drivers of public service vehicles may drive; look up the current rules. The hours in this chapter are a company's own rules, invented for practice. Keeping to safe hours is part of a driver's responsibility to passengers and other road users.</p>
+            <p>Tired drivers cause many road crashes. In Kenya, the law and the National Transport and Safety Authority (NTSA) set rules on how long drivers of public service vehicles may drive; look up the current rules. The hours in this chapter are a company's own rules, invented for practice. Keeping to safe hours is part of a driver's responsibility to passengers and other road users.</p>
         </note>
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
@@ -346,8 +484,20 @@
                 <p>A pump fills the school's water tank in <m>5</m> hours. The kitchen taps empty the full tank in <m>20</m> hours. The tank is empty and both are turned on. How long does the tank take to fill?</p>
             </statement>
             <solution>
-                <p>The net rate is <m>\tfrac{1}{5} - \tfrac{1}{20} = \tfrac{4}{20} - \tfrac{1}{20} = \tfrac{3}{20}</m> of the tank an hour.</p>
-                <p>The time is <m>1 \div \tfrac{3}{20} = \tfrac{20}{3} = 6\tfrac{2}{3}</m> hours, that is <m>6</m> h <m>40</m> min. Check with <xref ref="fig-two-taps-tank"/>: set <m>a = 5</m>, clear tap B, open the outlet and set <m>c = 20</m>.</p>
+                <p>Subtract the outlet rate from the inlet rate:
+                    <md>
+                        <mrow>\text{Net filling rate} \amp = \dfrac{1}{5} - \dfrac{1}{20}</mrow>
+                        <mrow>\amp = \dfrac{4}{20} - \dfrac{1}{20} = \dfrac{3}{20} \text{ of the tank an hour}</mrow>
+                    </md>
+                </p>
+                <p>Find the time to fill the empty tank (<m>1</m> whole tank):
+                    <md>
+                        <mrow>\text{Time to fill} \amp = 1 \div \dfrac{3}{20}</mrow>
+                        <mrow>\amp = \dfrac{20}{3} = 6\tfrac{2}{3} \text{ hours}</mrow>
+                    </md>
+                </p>
+                <p>Convert <m>\dfrac{2}{3}</m> of an hour to minutes: <m>\dfrac{2}{3} \times 60 = 40</m> min, so the tank fills in <m>6</m> h <m>40</m> min.</p>
+                <p>Check: in <m>\dfrac{20}{3}</m> h, the pump adds <m>\dfrac{20}{3} \times \dfrac{1}{5} = \dfrac{4}{3}</m> of the tank and the taps remove <m>\dfrac{20}{3} \times \dfrac{1}{20} = \dfrac{1}{3}</m>, leaving <m>\dfrac{4}{3} - \dfrac{1}{3} = 1</m> full tank. You can also check with <xref ref="fig-two-taps-tank"/>: set <m>a = 5</m>, clear tap B, open the outlet and set <m>c = 20</m>.</p>
             </solution>
         </example>
 
@@ -357,8 +507,20 @@
                 <p>Two inlets fill a tank in <m>6</m> hours and <m>4</m> hours, and a drain empties it in <m>8</m> hours. With all three open, how long does the empty tank take to fill?</p>
             </statement>
             <solution>
-                <p><m>\tfrac{1}{6} + \tfrac{1}{4} - \tfrac{1}{8} = \tfrac{4}{24} + \tfrac{6}{24} - \tfrac{3}{24} = \tfrac{7}{24}</m> of the tank an hour.</p>
-                <p>The time is <m>\tfrac{24}{7} \approx 3.4</m> hours (about <m>3</m> h <m>26</m> min).</p>
+                <p>Add the two inlet rates and subtract the drain rate (the LCM of <m>6</m>, <m>4</m> and <m>8</m> is <m>24</m>):
+                    <md>
+                        <mrow>\text{Net filling rate} \amp = \dfrac{1}{6} + \dfrac{1}{4} - \dfrac{1}{8}</mrow>
+                        <mrow>\amp = \dfrac{4}{24} + \dfrac{6}{24} - \dfrac{3}{24}</mrow>
+                        <mrow>\amp = \dfrac{7}{24} \text{ of the tank an hour}</mrow>
+                    </md>
+                </p>
+                <p>Find the time to fill the tank:
+                    <md>
+                        <mrow>\text{Time to fill} \amp = 1 \div \dfrac{7}{24}</mrow>
+                        <mrow>\amp = \dfrac{24}{7} = 3\tfrac{3}{7} \text{ hours} \approx 3.4 \text{ hours}</mrow>
+                    </md>
+                </p>
+                <p>In hours and minutes, <m>\dfrac{3}{7} \times 60 \approx 26</m> min, so the tank fills in about <m>3</m> h <m>26</m> min.</p>
             </solution>
         </example>
 
@@ -368,8 +530,18 @@
                 <p>A transport company needs <m>250</m> hours of driving a week. Its rule is at most <m>7</m> hours a day on at most <m>5</m> days a week. How many drivers does it need? How many if the daily limit falls to <m>6</m> hours?</p>
             </statement>
             <solution>
-                <p>One driver may drive <m>7 \times 5 = 35</m> hours a week. <m>250 \div 35 = 7.14\ldots</m>; <m>7</m> drivers give only <m>245</m> hours, so <m>8</m> drivers are needed.</p>
-                <p>At <m>6</m> hours a day one driver gives <m>30</m> hours. <m>250 \div 30 = 8.33\ldots</m>, so <m>9</m> drivers.</p>
+                <p>First find the maximum weekly hours for one driver at <m>7</m> hours a day:
+                    <md>
+                        <mrow>\text{Hours per driver} \amp = 7 \times 5 = 35 \text{ hours a week}</mrow>
+                        <mrow>\text{Drivers} \amp = 250 \div 35 = 7\tfrac{1}{7} \approx 7.14</mrow>
+                    </md>
+                Since <m>7</m> drivers cover only <m>7 \times 35 = 245</m> hours (leaving <m>5</m> hours uncovered), round up to <m>8</m> drivers.</p>
+                <p>If the daily limit falls to <m>6</m> hours a day:
+                    <md>
+                        <mrow>\text{Hours per driver} \amp = 6 \times 5 = 30 \text{ hours a week}</mrow>
+                        <mrow>\text{Drivers} \amp = 250 \div 30 = 8\tfrac{1}{3} \approx 8.33</mrow>
+                    </md>
+                Since <m>8</m> drivers cover only <m>8 \times 30 = 240</m> hours (short by <m>10</m> hours), round up to <m>9</m> drivers.</p>
             </solution>
         </example>
 
@@ -392,32 +564,116 @@
             <exercise xml:id="ex-inlet-3-outlet-12">
                 <statement><p>An inlet fills a tank in <m>3</m> hours and an outlet empties it in <m>12</m> hours. Both are opened when the tank is empty. How long does it take to fill?</p></statement>
                 <answer><p><m>4</m> hours</p></answer>
-                <solution><p><m>\tfrac{1}{3} - \tfrac{1}{12} = \tfrac{3}{12} = \tfrac{1}{4}</m> an hour.</p></solution>
+                <solution>
+                    <p>Subtract the outlet rate from the inlet rate:
+                        <md>
+                            <mrow>\text{Net filling rate} \amp = \dfrac{1}{3} - \dfrac{1}{12}</mrow>
+                            <mrow>\amp = \dfrac{4}{12} - \dfrac{1}{12} = \dfrac{3}{12} = \dfrac{1}{4} \text{ of the tank an hour}</mrow>
+                        </md>
+                    </p>
+                    <p>Find the time to fill the empty tank:
+                        <md>
+                            <mrow>\text{Time to fill} \amp = 1 \div \dfrac{1}{4} = 4 \text{ hours}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: in <m>4</m> hours, the inlet adds <m>\dfrac{4}{3}</m> and the outlet removes <m>\dfrac{4}{12} = \dfrac{1}{3}</m>, leaving <m>1</m> full tank.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-emptying-full-tank">
                 <statement><p>A tank is full. Its inlet fills it in <m>10</m> hours and its outlet empties it in <m>6</m> hours. With both open, how long does it take to empty?</p></statement>
                 <answer><p><m>15</m> hours</p></answer>
-                <solution><p>It loses <m>\tfrac{1}{6} - \tfrac{1}{10} = \tfrac{1}{15}</m> of the tank an hour.</p></solution>
+                <solution>
+                    <p>Because <m>\dfrac{1}{6} \gt \dfrac{1}{10}</m>, the outlet empties faster than the inlet fills. Find the net emptying rate (the LCM of <m>6</m> and <m>10</m> is <m>30</m>):
+                        <md>
+                            <mrow>\text{Net emptying rate} \amp = \dfrac{1}{6} - \dfrac{1}{10}</mrow>
+                            <mrow>\amp = \dfrac{5}{30} - \dfrac{3}{30} = \dfrac{2}{30} = \dfrac{1}{15} \text{ of the tank an hour}</mrow>
+                        </md>
+                    </p>
+                    <p>Find the time to empty <m>1</m> full tank:
+                        <md>
+                            <mrow>\text{Time to empty} \amp = 1 \div \dfrac{1}{15} = 15 \text{ hours}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: in <m>15</m> hours, the outlet removes <m>\dfrac{15}{6} = 2.5</m> tanks while the inlet adds <m>\dfrac{15}{10} = 1.5</m> tanks, a net loss of <m>1</m> full tank.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-half-full-tank">
                 <statement><p>A tank is half full. The inlet fills an empty tank in <m>8</m> hours and the outlet empties a full one in <m>12</m> hours. With both open, how long does it take to fill?</p></statement>
                 <answer><p><m>12</m> hours</p></answer>
-                <solution><p>Net rate <m>\tfrac{1}{8} - \tfrac{1}{12} = \tfrac{1}{24}</m>, and <m>\tfrac{1}{2} \div \tfrac{1}{24} = 12</m>.</p></solution>
+                <solution>
+                    <p>Only the top half of the tank needs to be filled:
+                        <md>
+                            <mrow>\text{Fraction to fill} \amp = 1 - \dfrac{1}{2} = \dfrac{1}{2}</mrow>
+                        </md>
+                    </p>
+                    <p>Find the net filling rate (the LCM of <m>8</m> and <m>12</m> is <m>24</m>):
+                        <md>
+                            <mrow>\text{Net filling rate} \amp = \dfrac{1}{8} - \dfrac{1}{12}</mrow>
+                            <mrow>\amp = \dfrac{3}{24} - \dfrac{2}{24} = \dfrac{1}{24} \text{ of the tank an hour}</mrow>
+                        </md>
+                    </p>
+                    <p>Divide the fraction still to fill by the net rate:
+                        <md>
+                            <mrow>\text{Time to fill} \amp = \dfrac{1}{2} \div \dfrac{1}{24} = \dfrac{1}{2} \times 24 = 12 \text{ hours}</mrow>
+                        </md>
+                    </p>
+                    <p>Check: in <m>12</m> hours, the inlet adds <m>\dfrac{12}{8} = 1\tfrac{1}{2}</m> tanks and the outlet removes <m>\dfrac{12}{12} = 1</m> tank, adding the <m>\dfrac{1}{2}</m> tank needed.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-drivers-330-hours">
                 <statement><p>A company needs <m>330</m> hours of driving a week. Its drivers may drive at most <m>8</m> hours a day on <m>5</m> days a week. How many drivers does it need?</p></statement>
                 <answer><p><m>9</m> drivers</p></answer>
-                <solution><p><m>330 \div 40 = 8.25</m>; <m>8</m> drivers give only <m>320</m> hours, so <m>9</m>.</p></solution>
+                <solution>
+                    <p>Find the maximum weekly hours per driver and divide:
+                        <md>
+                            <mrow>\text{Hours per driver} \amp = 8 \times 5 = 40 \text{ hours a week}</mrow>
+                            <mrow>\text{Drivers} \amp = 330 \div 40 = 8.25</mrow>
+                        </md>
+                    </p>
+                    <p>Since <m>8</m> drivers cover only <m>8 \times 40 = 320</m> hours (leaving <m>10</m> hours uncovered), round up to <m>9</m> drivers (who can cover up to <m>9 \times 40 = 360</m> hours).</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-lorry-14-hours">
                 <statement><p>A lorry trip needs <m>14</m> hours of driving, and one driver may drive at most <m>8</m> hours a day. (a) How many days does the trip take with one driver? (b) How many hours does each drive if two drivers share the driving equally?</p></statement>
                 <answer><p>(a) <m>2</m> days (b) <m>7</m> hours each, so the trip can be done in one day</p></answer>
+                <solution>
+                    <p>(a) Divide the total driving time by the daily limit for one driver:
+                        <md>
+                            <mrow>14 \div 8 \amp = 1.75 \text{ days}</mrow>
+                        </md>
+                    In <m>1</m> day, the driver can drive at most <m>8</m> hours, leaving <m>14 - 8 = 6</m> hours for the next day. Round up to <m>2</m> days.</p>
+                    <p>(b) Share the <m>14</m> hours equally between two drivers:
+                        <md>
+                            <mrow>14 \div 2 \amp = 7 \text{ hours each}</mrow>
+                        </md>
+                    Since <m>7 \le 8</m>, neither driver goes over the daily limit, so the trip can be done in <m>1</m> day.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-fill-time-formula">
                 <title>Challenge: A Formula for the Time</title>
                 <statement><p>Show that an inlet that fills a tank in <m>a</m> hours and an outlet that empties it in <m>c</m> hours fill the empty tank in <m>\dfrac{ac}{c - a}</m> hours, when <m>c \gt a</m>. What happens when <m>c \le a</m>?</p></statement>
                 <answer><p>The net rate is <m>\dfrac{c - a}{ac}</m>; if <m>c \le a</m> the tank never fills (the net rate is <m>0</m> or negative).</p></answer>
-                <solution><p><m>\dfrac{1}{a} - \dfrac{1}{c} = \dfrac{c - a}{ac}</m>, so the time is <m>\dfrac{ac}{c - a}</m>. If <m>c = a</m> the net rate is <m>0</m> and the level stays where it is; if <m>c \lt a</m> the outlet is faster and the net rate is negative: the tank never fills.</p></solution>
+                <solution>
+                    <p>Subtract the outlet rate from the inlet rate using the common denominator <m>ac</m>:
+                        <md>
+                            <mrow>\text{Net filling rate} \amp = \dfrac{1}{a} - \dfrac{1}{c}</mrow>
+                            <mrow>\amp = \dfrac{c}{ac} - \dfrac{a}{ac}</mrow>
+                            <mrow>\amp = \dfrac{c - a}{ac} \text{ of the tank an hour}</mrow>
+                        </md>
+                    </p>
+                    <p>When <m>c \gt a</m>, the numerator <m>c - a</m> is positive, so the time to fill the empty tank is:
+                        <md>
+                            <mrow>\text{Time to fill} \amp = 1 \div \dfrac{c - a}{ac} = \dfrac{ac}{c - a} \text{ hours}</mrow>
+                        </md>
+                    (Check with <xref ref="ex-inlet-3-outlet-12"/>, where <m>a = 3</m> and <m>c = 12</m>: <m>\dfrac{3 \times 12}{12 - 3} = \dfrac{36}{9} = 4</m> hours.)</p>
+                    <p>When <m>c \le a</m>, the tank never fills:</p>
+                    <p>
+                        <ul>
+                            <li><p>If <m>c = a</m>, the net rate is <m>0</m>: water leaves as fast as it enters, so an empty tank stays empty (and a partly full tank stays at the same level).</p></li>
+                            <li><p>If <m>c \lt a</m>, the net rate is negative: the outlet is faster than the inlet, so an empty tank stays empty and any water in the tank drains out.</p></li>
+                        </ul>
+                    </p>
+                </solution>
             </exercise>
         </exercises>
 

@@ -128,9 +128,12 @@
 
         <insight xml:id="insight-mixtures">
             <title>Mixtures</title>
-            <p>A <term>mixture</term> is made of two or more <term>components</term>. When the components are mixed in a ratio, find each component by sharing in that ratio. The cost of 1 kg (or 1 litre) of the mixture is</p>
-            <p><md>\text{cost of 1 kg} = \frac{\text{total cost}}{\text{total mass}}</md></p>
-            <p>It always lies between the two prices, nearer the one used more; it is the mean of the prices only when equal masses are used. The cost of a mixture leans towards the ingredient you use more of.</p>
+            <p>A <term>mixture</term> is made of two or more <term>components</term>. When the components are mixed in a ratio, find each component by sharing the total in that ratio. Keep units consistent (all kilograms or all litres), and include every component in the total—even an uncosted one such as water at Ksh <m>0</m>:
+                <md>
+                    <mrow>\text{cost of } 1\,\text{kg} \amp = \dfrac{\text{total cost}}{\text{total mass}}</mrow>
+                    <mrow>\text{cost of } 1\,\text{litre} \amp = \dfrac{\text{total cost}}{\text{total volume}}</mrow>
+                </md>
+            The unit cost always lies between the lowest and highest component prices (when the prices differ) and leans towards the component used more. It equals the simple mean of the prices <em>only</em> when equal masses or equal volumes are used.</p>
         </insight>
 
         <xi:include href="../lesson-plan-templates/example-intro.ptx" />
@@ -141,8 +144,20 @@
                 <p>The school kitchen makes <m>40\,\text{litres}</m> of milk and water for chai, in the ratio <m>7 : 3</m>. Milk costs Ksh <m>60</m> a litre (the water is not costed). How much milk is used, and what does 1 litre of the mixture cost?</p>
             </statement>
             <solution>
-                <p><m>10</m> parts make <m>40\,\text{litres}</m>, so one part is <m>4\,\text{litres}</m>: milk <m>7 \times 4 = 28\,\text{litres}</m> and water <m>12\,\text{litres}</m>.</p>
-                <p>The milk costs <m>28 \times 60 = 1680</m>, Ksh <m>1680</m>, so 1 litre of the mixture costs <m>1680 \div 40 = 42</m>, Ksh <m>42</m>.</p>
+                <p>Find the total number of parts and share the <m>40\,\text{litres}</m>:
+                    <md>
+                        <mrow>\text{Total parts} \amp = 7 + 3 = 10</mrow>
+                        <mrow>\text{One part} \amp = 40 \div 10 = 4\,\text{litres}</mrow>
+                        <mrow>\text{Milk} \amp = 7 \times 4 = 28\,\text{litres}</mrow>
+                        <mrow>\text{Water} \amp = 3 \times 4 = 12\,\text{litres}</mrow>
+                    </md>
+                (Check: <m>28 + 12 = 40\,\text{litres}</m>.)</p>
+                <p>Taking water as Ksh <m>0</m>, find the total cost and divide by the total volume of <m>40\,\text{litres}</m>:
+                    <md>
+                        <mrow>\text{Total cost} \amp = 28 \times 60 + 12 \times 0 = 1680 \text{ (Ksh } 1680\text{)}</mrow>
+                        <mrow>\text{Cost of } 1\,\text{litre} \amp = 1680 \div 40 = 42 \text{ (Ksh } 42\text{)}</mrow>
+                    </md>
+                Check: Ksh <m>42</m> lies between Ksh <m>0</m> and Ksh <m>60</m>, nearer Ksh <m>60</m> because more milk is used than water.</p>
             </solution>
         </example>
 
@@ -152,8 +167,18 @@
                 <p>A roaster blends <m>6\,\text{kg}</m> of grade AA coffee at Ksh <m>1600</m> a kilogram with <m>9\,\text{kg}</m> of grade AB coffee at Ksh <m>1300</m> a kilogram. What does 1 kg of the blend cost?</p>
             </statement>
             <solution>
-                <p>Total cost: <m>6 \times 1600 + 9 \times 1300 = 9600 + 11\,700 = 21\,300</m>. Total mass: <m>15\,\text{kg}</m>.</p>
-                <p><m>21\,300 \div 15 = 1420</m>, so Ksh <m>1420</m> a kilogram: nearer the AB price, because more AB is used.</p>
+                <p>Find the total cost and total mass of the blend:
+                    <md>
+                        <mrow>\text{Total cost} \amp = 6 \times 1600 + 9 \times 1300</mrow>
+                        <mrow>\amp = 9600 + 11\,700 = 21\,300 \text{ (Ksh } 21\,300\text{)}</mrow>
+                        <mrow>\text{Total mass} \amp = 6 + 9 = 15\,\text{kg}</mrow>
+                    </md>
+                </p>
+                <p>Divide the total cost by the total mass:
+                    <md>
+                        <mrow>\text{Cost of } 1\,\text{kg} = 21\,300 \div 15 = 1420 \text{ (Ksh } 1420\text{)}</mrow>
+                    </md>
+                Check: the simple mean is <m>(1600 + 1300) \div 2 = 1450</m>. Because more AB (<m>9\,\text{kg}</m>) than AA (<m>6\,\text{kg}</m>) is used, Ksh <m>1420</m> is pulled below Ksh <m>1450</m> towards the AB price.</p>
             </solution>
         </example>
 
@@ -163,8 +188,21 @@
                 <p>A farmer mixes maize germ and sunflower cake in the ratio <m>7 : 3</m> to make <m>300\,\text{kg}</m> of dairy meal. Maize germ costs Ksh <m>35</m> a kilogram and sunflower cake Ksh <m>60</m>. Find the mass of each and the cost of 1 kg of the meal.</p>
             </statement>
             <solution>
-                <p>One part is <m>300 \div 10 = 30\,\text{kg}</m>: maize germ <m>7 \times 30 = 210\,\text{kg}</m> and sunflower cake <m>3 \times 30 = 90\,\text{kg}</m>.</p>
-                <p>Total cost: <m>210 \times 35 + 90 \times 60 = 7350 + 5400 = 12\,750</m>, so 1 kg costs <m>12\,750 \div 300 = 42.50</m>, Ksh <m>42.50</m>.</p>
+                <p>Share <m>300\,\text{kg}</m> in the ratio <m>7 : 3</m>:
+                    <md>
+                        <mrow>\text{Total parts} \amp = 7 + 3 = 10</mrow>
+                        <mrow>\text{One part} \amp = 300 \div 10 = 30\,\text{kg}</mrow>
+                        <mrow>\text{Maize germ} \amp = 7 \times 30 = 210\,\text{kg}</mrow>
+                        <mrow>\text{Sunflower cake} \amp = 3 \times 30 = 90\,\text{kg}</mrow>
+                    </md>
+                (Check: <m>210 + 90 = 300\,\text{kg}</m>.)</p>
+                <p>Calculate the total cost and cost per kilogram:
+                    <md>
+                        <mrow>\text{Total cost} \amp = 210 \times 35 + 90 \times 60</mrow>
+                        <mrow>\amp = 7350 + 5400 = 12\,750 \text{ (Ksh } 12\,750\text{)}</mrow>
+                        <mrow>\text{Cost of } 1\,\text{kg} \amp = 12\,750 \div 300 = 42.50 \text{ (Ksh } 42.50\text{)}</mrow>
+                    </md>
+                Check: Ksh <m>42.50</m> lies between Ksh <m>35</m> and Ksh <m>60</m>, nearer Ksh <m>35</m> (below the mean of Ksh <m>47.50</m>) because there is more maize germ.</p>
             </solution>
         </example>
 
@@ -187,32 +225,117 @@
             <exercise xml:id="ex-feed-three-parts">
                 <statement><p>A <m>90\,\text{kg}</m> bag of feed contains maize bran, cotton seed cake and minerals in the ratio <m>12 : 5 : 1</m>. Find the mass of each.</p></statement>
                 <answer><p><m>60\,\text{kg}</m>, <m>25\,\text{kg}</m> and <m>5\,\text{kg}</m></p></answer>
+                <solution>
+                    <p>Add the ratio parts to find the mass of one part:
+                        <md>
+                            <mrow>\text{Total parts} \amp = 12 + 5 + 1 = 18</mrow>
+                            <mrow>\text{One part} \amp = 90 \div 18 = 5\,\text{kg}</mrow>
+                        </md>
+                    </p>
+                    <p>Multiply to find each component:
+                        <md>
+                            <mrow>\text{Maize bran} \amp = 12 \times 5 = 60\,\text{kg}</mrow>
+                            <mrow>\text{Cotton seed cake} \amp = 5 \times 5 = 25\,\text{kg}</mrow>
+                            <mrow>\text{Minerals} \amp = 1 \times 5 = 5\,\text{kg}</mrow>
+                        </md>
+                    Check: <m>60 + 25 + 5 = 90\,\text{kg}</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-rice-two-prices">
                 <statement><p><m>20\,\text{kg}</m> of rice at Ksh <m>140</m> a kilogram is mixed with <m>30\,\text{kg}</m> at Ksh <m>190</m>. Find the cost of 1 kg of the mixture.</p></statement>
                 <answer><p>Ksh <m>170</m></p></answer>
-                <solution><p><m>(20 \times 140 + 30 \times 190) \div 50 = 8500 \div 50 = 170</m>.</p></solution>
+                <solution>
+                    <p>Find the total cost and total mass:
+                        <md>
+                            <mrow>\text{Total cost} \amp = 20 \times 140 + 30 \times 190</mrow>
+                            <mrow>\amp = 2800 + 5700 = 8500 \text{ (Ksh } 8500\text{)}</mrow>
+                            <mrow>\text{Total mass} \amp = 20 + 30 = 50\,\text{kg}</mrow>
+                            <mrow>\text{Cost of } 1\,\text{kg} \amp = 8500 \div 50 = 170 \text{ (Ksh } 170\text{)}</mrow>
+                        </md>
+                    Check: Ksh <m>170</m> is above the mean (Ksh <m>165</m>) and nearer Ksh <m>190</m>, because more of the dearer rice is used.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-uji-flour-three">
                 <statement><p>Uji flour is made of maize, millet and sorghum flour in the ratio <m>5 : 4 : 1</m>, <m>30\,\text{kg}</m> in all. They cost Ksh <m>70</m>, Ksh <m>200</m> and Ksh <m>140</m> a kilogram. Find the mass of each and the cost of 1 kg of the uji flour.</p></statement>
                 <answer><p><m>15\,\text{kg}</m>, <m>12\,\text{kg}</m> and <m>3\,\text{kg}</m>; Ksh <m>129</m></p></answer>
-                <solution><p>Total cost <m>15 \times 70 + 12 \times 200 + 3 \times 140 = 1050 + 2400 + 420 = 3870</m>, and <m>3870 \div 30 = 129</m>.</p></solution>
+                <solution>
+                    <p>Share <m>30\,\text{kg}</m> in the ratio <m>5 : 4 : 1</m> (<m>5 + 4 + 1 = 10</m> parts, so one part is <m>30 \div 10 = 3\,\text{kg}</m>):
+                        <md>
+                            <mrow>\text{Maize} \amp = 5 \times 3 = 15\,\text{kg}</mrow>
+                            <mrow>\text{Millet} \amp = 4 \times 3 = 12\,\text{kg}</mrow>
+                            <mrow>\text{Sorghum} \amp = 1 \times 3 = 3\,\text{kg}</mrow>
+                        </md>
+                    (Check: <m>15 + 12 + 3 = 30\,\text{kg}</m>.)</p>
+                    <p>Find the total cost and divide by <m>30\,\text{kg}</m>:
+                        <md>
+                            <mrow>\text{Total cost} \amp = 15 \times 70 + 12 \times 200 + 3 \times 140</mrow>
+                            <mrow>\amp = 1050 + 2400 + 420 = 3870 \text{ (Ksh } 3870\text{)}</mrow>
+                            <mrow>\text{Cost of } 1\,\text{kg} \amp = 3870 \div 30 = 129 \text{ (Ksh } 129\text{)}</mrow>
+                        </md>
+                    Check: Ksh <m>129</m> lies between Ksh <m>70</m> and Ksh <m>200</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-chai-36-litres">
                 <statement><p>A kitchen makes <m>36\,\text{litres}</m> of milk and water in the ratio <m>2 : 1</m>. Milk costs Ksh <m>65</m> a litre. Find the milk used and the cost of 1 litre of the mixture.</p></statement>
                 <answer><p><m>24\,\text{litres}</m>; Ksh <m>43</m> to the nearest shilling</p></answer>
-                <solution><p>Milk <m>24\,\text{litres}</m> costs <m>24 \times 65 = 1560</m>, and <m>1560 \div 36 \approx 43.33</m>, so Ksh <m>43</m> a litre to the nearest shilling.</p></solution>
+                <solution>
+                    <p>Share <m>36\,\text{litres}</m> in the ratio <m>2 : 1</m> (<m>2 + 1 = 3</m> parts, so one part is <m>36 \div 3 = 12\,\text{litres}</m>):
+                        <md>
+                            <mrow>\text{Milk} \amp = 2 \times 12 = 24\,\text{litres}</mrow>
+                            <mrow>\text{Water} \amp = 1 \times 12 = 12\,\text{litres}</mrow>
+                        </md>
+                    </p>
+                    <p>Taking water as Ksh <m>0</m>, find the total cost and divide by the full <m>36\,\text{litres}</m>:
+                        <md>
+                            <mrow>\text{Total cost} \amp = 24 \times 65 = 1560 \text{ (Ksh } 1560\text{)}</mrow>
+                            <mrow>\text{Cost of } 1\,\text{litre} \amp = 1560 \div 36 = 43\tfrac{1}{3} \approx 43.33</mrow>
+                        </md>
+                    To the nearest shilling, 1 litre costs Ksh <m>43</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-fertiliser-blend">
                 <statement><p>A farmer blends DAP and CAN fertiliser in the ratio <m>7 : 5</m> to make <m>420\,\text{kg}</m>. They cost Ksh <m>72</m> and Ksh <m>54</m> a kilogram. Find the mass of each and the cost of 1 kg of the blend.</p></statement>
                 <answer><p><m>245\,\text{kg}</m> and <m>175\,\text{kg}</m>; Ksh <m>64.50</m></p></answer>
-                <solution><p>Total cost <m>245 \times 72 + 175 \times 54 = 17\,640 + 9450 = 27\,090</m>, and <m>27\,090 \div 420 = 64.50</m>.</p></solution>
+                <solution>
+                    <p>Share <m>420\,\text{kg}</m> in the ratio <m>7 : 5</m> (<m>7 + 5 = 12</m> parts, so one part is <m>420 \div 12 = 35\,\text{kg}</m>):
+                        <md>
+                            <mrow>\text{DAP} \amp = 7 \times 35 = 245\,\text{kg}</mrow>
+                            <mrow>\text{CAN} \amp = 5 \times 35 = 175\,\text{kg}</mrow>
+                        </md>
+                    (Check: <m>245 + 175 = 420\,\text{kg}</m>.)</p>
+                    <p>Calculate the total cost and cost per kilogram:
+                        <md>
+                            <mrow>\text{Total cost} \amp = 245 \times 72 + 175 \times 54</mrow>
+                            <mrow>\amp = 17\,640 + 9450 = 27\,090 \text{ (Ksh } 27\,090\text{)}</mrow>
+                            <mrow>\text{Cost of } 1\,\text{kg} \amp = 27\,090 \div 420 = 64.50 \text{ (Ksh } 64.50\text{)}</mrow>
+                        </md>
+                    Check: Ksh <m>64.50</m> is above the mean (Ksh <m>63</m>) and nearer Ksh <m>72</m>, because more DAP is used.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-equal-money-not-equal-mass">
                 <title>Challenge: Equal Money, Not Equal Mass</title>
                 <statement><p>Show that mixing equal masses of two foods gives the mean of their prices, but spending equal amounts of money on each does not.</p></statement>
                 <hint><p>Try Ksh <m>600</m> on each of two foods at Ksh <m>60</m> and Ksh <m>150</m> a kilogram.</p></hint>
                 <answer><p>Equal masses <m>m</m>: <m>\dfrac{mp + mq}{2m} = \dfrac{p + q}{2}</m>. Ksh <m>600</m> on each buys <m>10\,\text{kg}</m> and <m>4\,\text{kg}</m>: Ksh <m>1200</m> for <m>14\,\text{kg}</m>, and <m>1200 \div 14 \approx 85.71</m>, so about Ksh <m>86</m> a kilogram, not Ksh <m>105</m>.</p></answer>
+                <solution>
+                    <p>First, suppose equal masses <m>m\,\text{kg}</m> are mixed at prices <m>p</m> and <m>q</m> per kilogram:
+                        <md>
+                            <mrow>\text{Cost of } 1\,\text{kg} = \dfrac{mp + mq}{m + m} = \dfrac{m(p + q)}{2m} = \dfrac{p + q}{2}</mrow>
+                        </md>
+                    </p>
+                    <p>
+                        which is always the mean of the two prices.
+                    </p>
+                    <p>Now spend equal amounts of money—say Ksh <m>600</m> each—on foods at Ksh <m>60</m> and Ksh <m>150</m> a kilogram:
+                        <md>
+                            <mrow>\text{Mass of cheaper food} \amp = 600 \div 60 = 10\,\text{kg}</mrow>
+                            <mrow>\text{Mass of dearer food} \amp = 600 \div 150 = 4\,\text{kg}</mrow>
+                            <mrow>\text{Total cost} \amp = 600 + 600 = 1200 \text{ (Ksh } 1200\text{)}</mrow>
+                            <mrow>\text{Total mass} \amp = 10 + 4 = 14\,\text{kg}</mrow>
+                            <mrow>\text{Cost of } 1\,\text{kg} \amp = 1200 \div 14 = 85\tfrac{5}{7} \approx 85.71</mrow>
+                        </md>
+                    That is about Ksh <m>86</m> a kilogram, not the mean price <m>(60 + 150) \div 2 = 105</m> (Ksh <m>105</m>). Whenever the two prices differ, spending equal money buys <em>more kilograms of the cheaper food</em>, pulling the unit cost below the mean.</p>
+                </solution>
             </exercise>
         </exercises>
 
@@ -307,10 +430,30 @@
 
         <insight xml:id="insight-mixing-to-a-target-price">
             <title>Mixing to a Target Price</title>
-            <p>To mix a cheap grade and a dear grade so that the mixture costs a target price, balance the distances from the target:</p>
-            <p><md>(\text{target} - \text{cheap price}) \times \text{mass of cheap} = (\text{dear price} - \text{target}) \times \text{mass of dear}</md></p>
-            <p>so cheap : dear <m>=</m> (dear price <m>-</m> target) : (target <m>-</m> cheap price). The same rule comes from an equation: the total cost of the mixture equals the target price times its total mass.</p>
-            <p>When a mixture is sold at a profit of <m>r\%</m> on the cost, selling price <m>=</m> cost price <m>\times \left(1 + \dfrac{r}{100}\right)</m>, so cost price <m>=</m> selling price <m>\div \left(1 + \dfrac{r}{100}\right)</m>.</p>
+            <p>For a target cost price strictly between the cheap price and the dear price, balance the distances from the target:
+                <md>
+                    <mrow>(\text{target} - \text{cheap price}) \times \text{mass of cheap} = (\text{dear price} - \text{target}) \times \text{mass of dear}</mrow>
+                </md>
+            </p>
+            <p>
+            Crossing over gives the ratio (simplify it to lowest terms):
+                <md>
+                    <mrow>\text{cheap} : \text{dear} = (\text{dear price} - \text{target}) : (\text{target} - \text{cheap price})</mrow>
+                </md>
+            </p>
+            <p>Check: the total cost divided by the total mass equals the target price.</p>
+            <p>
+                The same result comes from an equation: total cost equals target price <m>\times</m> total mass.
+            </p>
+            <p>If a mixture is sold at a profit of <m>r\%</m> on the cost price, find its <em>cost price</em> before applying the balance rule:
+                <md>
+                    <mrow>\text{selling price} \amp = \text{cost price} \times \left(1 + \dfrac{r}{100}\right)</mrow>
+                    <mrow>\text{cost price} \amp = \text{selling price} \div \left(1 + \dfrac{r}{100}\right)</mrow>
+                </md>
+            </p>
+            <p>
+                Do not subtract <m>r\%</m> of the selling price—profit is calculated on the cost price.
+            </p>
         </insight>
 
         <figure xml:id="fig-price-line">
@@ -347,9 +490,18 @@
                 <p>A tea packer mixes grade PF1 tea at Ksh <m>520</m> a kilogram with grade BP1 at Ksh <m>680</m> a kilogram, so that the blend costs Ksh <m>590</m> a kilogram. In what ratio are they mixed?</p>
             </statement>
             <solution>
-                <p>PF1 is <m>590 - 520 = 70</m> below the target and BP1 is <m>680 - 590 = 90</m> above it. Crossing over:</p>
-                <p>PF1 : BP1 <m>= 90 : 70 = 9 : 7</m>.</p>
-                <p>Check: <m>(9 \times 520 + 7 \times 680) \div 16 = (4680 + 4760) \div 16 = 590</m>.</p>
+                <p>Find how far each grade's price is from the target of Ksh <m>590</m>:
+                    <md>
+                        <mrow>\text{PF1 below target} \amp = 590 - 520 = 70</mrow>
+                        <mrow>\text{BP1 above target} \amp = 680 - 590 = 90</mrow>
+                    </md>
+                </p>
+                <p>Cross the distances over and simplify:
+                    <md>
+                        <mrow>\text{PF1} : \text{BP1} \amp = 90 : 70 = 9 : 7</mrow>
+                    </md>
+                </p>
+                <p>Check: <m>(9 \times 520 + 7 \times 680) \div (9 + 7) = (4680 + 4760) \div 16 = 9440 \div 16 = 590</m> (Ksh <m>590</m>). Since Ksh <m>590</m> is nearer Ksh <m>520</m> than Ksh <m>680</m>, having more PF1 makes sense.</p>
             </solution>
         </example>
 
@@ -359,9 +511,17 @@
                 <p>A trader has <m>40\,\text{kg}</m> of beans that cost Ksh <m>120</m> a kilogram. How many kilograms of beans at Ksh <m>160</m> must be added so that the mixture costs Ksh <m>150</m> a kilogram?</p>
             </statement>
             <solution>
-                <p>Let <m>x</m> kg be added. The total cost equals <m>150</m> times the total mass:</p>
-                <p><md>4800 + 160x = 150(40 + x)</md> so <m>4800 + 160x = 6000 + 150x</m>, <m>10x = 1200</m> and <m>x = 120\,\text{kg}</m>.</p>
-                <p>By the balance rule: <m>40 \times 30 = x \times 10</m>, which gives the same answer.</p>
+                <p>Let <m>x\,\text{kg}</m> of beans at Ksh <m>160</m> be added. The total cost (<m>40 \times 120 + 160x</m>) equals the target price (<m>150</m>) times the total mass (<m>40 + x</m>):
+                    <md>
+                        <mrow>4800 + 160x \amp = 150(40 + x)</mrow>
+                        <mrow>4800 + 160x \amp = 6000 + 150x</mrow>
+                        <mrow>160x - 150x \amp = 6000 - 4800</mrow>
+                        <mrow>10x \amp = 1200</mrow>
+                        <mrow>x \amp = 120\,\text{kg}</mrow>
+                    </md>
+                </p>
+                <p>Check by the balance rule: Ksh <m>120</m> is <m>30</m> below Ksh <m>150</m> and Ksh <m>160</m> is <m>10</m> above, so <m>40 \times 30 = x \times 10</m>, giving <m>1200 = 10x</m> and <m>x = 120\,\text{kg}</m>.</p>
+                <p>Cost check: <m>(40 \times 120 + 120 \times 160) \div 160 = (4800 + 19\,200) \div 160 = 24\,000 \div 160 = 150</m> (Ksh <m>150</m>).</p>
             </solution>
         </example>
 
@@ -371,8 +531,18 @@
                 <p>A shopkeeper mixes rice that cost Ksh <m>150</m> and Ksh <m>210</m> a kilogram and sells the mixture at Ksh <m>222</m> a kilogram, making a profit of <m>20\%</m> on the cost. In what ratio is the rice mixed?</p>
             </statement>
             <solution>
-                <p>The cost price of the mixture is <m>222 \div 1.2 = 185</m>, Ksh <m>185</m> a kilogram.</p>
-                <p>Cheap : dear <m>= (210 - 185) : (185 - 150) = 25 : 35 = 5 : 7</m>.</p>
+                <p>First find the cost price of 1 kg of the mixture (divide by <m>1 + \tfrac{20}{100} = 1.2</m>, do <em>not</em> take <m>20\%</m> off Ksh <m>222</m>):
+                    <md>
+                        <mrow>\text{Cost price} \amp = 222 \div 1.2 = 185 \text{ (Ksh } 185\text{ a kg)}</mrow>
+                    </md>
+                </p>
+                <p>Apply the balance rule using the target cost price of Ksh <m>185</m>:
+                    <md>
+                        <mrow>\text{cheap} : \text{dear} \amp = (210 - 185) : (185 - 150)</mrow>
+                        <mrow>\amp = 25 : 35 = 5 : 7</mrow>
+                    </md>
+                </p>
+                <p>Check: <m>(5 \times 150 + 7 \times 210) \div 12 = (750 + 1470) \div 12 = 2220 \div 12 = 185</m>, and adding <m>20\%</m> gives <m>185 \times 1.2 = 222</m> (Ksh <m>222</m>).</p>
             </solution>
         </example>
 
@@ -400,31 +570,90 @@
             <exercise xml:id="ex-coffee-1200-1700">
                 <statement><p>In what ratio must coffee at Ksh <m>1200</m> and Ksh <m>1700</m> a kilogram be mixed so that the mixture costs Ksh <m>1500</m> a kilogram?</p></statement>
                 <answer><p><m>2 : 3</m></p></answer>
-                <solution><p><m>(1700 - 1500) : (1500 - 1200) = 200 : 300 = 2 : 3</m>.</p></solution>
+                <solution>
+                    <p>Find the distances from Ksh <m>1500</m> and cross them over:
+                        <md>
+                            <mrow>\text{cheap} : \text{dear} \amp = (1700 - 1500) : (1500 - 1200)</mrow>
+                            <mrow>\amp = 200 : 300 = 2 : 3</mrow>
+                        </md>
+                    Check: <m>(2 \times 1200 + 3 \times 1700) \div 5 = (2400 + 5100) \div 5 = 7500 \div 5 = 1500</m> (Ksh <m>1500</m>).</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-maize-48-60">
                 <statement><p>Maize at Ksh <m>48</m> and Ksh <m>60</m> a kilogram is mixed so that the mixture costs Ksh <m>52</m> a kilogram. In what ratio?</p></statement>
                 <answer><p><m>2 : 1</m></p></answer>
+                <solution>
+                    <p>Find the distances from Ksh <m>52</m> and cross them over:
+                        <md>
+                            <mrow>\text{cheap} : \text{dear} \amp = (60 - 52) : (52 - 48)</mrow>
+                            <mrow>\amp = 8 : 4 = 2 : 1</mrow>
+                        </md>
+                    Check: <m>(2 \times 48 + 1 \times 60) \div 3 = (96 + 60) \div 3 = 156 \div 3 = 52</m> (Ksh <m>52</m>).</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-milk-add-dearer">
                 <statement><p><m>30\,\text{litres}</m> of milk at Ksh <m>55</m> a litre are mixed with milk at Ksh <m>70</m> a litre so that the mixture costs Ksh <m>60</m> a litre. How many litres at Ksh <m>70</m> are used?</p></statement>
                 <answer><p><m>15\,\text{litres}</m></p></answer>
-                <solution><p><m>30 \times 5 = x \times 10</m>, so <m>x = 15</m>.</p></solution>
+                <solution>
+                    <p>Let <m>x\,\text{litres}</m> of milk at Ksh <m>70</m> be used. Ksh <m>55</m> is <m>60 - 55 = 5</m> below the target and Ksh <m>70</m> is <m>70 - 60 = 10</m> above it. By the balance rule:
+                        <md>
+                            <mrow>30 \times 5 \amp = x \times 10</mrow>
+                            <mrow>150 \amp = 10x</mrow>
+                            <mrow>x \amp = 15\,\text{litres}</mrow>
+                        </md>
+                    Check: <m>(30 \times 55 + 15 \times 70) \div 45 = (1650 + 1050) \div 45 = 2700 \div 45 = 60</m> (Ksh <m>60</m>).</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-tea-for-profit">
                 <statement><p>Tea at Ksh <m>500</m> and Ksh <m>800</m> a kilogram is mixed and sold at Ksh <m>702</m> a kilogram, a profit of <m>17\%</m> on the cost. Find the cost of 1 kg of the mixture and the ratio.</p></statement>
                 <answer><p>Ksh <m>600</m>; <m>2 : 1</m></p></answer>
-                <solution><p><m>702 \div 1.17 = 600</m>, and <m>(800 - 600) : (600 - 500) = 200 : 100 = 2 : 1</m>.</p></solution>
+                <solution>
+                    <p>First find the cost price before the <m>17\%</m> profit (divide by <m>1 + \tfrac{17}{100} = 1.17</m>):
+                        <md>
+                            <mrow>\text{Cost price} \amp = 702 \div 1.17 = 600 \text{ (Ksh } 600\text{ a kg)}</mrow>
+                        </md>
+                    </p>
+                    <p>Now apply the balance rule using the target cost price of Ksh <m>600</m>:
+                        <md>
+                            <mrow>\text{cheap} : \text{dear} \amp = (800 - 600) : (600 - 500)</mrow>
+                            <mrow>\amp = 200 : 100 = 2 : 1</mrow>
+                        </md>
+                    Check: <m>(2 \times 500 + 1 \times 800) \div 3 = 1800 \div 3 = 600</m>, and <m>600 \times 1.17 = 702</m> (Ksh <m>702</m>).</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-chai-change-ratio">
                 <statement><p><m>28\,\text{litres}</m> of milk and water for chai are in the ratio <m>5 : 2</m>. How much milk must be added to make the ratio <m>7 : 2</m>?</p></statement>
                 <answer><p><m>8\,\text{litres}</m></p></answer>
-                <solution><p>Milk <m>20\,\text{litres}</m> and water <m>8\,\text{litres}</m>. With <m>8\,\text{litres}</m> of water, <m>7 : 2</m> needs <m>28\,\text{litres}</m> of milk, so add <m>8\,\text{litres}</m>.</p></solution>
+                <solution>
+                    <p>Share <m>28\,\text{litres}</m> in the ratio <m>5 : 2</m> (<m>5 + 2 = 7</m> parts, so one part is <m>28 \div 7 = 4\,\text{litres}</m>):
+                        <md>
+                            <mrow>\text{Milk} \amp = 5 \times 4 = 20\,\text{litres}</mrow>
+                            <mrow>\text{Water} \amp = 2 \times 4 = 8\,\text{litres}</mrow>
+                        </md>
+                    </p>
+                    <p>Only milk is added, so the water stays at <m>8\,\text{litres}</m>. In the new ratio <m>7 : 2</m>, those <m>8\,\text{litres}</m> represent <m>2</m> parts (one part is <m>8 \div 2 = 4\,\text{litres}</m>):
+                        <md>
+                            <mrow>\text{New milk} \amp = 7 \times 4 = 28\,\text{litres}</mrow>
+                            <mrow>\text{Milk to add} \amp = 28 - 20 = 8\,\text{litres}</mrow>
+                        </md>
+                    Check: the new ratio is <m>28 : 8 = 7 : 2</m>.</p>
+                </solution>
             </exercise>
             <exercise xml:id="ex-impossible-target">
                 <title>Challenge: An Impossible Target</title>
                 <statement><p>Why can no mixture of maize at Ksh <m>48</m> and Ksh <m>60</m> a kilogram cost Ksh <m>65</m> a kilogram?</p></statement>
                 <answer><p>The cost of a mixture always lies between the two prices, here between Ksh <m>48</m> and Ksh <m>60</m>.</p></answer>
+                <solution>
+                    <p>Every kilogram in the mixture costs at most Ksh <m>60</m> (and some kilograms cost only Ksh <m>48</m>), so the average cost of 1 kg can never rise above Ksh <m>60</m>. It must lie between Ksh <m>48</m> and Ksh <m>60</m>.</p>
+                    <p>Algebraically, mixing <m>1\,\text{kg}</m> at Ksh <m>48</m> with <m>x\,\text{kg}</m> at Ksh <m>60</m> for a target of Ksh <m>65</m> gives:
+                        <md>
+                            <mrow>48 + 60x \amp = 65(1 + x)</mrow>
+                            <mrow>48 + 60x \amp = 65 + 65x</mrow>
+                            <mrow>-17 \amp = 5x</mrow>
+                            <mrow>x \amp = -3.4\,\text{kg}</mrow>
+                        </md>
+                    which is impossible because a mass cannot be negative.</p>
+                </solution>
             </exercise>
         </exercises>
 
